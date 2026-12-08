@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.env
+.env.local
+.local/
+*.log
+.DS_Store
+test-results/
+
+# Local evidence, caches, and reproducible generated datasets.
+/artifacts/
+/.ezcoder/
+__pycache__/
+*.py[cod]
+/.env.*
+/data/synthetic/raw/
+/data/synthetic/variants/
+/data/v2/raw/
+/data/v2/variants/
+
+# Internal provenance and design notes, not part of the public project.
+/docs/ARCHITECTURE.md
+/docs/APP_SHELL.md
+/docs/INVESTIGATOR.md

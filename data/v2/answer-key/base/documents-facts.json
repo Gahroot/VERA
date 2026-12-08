@@ -1,0 +1,986 @@
+{
+ "variant": "base",
+ "today": "2026-12-04",
+ "facts": [
+  {
+   "doc_id": "DOC-LSE-L-CLT-SQO-014",
+   "kind": "lease uploaded late",
+   "detail": "L-CLT-SQO-014 executed 2025-02-13, uploaded 2025-10-20"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-BBP-001",
+   "kind": "lease uploaded late",
+   "detail": "L-KCY-BBP-001 executed 2025-03-12, uploaded 2025-09-22"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SEA-STX-012",
+   "kind": "lease uploaded late",
+   "detail": "L-SEA-STX-012 executed 2021-12-13, uploaded 2022-07-03"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-VFC-013",
+   "kind": "lease uploaded late",
+   "detail": "L-ORL-VFC-013 executed 2023-04-25, uploaded 2024-03-29"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-YVX-015",
+   "kind": "lease uploaded late",
+   "detail": "L-RDU-YVX-015 executed 2017-01-11, uploaded 2017-11-15"
+  },
+  {
+   "doc_id": "DOC-LSE-L-TPA-TCX-007",
+   "kind": "lease uploaded late",
+   "detail": "L-TPA-TCX-007 executed 2023-09-16, uploaded 2024-10-22"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-ECX-017",
+   "kind": "lease uploaded late",
+   "detail": "L-ORL-ECX-017 executed 2025-05-07, uploaded 2026-09-16"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SLC-HPS-015",
+   "kind": "lease uploaded late",
+   "detail": "L-SLC-HPS-015 executed 2021-02-24, uploaded 2022-06-04"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ATL-SDX-024",
+   "kind": "lease uploaded late",
+   "detail": "L-ATL-SDX-024 executed 2022-04-24, uploaded 2022-12-16"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-UMP-006",
+   "kind": "lease uploaded late",
+   "detail": "L-RDU-UMP-006 executed 2019-08-07, uploaded 2020-08-22"
+  },
+  {
+   "doc_id": "DOC-LNM-LN-01-A1",
+   "kind": "loan amendment UNSIGNED draft",
+   "detail": "LN-01-A1 (First Extension Amendment (draft)) drafted 2026-10-15, not executed; maturity 2027-08-31 -> 2028-08-31"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-02",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-02 cap expiry 2027-01-31, loan maturity 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-14",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-14 cap expiry 2027-01-31, loan maturity 2027-04-30"
+  },
+  {
+   "doc_id": "DOC-LNM-LN-22-A1",
+   "kind": "loan amendment signed in last 90 days",
+   "detail": "LN-22-A1 signed 2026-10-20"
+  },
+  {
+   "doc_id": "DOC-LNM-LN-33-A1",
+   "kind": "loan amendment recorded/uploaded late",
+   "detail": "LN-33-A1 signed 2025-06-25, effective 2025-07-01, recorded 2025-10-22"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-36",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-36 cap expiry 2027-02-28, loan maturity 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-45",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-45 cap expiry 2027-01-31, loan maturity 2029-07-31"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-48",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-48 cap expiry 2027-02-28, loan maturity 2032-04-30"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-52",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-52 cap expiry 2027-01-31, loan maturity 2032-04-30"
+  },
+  {
+   "doc_id": "DOC-LNM-LN-56-A1",
+   "kind": "loan amendment signed in last 90 days",
+   "detail": "LN-56-A1 signed 2026-09-18"
+  },
+  {
+   "doc_id": "DOC-RCP-LN-64",
+   "kind": "rate cap expiring within 180 days",
+   "detail": "LN-64 cap expiry 2027-02-28, loan maturity 2028-02-29"
+  },
+  {
+   "doc_id": "DOC-OWN-OWN-0010",
+   "kind": "JV interest assignment recorded after effective date",
+   "detail": "OWN-0010+OWN-0011: HPRP Tidewater Office & Science Venture, LLC -> Tidewater Sovereign Partners Ltd. 75%, HPRP Tidewater Co-Invest, LLC 25% effective 2025-07-01, recorded/uploaded 2025-09-15 (76 days)"
+  },
+  {
+   "doc_id": "DOC-OWN-OWN-0044",
+   "kind": "transfer amendment recorded after effective date",
+   "detail": "OWN-0044: HPRP Linden Park Owner LLC -> Halvorsen Pike Core Plus Income Fund, LP 100% effective 2024-06-30, recorded/uploaded 2024-08-03 (34 days)"
+  },
+  {
+   "doc_id": "DOC-OWN-OWN-0051",
+   "kind": "transfer amendment recorded after effective date",
+   "detail": "OWN-0051: HPRP Silver Lake Owner LLC -> Halvorsen Pike Core Plus Income Fund, LP 100% effective 2025-12-31, recorded/uploaded 2026-03-12 (71 days)"
+  },
+  {
+   "doc_id": "DOC-OWN-OWN-0088",
+   "kind": "transfer amendment recorded after effective date",
+   "detail": "OWN-0088: HPRP Moonridge Office Owner LLC -> HPRP Tidewater Office & Science Venture, LLC 100% effective 2026-03-31, recorded/uploaded 2026-04-12 (12 days)"
+  },
+  {
+   "doc_id": "DOC-CC-LN-01-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-01 2025-Q4 DSCR 1.19x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-01-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-01 2026-Q1 DSCR 1.22x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-01-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-01 2026-Q2 DSCR 1.25x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-02-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-02 2025-Q4 DSCR 0.85x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-02-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-02 2026-Q1 DSCR 0.88x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-02-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-02 2026-Q2 DSCR 0.92x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-02-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-02 2026-Q3 DSCR 0.94x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-05-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-05 2025-Q4 DSCR 1.03x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-05-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-05 2026-Q1 DSCR 1.16x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-05-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-05 2026-Q2 DSCR 1.18x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-05-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-05 2026-Q3 DSCR 1.06x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-07-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-07 2026-Q2 DSCR 1.03x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-07-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-07 2026-Q3 DSCR 1.15x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-09-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-09 2025-Q4 DSCR 0.65x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-09-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-09 2026-Q1 DSCR 0.79x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-09-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-09 2026-Q2 DSCR 0.92x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-09-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-09 2026-Q3 DSCR 0.98x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-10-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-10 2025-Q4 DSCR 1.21x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-10-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-10 2026-Q1 DSCR 1.21x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-10-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-10 2026-Q2 DSCR 1.24x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-10-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-10 2026-Q3 DSCR 1.25x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-11-2026-Q3",
+   "kind": "compliance certificate NOI window differs from agreement",
+   "detail": "LN-11 2026-Q3: certificate uses T3 annualized NOI; agreement covenant LN-11-C1 defines T12 actual"
+  },
+  {
+   "doc_id": "DOC-CC-LN-11-2026-Q3",
+   "kind": "compliance certificate NOI window differs from agreement",
+   "detail": "LN-11 2026-Q3: certificate uses T3 annualized NOI; agreement covenant LN-11-C2 defines T12 actual"
+  },
+  {
+   "doc_id": "DOC-CC-LN-17-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-17 2025-Q4 DSCR 1.11x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-17-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-17 2026-Q1 DSCR 1.30x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-20-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-20 2025-Q4 DSCR 1.19x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-20-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-20 2026-Q1 DSCR 0.99x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-20-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-20 2026-Q2 DSCR 1.03x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-20-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-20 2026-Q3 DSCR 1.20x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-22-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-22 2025-Q4 DSCR 1.11x vs >= 1.15x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-22-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-22 2026-Q1 DSCR 1.10x vs >= 1.15x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-29-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-29 2026-Q3 DSCR 1.10x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-29-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-29 2026-Q3 Debt Yield 5.53% vs >= 8.50%"
+  },
+  {
+   "doc_id": "DOC-CC-LN-33-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-33 2025-Q4 DSCR 0.41x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-33-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-33 2026-Q1 DSCR 0.44x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-33-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-33 2026-Q2 DSCR 0.67x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-33-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-33 2026-Q3 DSCR 0.94x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-36-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-36 2025-Q4 DSCR 0.92x vs >= 1.35x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-36-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-36 2026-Q1 DSCR 1.20x vs >= 1.35x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-36-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-36 2026-Q2 DSCR 1.21x vs >= 1.35x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-36-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-36 2026-Q3 DSCR 1.22x vs >= 1.35x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-37-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-37 2025-Q4 DSCR 1.06x vs >= 1.15x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-37-2026-Q3",
+   "kind": "compliance certificate NOI window differs from agreement",
+   "detail": "LN-37 2026-Q3: certificate uses T3 annualized NOI; agreement covenant LN-37-C1 defines T12 actual"
+  },
+  {
+   "doc_id": "DOC-CC-LN-48-2026-Q3",
+   "kind": "compliance certificate NOI window differs from agreement",
+   "detail": "LN-48 2026-Q3: certificate uses T3 annualized NOI; agreement covenant LN-48-C1 defines T12 actual"
+  },
+  {
+   "doc_id": "DOC-CC-LN-50-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-50 2025-Q4 Debt Yield 5.86% vs >= 9.00%"
+  },
+  {
+   "doc_id": "DOC-CC-LN-50-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-50 2026-Q1 Debt Yield 8.37% vs >= 9.00%"
+  },
+  {
+   "doc_id": "DOC-CC-LN-67-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-67 2026-Q1 DSCR 0.99x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-67-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-67 2026-Q2 DSCR 1.25x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-67-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-67 2026-Q3 DSCR 1.22x vs >= 1.30x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-69-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-69 2025-Q4 DSCR 1.07x vs >= 1.20x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-73-2025-Q4",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-73 2025-Q4 DSCR 0.69x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-73-2026-Q1",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-73 2026-Q1 DSCR 0.68x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-73-2026-Q2",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-73 2026-Q2 DSCR 0.77x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-CC-LN-73-2026-Q3",
+   "kind": "compliance certificate reports covenant breach",
+   "detail": "LN-73 2026-Q3 DSCR 1.07x vs >= 1.25x"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-14",
+   "kind": "extension notice window closing within 120 days",
+   "detail": "LN-14 option 1 window 2026-10-31..2027-01-31"
+  },
+  {
+   "doc_id": "(none) LN-19",
+   "kind": "extension notice window missed",
+   "detail": "LN-19 option 1 window 2026-08-01..2026-10-31 closed with no election document"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-20",
+   "kind": "extension notice window closing within 120 days",
+   "detail": "LN-20 option 1 window 2026-10-01..2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-36",
+   "kind": "extension notice window closing within 120 days",
+   "detail": "LN-36 option 1 window 2026-10-31..2027-01-31"
+  },
+  {
+   "doc_id": "(none) LN-61",
+   "kind": "maturity passed without payoff or executed extension",
+   "detail": "LN-61 matured 2026-08-31; no payoff letter or executed extension in the library"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DAL-TCO-033",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-DAL-TCO-033 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ATL-CRD-002",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-ATL-CRD-002 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-GWX-013",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-GWX-013 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-GWX-017",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-GWX-017 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-GWX-028",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-GWX-028 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-TPA-WSC-005",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-TPA-WSC-005 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-CMS-010",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-PHX-CMS-010 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-HVC-011",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-HVC-011 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-FTW-ELP-006",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-FTW-ELP-006 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-RDC-002",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-HOU-RDC-002 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-BBP-003",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-KCY-BBP-003 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-JFD-006",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-KCY-JFD-006 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RIV-HCI-004",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RIV-HCI-004 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-RPX-015",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-DEN-RPX-015 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-SHO-019",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-ORL-SHO-019 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-ROC-025",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SAN-ROC-025 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-PTX-001",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-HOU-PTX-001 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-PTX-012",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-HOU-PTX-012 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-TPA-MVP-001",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-TPA-MVP-001 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-NPX-011",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-NPX-011 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-NPX-012",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-NPX-012 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-NPX-014",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-NSH-NPX-014 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-SCX-027",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-SCX-027 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-CHT-019",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-PHX-CHT-019 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-VPX-001",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-ORL-VPX-001 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-BOS-HPP-001",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-BOS-HPP-001 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-CCC-009",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SAN-CCC-009 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-CCC-016",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SAN-CCC-016 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-VFC-002",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-ORL-VFC-002 termination deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-NTX-005",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-DEN-NTX-005 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-TSX-021",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-PHX-TSX-021 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-AUS-BTC-018",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-AUS-BTC-018 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CMH-UMS-017",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-CMH-UMS-017 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CMH-UMS-032",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-CMH-UMS-032 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-YVX-005",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-YVX-005 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-YVX-019",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-YVX-019 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-CMX-007",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-KCY-CMX-007 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-CMX-035",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-KCY-CMX-035 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-CMX-039",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-KCY-CMX-039 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CLT-MVX-030",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-CLT-MVX-030 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-SHT-008",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SAN-SHT-008 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CLT-NMX-005",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-CLT-NMX-005 renewal deadline 2027-01-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CMH-TVX-022",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-CMH-TVX-022 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-BEX-006",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-BEX-006 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-BEX-019",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-BEX-019 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SEA-CQX-017",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SEA-CQX-017 renewal deadline 2026-12-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-VLS-002",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-SAN-VLS-002 renewal deadline 2027-03-31"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-UMP-011",
+   "kind": "lease option notice deadline within 120 days",
+   "detail": "L-RDU-UMP-011 renewal deadline 2027-02-28"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DAL-TCO-001;DOC-LSA-L-DAL-TCO-001-A1;DOC-LSA-L-DAL-TCO-001-A2;DOC-LGU-L-DAL-TCO-001;DOC-EST-L-DAL-TCO-001;DOC-LSE-L-PHX-SGL-001;DOC-EST-L-PHX-SGL-001;DOC-LSE-L-ATL-CRD-001;DOC-EST-L-ATL-CRD-001;DOC-LSE-L-KCY-MRD-001;DOC-EST-L-KCY-MRD-001;DOC-LNA-LN-01;DOC-LNM-LN-01-A1;DOC-GTY-G-001;DOC-PAY-LN-H01;DOC-CC-LN-01-2025-Q4;DOC-CC-LN-01-2026-Q1;DOC-CC-LN-01-2026-Q2;DOC-CC-LN-01-2026-Q3;DOC-LNA-LN-03",
+   "kind": "seed link CON-001",
+   "detail": "corporate family (confirmed): T-1001, T-2001, T-3001, T-3101, E-CORVH, LN-01, LN-03, LN-11"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-HCI-005",
+   "kind": "seed link CON-002",
+   "detail": "suspected look-alike (control) (control): T-3102, L-DEN-HCI-005"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CMH-CIC-002;DOC-LGU-L-CMH-CIC-002;DOC-LNA-LN-13;DOC-GTY-G-016;DOC-ICM-CMH-CIC;DOC-CAM-CP-CMH-CIC-01;DOC-APR-APR-CMH-CIC-1;DOC-APR-APR-CMH-CIC-2;DOC-APR-APR-CMH-CIC-5;DOC-APR-APR-CMH-CIC-7;DOC-CC-LN-13-2025-Q4;DOC-CC-LN-13-2026-Q1;DOC-CC-LN-13-2026-Q2;DOC-CC-LN-13-2026-Q3;DOC-PMA-CMH-CIC;DOC-CMA-CP-CMH-CIC-01;DOC-ICMIN-2021-05;DOC-ICMIN-2026-05;DOC-LSE-L-IND-TCP-006;DOC-EST-L-IND-TCP-006",
+   "kind": "seed link CON-003",
+   "detail": "corporate family (confirmed): T-4901, L-CMH-CIC-002, CMH-CIC, T-4902, L-IND-TCP-006, IND-TCP, T-4903, L-FTW-ELP-006, FTW-ELP, E-PELLFG, LN-13"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-ESX-001;DOC-CAM-L-HOU-ESX-001-2025",
+   "kind": "seed link CON-004",
+   "detail": "suspected look-alike (control) (control): T-4950, L-HOU-ESX-001"
+  },
+  {
+   "doc_id": "DOC-LSE-L-TPA-WSC-002;DOC-LSE-L-NSH-HVC-020;DOC-LSE-L-KCY-SSX-022;DOC-LSE-L-AUS-BTC-028;DOC-LSE-L-SLC-RSC-020;DOC-LSE-L-DEN-PSX-038;DOC-LSE-L-KCY-CMX-027;DOC-CAM-L-KCY-SSX-022-2025;DOC-CAM-L-AUS-BTC-028-2025;DOC-LSE-L-RDU-WSC-006;DOC-CAM-L-RDU-WSC-006-2025",
+   "kind": "seed link CON-005",
+   "detail": "duplicate tenant identity: T-5120, T-4960, L-TPA-WSC-002, L-NSH-HVC-020, L-KCY-SSX-022, L-AUS-BTC-028, L-SLC-RSC-020, L-DEN-PSX-038, L-KCY-CMX-027, L-RDU-WSC-006"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-WCO-001;DOC-EST-L-HOU-WCO-001;DOC-LSE-L-FTW-EFL-001;DOC-EST-L-FTW-EFL-001",
+   "kind": "seed link CON-006",
+   "detail": "same DBA, different entities (control) (control): T-1101, T-1102"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-GWX-001;DOC-EST-L-NSH-GWX-001",
+   "kind": "seed link FOR-011",
+   "detail": "unbilled escalation: L-NSH-GWX-001, T-1501"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-ROC-003",
+   "kind": "seed link FOR-012",
+   "detail": "missed free-rent burn-off: L-SAN-ROC-003, T-5510"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-DPL-002",
+   "kind": "seed link FOR-014",
+   "detail": "occupied suite without billing: L-DEN-DPL-002, T-5368"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-ECX-015",
+   "kind": "seed link FOR-015",
+   "detail": "unapplied cash: L-ORL-ECX-015, T-6169"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-SHT-030;DOC-CAM-L-SAN-SHT-030-2025",
+   "kind": "seed link FOR-019",
+   "detail": "duplicate charge: L-SAN-SHT-030, T-6158"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SAN-SHT-005;DOC-CAM-L-SAN-SHT-005-2025",
+   "kind": "seed link FOR-020",
+   "detail": "duplicate charge credited next month (control/timing) (control): L-SAN-SHT-005, T-6142"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-CMS-028;DOC-CAM-L-PHX-CMS-028-2025",
+   "kind": "seed link REC-022",
+   "detail": "CAM cap not applied: L-PHX-CMS-028, T-5186"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-SSX-011;DOC-EST-L-KCY-SSX-011;DOC-CAM-L-KCY-SSX-011-2025",
+   "kind": "seed link REC-023",
+   "detail": "CAM cap applied correctly (control) (control): L-KCY-SSX-011"
+  },
+  {
+   "doc_id": "DOC-LSE-L-FTW-EFL-002",
+   "kind": "seed link REC-024",
+   "detail": "wrong pro-rata share: L-FTW-EFL-002"
+  },
+  {
+   "doc_id": "DOC-LSE-L-BOS-MOC-008;DOC-CAM-L-BOS-MOC-008-2025",
+   "kind": "seed link REC-025",
+   "detail": "base-year error: L-BOS-MOC-008"
+  },
+  {
+   "doc_id": "DOC-LSE-L-KCY-CMX-001",
+   "kind": "seed link REC-026",
+   "detail": "gross-up misapplied: L-KCY-CMX-001"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-49;DOC-PAY-LN-49;DOC-GTY-G-062",
+   "kind": "seed link DEB-028",
+   "detail": "maturity passed - repaid (payoff letter): LN-49"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-56;DOC-LNM-LN-56-A1;DOC-GTY-G-069;DOC-CC-LN-56-2025-Q4;DOC-CC-LN-56-2026-Q1;DOC-CC-LN-56-2026-Q2;DOC-CC-LN-56-2026-Q3",
+   "kind": "seed link DEB-029",
+   "detail": "maturity passed - extension executed: LN-56, LN-56-A1"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-61;DOC-GTY-G-075;DOC-CC-LN-61-2025-Q4;DOC-CC-LN-61-2026-Q1;DOC-CC-LN-61-2026-Q2;DOC-CC-LN-61-2026-Q3",
+   "kind": "seed link DEB-030",
+   "detail": "maturity passed - no evidence: LN-61"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-19;DOC-RCP-LN-19;DOC-GTY-G-028;DOC-CC-LN-19-2026-Q1;DOC-CC-LN-19-2026-Q2;DOC-CC-LN-19-2026-Q3",
+   "kind": "seed link DEB-031",
+   "detail": "extension notice window missed: LN-19"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-19;DOC-RCP-LN-19;DOC-GTY-G-028;DOC-CC-LN-19-2026-Q1;DOC-CC-LN-19-2026-Q2;DOC-CC-LN-19-2026-Q3",
+   "kind": "seed link TRA-032",
+   "detail": "tracker-extension-stale: LN-19"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-20;DOC-RCP-LN-20;DOC-GTY-G-029;DOC-CC-LN-20-2025-Q4;DOC-CC-LN-20-2026-Q1;DOC-CC-LN-20-2026-Q2;DOC-CC-LN-20-2026-Q3",
+   "kind": "seed link DEB-033",
+   "detail": "extension notice window closing soon: LN-20"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-22;DOC-LNM-LN-22-A1;DOC-RCP-LN-22;DOC-GTY-G-031;DOC-GTY-G-032;DOC-CC-LN-22-2025-Q4;DOC-CC-LN-22-2026-Q1;DOC-CC-LN-22-2026-Q2;DOC-CC-LN-22-2026-Q3",
+   "kind": "seed link DEB-034",
+   "detail": "extension window later (control) (control): LN-22"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-29;DOC-LNM-LN-29-A1;DOC-GTY-G-040;DOC-CC-LN-29-2025-Q4;DOC-CC-LN-29-2026-Q1;DOC-CC-LN-29-2026-Q2;DOC-CC-LN-29-2026-Q3;DOC-LSE-L-KCY-WLC-004",
+   "kind": "seed link DEB-035",
+   "detail": "covenant breach (T3 definition): LN-29, L-KCY-WLC-004"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-31;DOC-GTY-G-042;DOC-CC-LN-31-2025-Q4;DOC-CC-LN-31-2026-Q1;DOC-CC-LN-31-2026-Q2;DOC-CC-LN-31-2026-Q3",
+   "kind": "seed link DEB-036",
+   "detail": "covenant definition with reserves (near-breach candidate): LN-31"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-17;DOC-GTY-G-026;DOC-CC-LN-17-2025-Q4;DOC-CC-LN-17-2026-Q1;DOC-CC-LN-17-2026-Q2;DOC-CC-LN-17-2026-Q3;DOC-LSE-L-TPA-ILC-002;DOC-LSE-L-TPA-ILC-003;DOC-LSE-L-TPA-ILC-004;DOC-LSE-L-TPA-ILC-006;DOC-ICM-TPA-ILC;DOC-APR-APR-TPA-ILC-1;DOC-APR-APR-TPA-ILC-2;DOC-APR-APR-TPA-ILC-5;DOC-APR-APR-TPA-ILC-8;DOC-APR-APR-TPA-ILC-11;DOC-APR-APR-TPA-ILC-13;DOC-PMA-TPA-ILC;DOC-ICMIN-2015-07",
+   "kind": "seed link DEB-037",
+   "detail": "loan record wrong collateral code: LN-17, TPA-ILC"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-14;DOC-RCP-LN-14;DOC-GTY-G-017;DOC-GTY-G-018;DOC-GTY-G-019;DOC-CAM-CP-SAN-VLS-DEV;DOC-CC-LN-14-2025-Q4;DOC-CC-LN-14-2026-Q1;DOC-CC-LN-14-2026-Q2;DOC-CC-LN-14-2026-Q3",
+   "kind": "seed link DEB-038",
+   "detail": "construction draws ahead of eligible costs: LN-14, DR-LN-14-03, DR-LN-14-04, DR-LN-14-05, DR-LN-14-06"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-15;DOC-RCP-LN-15;DOC-GTY-G-020;DOC-GTY-G-021;DOC-GTY-G-022;DOC-CAM-CP-RDU-BEX-DEV;DOC-CC-LN-15-2025-Q4;DOC-CC-LN-15-2026-Q1;DOC-CC-LN-15-2026-Q2;DOC-CC-LN-15-2026-Q3;DOC-CMA-CP-RDU-BEX-DEV;DOC-ICMIN-2024-09",
+   "kind": "seed link DEB-039",
+   "detail": "construction funding shortfall: LN-15, CP-RDU-BEX-DEV"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-02;DOC-RCP-LN-02;DOC-GTY-G-002;DOC-PAY-LN-H02;DOC-CC-LN-02-2025-Q4;DOC-CC-LN-02-2026-Q1;DOC-CC-LN-02-2026-Q2;DOC-CC-LN-02-2026-Q3",
+   "kind": "seed link DEB-040",
+   "detail": "rate cap expiring: LN-02"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-01;DOC-LNM-LN-01-A1;DOC-GTY-G-001;DOC-PAY-LN-H01;DOC-CC-LN-01-2025-Q4;DOC-CC-LN-01-2026-Q1;DOC-CC-LN-01-2026-Q2;DOC-CC-LN-01-2026-Q3",
+   "kind": "seed link DEB-041",
+   "detail": "tracker vs documents maturity conflict: LN-01, LN-01-A1"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-01;DOC-LNM-LN-01-A1;DOC-GTY-G-001;DOC-PAY-LN-H01;DOC-CC-LN-01-2025-Q4;DOC-CC-LN-01-2026-Q1;DOC-CC-LN-01-2026-Q2;DOC-CC-LN-01-2026-Q3",
+   "kind": "seed link TRA-042",
+   "detail": "tracker-maturity-conflict: LN-01"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-05;DOC-GTY-G-005;DOC-CC-LN-05-2025-Q4;DOC-CC-LN-05-2026-Q1;DOC-CC-LN-05-2026-Q2;DOC-CC-LN-05-2026-Q3",
+   "kind": "seed link TRA-043",
+   "detail": "tracker-loan-stale: LN-05"
+  },
+  {
+   "doc_id": "DOC-LNA-LN-22;DOC-LNM-LN-22-A1;DOC-RCP-LN-22;DOC-GTY-G-031;DOC-GTY-G-032;DOC-CC-LN-22-2025-Q4;DOC-CC-LN-22-2026-Q1;DOC-CC-LN-22-2026-Q2;DOC-CC-LN-22-2026-Q3",
+   "kind": "seed link CHA-044",
+   "detail": "loan term change in last 90 days: LN-22, LN-22-A1"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DAL-TCO-001;DOC-LSA-L-DAL-TCO-001-A1;DOC-LSA-L-DAL-TCO-001-A2;DOC-LGU-L-DAL-TCO-001;DOC-EST-L-DAL-TCO-001",
+   "kind": "seed link CHA-045",
+   "detail": "lease amendment in last 90 days: L-DAL-TCO-001, L-DAL-TCO-001-A2"
+  },
+  {
+   "doc_id": "DOC-CAM-CP-PHX-BIP-01;DOC-CMA-CP-PHX-BIP-01;DOC-ICMIN-2026-07",
+   "kind": "seed link CAP-046",
+   "detail": "project over budget and late: CP-PHX-BIP-01"
+  },
+  {
+   "doc_id": "DOC-CAM-CP-KCY-BBP-02;DOC-CMA-CP-KCY-BBP-02;DOC-ICMIN-2025-12",
+   "kind": "seed link CAP-047",
+   "detail": "unspent commitments on hold: CP-KCY-BBP-02"
+  },
+  {
+   "doc_id": "DOC-CAM-CP-SAN-VLS-DEV;DOC-CMA-CP-SAN-VLS-DEV;DOC-ICMIN-2024-03",
+   "kind": "seed link CAP-048",
+   "detail": "project on budget (control) (control): CP-SAN-VLS-DEV"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-GLP-001;DOC-LSE-L-HOU-GLP-002;DOC-LSE-L-HOU-GLP-004;DOC-ICM-HOU-GLP;DOC-APR-APR-HOU-GLP-1;DOC-APR-APR-HOU-GLP-2;DOC-APR-APR-HOU-GLP-5;DOC-APR-APR-HOU-GLP-6;DOC-PMA-HOU-GLP;DOC-ICMIN-2022-05",
+   "kind": "seed link CAP-049",
+   "detail": "IC underwriting failed: HOU-GLP, IC-HOU-GLP"
+  },
+  {
+   "doc_id": "DOC-LSE-L-SLC-CDC-002;DOC-LNA-LN-11;DOC-GTY-G-014;DOC-ICM-SLC-CDC;DOC-APR-APR-SLC-CDC-1;DOC-APR-APR-SLC-CDC-2;DOC-APR-APR-SLC-CDC-5;DOC-APR-APR-SLC-CDC-8;DOC-CC-LN-11-2025-Q4;DOC-CC-LN-11-2026-Q1;DOC-CC-LN-11-2026-Q2;DOC-CC-LN-11-2026-Q3;DOC-PMA-SLC-CDC;DOC-ICMIN-2019-12",
+   "kind": "seed link CAP-050",
+   "detail": "IC underwriting failed: SLC-CDC, IC-SLC-CDC"
+  },
+  {
+   "doc_id": "DOC-LSE-L-CHI-HCP-001;DOC-ICM-CHI-HCP;DOC-APR-APR-CHI-HCP-1;DOC-APR-APR-CHI-HCP-2;DOC-APR-APR-CHI-HCP-5;DOC-APR-APR-CHI-HCP-8;DOC-APR-APR-CHI-HCP-9;DOC-PMA-CHI-HCP;DOC-ICMIN-2018-12",
+   "kind": "seed link CAP-051",
+   "detail": "IC underwriting failed: CHI-HCP, IC-CHI-HCP"
+  },
+  {
+   "doc_id": "DOC-LSE-L-HOU-RDC-001;DOC-LSE-L-HOU-RDC-002;DOC-ICM-HOU-RDC;DOC-APR-APR-HOU-RDC-1;DOC-APR-APR-HOU-RDC-2;DOC-APR-APR-HOU-RDC-5;DOC-APR-APR-HOU-RDC-8;DOC-PMA-HOU-RDC;DOC-ICMIN-2020-07",
+   "kind": "seed link CAP-052",
+   "detail": "IC underwriting failed: HOU-RDC, IC-HOU-RDC"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-CIP-002;DOC-LSE-L-DEN-CIP-003;DOC-ICM-DEN-CIP;DOC-CAM-CP-DEN-CIP-01;DOC-APR-APR-DEN-CIP-1;DOC-APR-APR-DEN-CIP-2;DOC-APR-APR-DEN-CIP-5;DOC-PMA-DEN-CIP;DOC-CMA-CP-DEN-CIP-01;DOC-ICMIN-2022-12;DOC-ICMIN-2025-06",
+   "kind": "seed link CAP-053",
+   "detail": "IC underwriting failed: DEN-CIP, IC-DEN-CIP"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-SLT-003;DOC-OWN-OWN-0051;DOC-ICM-DEN-SLT;DOC-APR-APR-DEN-SLT-1;DOC-APR-APR-DEN-SLT-2;DOC-APR-APR-DEN-SLT-5;DOC-APR-APR-DEN-SLT-8;DOC-APR-APR-DEN-SLT-9;DOC-PMA-DEN-SLT;DOC-ICMIN-2019-06",
+   "kind": "seed link CAP-054",
+   "detail": "IC underwriting met (control) (control): DEN-SLT, IC-DEN-SLT"
+  },
+  {
+   "doc_id": "DOC-LSE-L-FTW-SLC-001;DOC-LSE-L-FTW-SLC-004;DOC-EST-L-FTW-SLC-004;DOC-LNA-LN-21;DOC-GTY-G-030;DOC-ICM-FTW-SLC;DOC-APR-APR-FTW-SLC-1;DOC-APR-APR-FTW-SLC-2;DOC-APR-APR-FTW-SLC-5;DOC-APR-APR-FTW-SLC-6;DOC-CC-LN-21-2025-Q4;DOC-CC-LN-21-2026-Q1;DOC-CC-LN-21-2026-Q2;DOC-CC-LN-21-2026-Q3;DOC-PMA-FTW-SLC;DOC-ICMIN-2022-01",
+   "kind": "seed link CAP-055",
+   "detail": "IC underwriting met (control) (control): FTW-SLC, IC-FTW-SLC"
+  },
+  {
+   "doc_id": "DOC-FND-JV-TIDEWATER;DOC-OWN-OWN-0088;DOC-ICM-BOS-MOC;DOC-ICM-BOS-COP;DOC-ICM-DEN-SLO;DOC-ICM-SAN-ROC;DOC-ICM-DEN-BOC;DOC-ICM-TPA-MVP;DOC-ICM-PHX-CHT;DOC-ICM-ORL-VPX;DOC-ICM-PHX-PWT;DOC-ICM-SAN-LTX;DOC-ICM-AUS-CPX;DOC-ICM-SAN-VLS;DOC-ICM-AUS-MHI;DOC-ICM-AUS-SIC;DOC-ICM-RDU-LLX;DOC-ICM-RDU-LHS;DOC-ICM-SAN-ELS;DOC-ICM-BOS-CSC",
+   "kind": "seed link OPS-056",
+   "detail": "JV fee wrong base: JV-TIDEWATER"
+  },
+  {
+   "doc_id": "DOC-FND-JV-NORTHWALL;DOC-ICM-FTW-EFL;DOC-ICM-KCY-MRD;DOC-ICM-SLC-CDC;DOC-ICM-ORL-WBI;DOC-ICM-KCY-ABP;DOC-ICM-NSH-SLC;DOC-ICM-CHI-HCP;DOC-ICM-HOU-RDC;DOC-ICM-SLC-LRL;DOC-ICM-DEN-CIP;DOC-ICM-KCY-BBP;DOC-ICM-FTW-SLC;DOC-ICM-KCY-BIC;DOC-ICM-ORL-TLP;DOC-ICM-CMH-WLC;DOC-ICM-CLT-CGT;DOC-ICM-ATL-MCP;DOC-ICM-CMH-NCP;DOC-ICM-KCY-WLC",
+   "kind": "seed link OPS-057",
+   "detail": "JV CM fee over per-project cap: JV-NORTHWALL, CP-KCY-MRD-01"
+  },
+  {
+   "doc_id": "DOC-FND-JV-NORTHWALL;DOC-ICM-FTW-EFL;DOC-ICM-KCY-MRD;DOC-ICM-SLC-CDC;DOC-ICM-ORL-WBI;DOC-ICM-KCY-ABP;DOC-ICM-NSH-SLC;DOC-ICM-CHI-HCP;DOC-ICM-HOU-RDC;DOC-ICM-SLC-LRL;DOC-ICM-DEN-CIP;DOC-ICM-KCY-BBP;DOC-ICM-FTW-SLC;DOC-ICM-KCY-BIC;DOC-ICM-ORL-TLP;DOC-ICM-CMH-WLC;DOC-ICM-CLT-CGT;DOC-ICM-ATL-MCP;DOC-ICM-CMH-NCP;DOC-ICM-KCY-WLC",
+   "kind": "seed link OPS-058",
+   "detail": "JV AM fee cap applied (control) (control): JV-NORTHWALL"
+  },
+  {
+   "doc_id": "DOC-OWN-OWN-0044;DOC-FND-CPIF;DOC-OWN-OWN-0051",
+   "kind": "seed link OPS-059",
+   "detail": "ownership record lags legal transfer: E-CMH-LPT, E-CPIF"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ATL-ZHD-001;DOC-LSE-L-ATL-ZHD-002;DOC-LSE-L-ATL-ZHD-005;DOC-ICM-ATL-ZHD;DOC-CAM-CP-ATL-ZHD-01;DOC-APR-APR-ATL-ZHD-1;DOC-APR-APR-ATL-ZHD-2;DOC-APR-APR-ATL-ZHD-5;DOC-APR-APR-ATL-ZHD-7;DOC-PMA-ATL-ZHD;DOC-CMA-CP-ATL-ZHD-01;DOC-ICMIN-2021-01;DOC-ICMIN-2025-10",
+   "kind": "seed link TRA-060",
+   "detail": "tracker-rsf-mismatch: ATL-ZHD"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-WBT-001;DOC-LSE-L-PHX-WBT-002;DOC-LSE-L-PHX-WBT-003;DOC-LSE-L-PHX-WBT-004;DOC-LSE-L-PHX-WBT-005;DOC-LSE-L-PHX-WBT-007;DOC-LSE-L-PHX-WBT-009;DOC-LSE-L-PHX-WBT-011;DOC-ICM-PHX-WBT;DOC-APR-APR-PHX-WBT-1;DOC-APR-APR-PHX-WBT-2;DOC-APR-APR-PHX-WBT-5;DOC-APR-APR-PHX-WBT-8;DOC-APR-APR-PHX-WBT-10;DOC-PMA-PHX-WBT;DOC-ICMIN-2018-11",
+   "kind": "seed link TRA-061",
+   "detail": "tracker-rsf-mismatch: PHX-WBT"
+  },
+  {
+   "doc_id": "DOC-LSE-L-BOS-CBO-004;DOC-LSE-L-BOS-CBO-005;DOC-LSE-L-BOS-CBO-011;DOC-LNA-LN-H12;DOC-PAY-LN-H12;DOC-GTY-G-098;DOC-ICM-BOS-CBO;DOC-ICD-BOS-CBO;DOC-APR-APR-BOS-CBO-1;DOC-APR-APR-BOS-CBO-2;DOC-APR-APR-BOS-CBO-5;DOC-ICMIN-2018-11;DOC-ICMIN-2023-12",
+   "kind": "seed link TRA-062",
+   "detail": "tracker-status-stale: BOS-CBO"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-SPI-001;DOC-LSE-L-DEN-SPI-003;DOC-LSE-L-DEN-SPI-004;DOC-LNA-LN-10;DOC-GTY-G-010;DOC-ICM-DEN-SPI;DOC-CAM-CP-DEN-SPI-01;DOC-APR-APR-DEN-SPI-1;DOC-APR-APR-DEN-SPI-2;DOC-APR-APR-DEN-SPI-5;DOC-APR-APR-DEN-SPI-8;DOC-CC-LN-10-2025-Q4;DOC-CC-LN-10-2026-Q1;DOC-CC-LN-10-2026-Q2;DOC-CC-LN-10-2026-Q3;DOC-PMA-DEN-SPI;DOC-CMA-CP-DEN-SPI-01;DOC-ICMIN-2020-09;DOC-ICMIN-2024-10",
+   "kind": "seed link TRA-063",
+   "detail": "tracker-occupancy-stale: DEN-SPI"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-SPI-001;DOC-LSE-L-DEN-SPI-003;DOC-LSE-L-DEN-SPI-004;DOC-LNA-LN-10;DOC-GTY-G-010;DOC-ICM-DEN-SPI;DOC-CAM-CP-DEN-SPI-01;DOC-APR-APR-DEN-SPI-1;DOC-APR-APR-DEN-SPI-2;DOC-APR-APR-DEN-SPI-5;DOC-APR-APR-DEN-SPI-8;DOC-CC-LN-10-2025-Q4;DOC-CC-LN-10-2026-Q1;DOC-CC-LN-10-2026-Q2;DOC-CC-LN-10-2026-Q3;DOC-PMA-DEN-SPI;DOC-CMA-CP-DEN-SPI-01;DOC-ICMIN-2020-09;DOC-ICMIN-2024-10",
+   "kind": "seed link OPS-064",
+   "detail": "extraction scope failing: DEN-SPI"
+  },
+  {
+   "doc_id": "DOC-LSE-L-NSH-HVC-001;DOC-LSE-L-NSH-HVC-004;DOC-LSE-L-NSH-HVC-005;DOC-LSE-L-NSH-HVC-007;DOC-LSE-L-NSH-HVC-008;DOC-LSE-L-NSH-HVC-009;DOC-LSE-L-NSH-HVC-011;DOC-LSE-L-NSH-HVC-012;DOC-LSE-L-NSH-HVC-013;DOC-LSE-L-NSH-HVC-015;DOC-LSE-L-NSH-HVC-017;DOC-LSE-L-NSH-HVC-019;DOC-LSE-L-NSH-HVC-020;DOC-LSE-L-NSH-HVC-022;DOC-LSE-L-NSH-HVC-024;DOC-LSE-L-NSH-HVC-026;DOC-LSE-L-NSH-HVC-028;DOC-LSE-L-NSH-HVC-029;DOC-LSE-L-NSH-HVC-031;DOC-LSE-L-NSH-HVC-033",
+   "kind": "seed link OPS-065",
+   "detail": "open period flatters budget: NSH-HVC, PHX-BIP, SLC-FLP, DEN-SLT, KCY-BBP, HOU-EIC, ORL-TLP, CMH-WLC, SLC-KBP, IND-GCP, DEN-CLC, TPA-TDC, HOU-IPX, ORL-SPX, PHX-CHT, SEA-TCC, AUS-ERP, PHX-PWT, SAN-LTX, SLC-HPS, SAN-LPT, SEA-CQX, DEN-BEX, DEN-SIC, DEN-HCI"
+  },
+  {
+   "doc_id": "DOC-PMA-ORL-WBI;DOC-PMA-ORL-TLP;DOC-PMA-BOS-MOC;DOC-PMA-BOS-COP;DOC-PMA-ORL-SHO;DOC-PMA-BOS-HCO;DOC-PMA-ORL-SPX;DOC-PMA-RDU-SCX;DOC-PMA-ORL-VPX;DOC-PMA-AUS-ERP;DOC-PMA-BOS-HPP;DOC-PMA-ORL-VFC;DOC-PMA-AUS-CPX;DOC-PMA-AUS-BTC;DOC-PMA-RDU-TSC;DOC-PMA-RDU-YVX;DOC-PMA-RDU-STC;DOC-PMA-ORL-ECX;DOC-PMA-RDU-SUC;DOC-PMA-RDU-WSC",
+   "kind": "seed link OPS-066",
+   "detail": "incident-cluster: V-0046, PMF-CCR, ORL-WBI, ORL-TLP, BOS-MOC, BOS-COP, ORL-SHO, BOS-HCO, ORL-SPX, RDU-SCX, ORL-VPX, AUS-ERP, BOS-HPP, ORL-VFC, AUS-CPX, AUS-BTC, RDU-TSC, RDU-YVX, RDU-STC, ORL-ECX, RDU-SUC, RDU-WSC, RDU-BEX, AUS-MHI, AUS-SIC, RDU-LLX, RDU-LHS, BOS-CSC, RDU-CSC, RDU-KRP"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DEN-LPT-004;DOC-EST-L-DEN-LPT-004",
+   "kind": "seed link TRA-067",
+   "detail": "tracker-pipeline-unsupported: L-DEN-LPT-004, T-1604"
+  },
+  {
+   "doc_id": "DOC-LSE-L-DAL-TCO-001;DOC-LSA-L-DAL-TCO-001-A1;DOC-LSA-L-DAL-TCO-001-A2;DOC-LGU-L-DAL-TCO-001;DOC-EST-L-DAL-TCO-001",
+   "kind": "seed link TRA-068",
+   "detail": "tracker-watchlist-note: T-1001"
+  },
+  {
+   "doc_id": "DOC-LSE-L-PHX-TSX-012;DOC-CAM-L-PHX-TSX-012-2025",
+   "kind": "seed link FOR-071",
+   "detail": "chronic late payer, fully collected (control) (control): L-PHX-TSX-012, T-5857"
+  },
+  {
+   "doc_id": "DOC-FND-JV-NORTHWALL;DOC-ICM-FTW-EFL;DOC-ICM-KCY-MRD;DOC-ICM-SLC-CDC;DOC-ICM-ORL-WBI;DOC-ICM-KCY-ABP;DOC-ICM-NSH-SLC;DOC-ICM-CHI-HCP;DOC-ICM-HOU-RDC;DOC-ICM-SLC-LRL;DOC-ICM-DEN-CIP;DOC-ICM-KCY-BBP;DOC-ICM-FTW-SLC;DOC-ICM-KCY-BIC;DOC-ICM-ORL-TLP;DOC-ICM-CMH-WLC;DOC-ICM-CLT-CGT;DOC-ICM-ATL-MCP;DOC-ICM-CMH-NCP;DOC-ICM-KCY-WLC",
+   "kind": "seed link ACC-072",
+   "detail": "restricted JV economics: JV-NORTHWALL, JV-TIDEWATER"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ORL-WBI-002;DOC-LSE-L-ORL-WBI-004;DOC-LNA-LN-11;DOC-GTY-G-014;DOC-ICM-ORL-WBI;DOC-CAM-CP-ORL-WBI-01;DOC-APR-APR-ORL-WBI-1;DOC-APR-APR-ORL-WBI-2;DOC-APR-APR-ORL-WBI-4;DOC-CC-LN-11-2025-Q4;DOC-CC-LN-11-2026-Q1;DOC-CC-LN-11-2026-Q2;DOC-CC-LN-11-2026-Q3;DOC-PMA-ORL-WBI;DOC-CMA-CP-ORL-WBI-01;DOC-ICMIN-2023-12;DOC-ICMIN-2024-10",
+   "kind": "seed link OPS-073",
+   "detail": "overlapping risk signals (NOI, delinquency, rollover): ORL-WBI, L-ORL-WBI-001, L-ORL-WBI-002, T-5238, L-ORL-WBI-004"
+  },
+  {
+   "doc_id": "DOC-LSE-L-ATL-SIP-002;DOC-LSE-L-ATL-SIP-005;DOC-ICM-ATL-SIP;DOC-CAM-CP-ATL-SIP-01;DOC-APR-APR-ATL-SIP-1;DOC-APR-APR-ATL-SIP-2;DOC-APR-APR-ATL-SIP-5;DOC-APR-APR-ATL-SIP-7;DOC-PMA-ATL-SIP;DOC-CMA-CP-ATL-SIP-01;DOC-ICMIN-2021-05;DOC-ICMIN-2024-02",
+   "kind": "seed link OPS-074",
+   "detail": "overlapping risk signals (NOI, delinquency, rollover): ATL-SIP, L-ATL-SIP-004, L-ATL-SIP-002, T-5364, L-ATL-SIP-005"
+  },
+  {
+   "doc_id": "DOC-LSE-L-BOS-COP-001;DOC-LSE-L-BOS-COP-002;DOC-ICM-BOS-COP;DOC-CAM-CP-BOS-COP-01;DOC-APR-APR-BOS-COP-1;DOC-APR-APR-BOS-COP-2;DOC-APR-APR-BOS-COP-5;DOC-APR-APR-BOS-COP-7;DOC-PMA-BOS-COP;DOC-CMA-CP-BOS-COP-01;DOC-ICMIN-2021-03;DOC-ICMIN-2024-11",
+   "kind": "seed link OPS-075",
+   "detail": "overlapping risk signals (NOI, delinquency, rollover): BOS-COP, L-BOS-COP-003, L-BOS-COP-001, T-5444, L-BOS-COP-002"
+  },
+  {
+   "doc_id": "DOC-LSE-L-RDU-CSC-001;DOC-LSE-L-RDU-CSC-003;DOC-LNA-LN-72;DOC-RCP-LN-72;DOC-GTY-G-086;DOC-ICM-RDU-CSC;DOC-APR-APR-RDU-CSC-1;DOC-APR-APR-RDU-CSC-2;DOC-APR-APR-RDU-CSC-5;DOC-APR-APR-RDU-CSC-6;DOC-CC-LN-72-2026-Q1;DOC-CC-LN-72-2026-Q2;DOC-CC-LN-72-2026-Q3;DOC-PMA-RDU-CSC;DOC-ICMIN-2022-08",
+   "kind": "seed link OPS-076",
+   "detail": "two of three risk signals (control) (control): RDU-CSC, L-RDU-CSC-002, L-RDU-CSC-003, T-6429"
+  }
+ ]
+}

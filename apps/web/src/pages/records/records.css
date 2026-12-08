@@ -1,0 +1,58 @@
+/* Records: the stage chart keeps its black-and-gold LED look on a solid card; the document reader. */
+.vr-stagecard {
+  --ink: #0a0a0c;
+  --surface: #141416;
+  --surface-2: #18181b;
+  --line: #26262a;
+  --line-strong: #34343a;
+  --text: #f2f2f0;
+  --muted: #8e8e93;
+  --dim: #5c5c62;
+  --accent: #f5c451;
+  --accent-lit: #ffe3a1;
+  --risk: #ff5c5c;
+  --watch: #ff9f43;
+  --good: #4ade80;
+  --mono: "Geist Mono", "SF Mono", ui-monospace, Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  background: #0a0a0c;
+  color: #f2f2f0;
+  border-radius: var(--radius-region, 20px);
+  padding: 16px 12px 8px;
+  font-variant-numeric: tabular-nums;
+}
+.vr-stagecard .vs-trend__end { font-size: 22px; }
+.vr-stagecard .vs-axis { font-size: 14px; }
+
+/* Document reader */
+.vr-paper { position: relative; overflow: hidden; }
+.vr-paper[data-draft="true"]::before {
+  content: "DRAFT";
+  position: absolute;
+  top: 160px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-24deg);
+  font-size: clamp(96px, 16vw, 200px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--status-error, #ff5c5c);
+  opacity: 0.07;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.vr-prose { font-size: 15.5px; line-height: 1.7; max-width: 72ch; overflow-wrap: anywhere; }
+.vr-prose h1 { font-size: 1.5rem; margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+.vr-prose h2 { font-size: 1.125rem; margin: 2rem 0 0.5rem; }
+.vr-prose h3 { font-size: 1rem; margin: 1.5rem 0 0.4rem; }
+.vr-prose p { margin: 0 0 0.85rem; }
+.vr-prose blockquote { margin: 0 0 1rem; padding: 0.6rem 0.9rem; border-radius: var(--radius-panel, 14px); background: var(--surface-muted); color: var(--muted-foreground); font-size: 0.875rem; }
+.vr-prose ul, .vr-prose ol { margin: 0 0 1rem; padding-left: 1.3rem; }
+.vr-prose table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+.vr-prose th, .vr-prose td { text-align: left; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--line, rgba(127,127,127,0.2)); vertical-align: top; }
+.vr-prose th { color: var(--muted-foreground); font-weight: 500; font-size: 0.75rem; }
+.vr-prose .vr-tablescroll { overflow-x: auto; }
+.vr-clause { position: relative; scroll-margin-top: 120px; border-radius: var(--radius-panel, 14px); margin: 0 -0.6rem 0.6rem; padding: 0.35rem 0.6rem; transition: background-color 300ms; }
+.vr-clause:target, .vr-clause.is-target { background: color-mix(in oklch, var(--color-primary) 14%, transparent); }
+.vr-clause__ref { font-weight: 700; color: var(--color-primary); text-decoration: none; font-variant-numeric: tabular-nums; }
+.vr-clause__ref:hover { text-decoration: underline; }
+.vr-outline a { text-decoration: none; }

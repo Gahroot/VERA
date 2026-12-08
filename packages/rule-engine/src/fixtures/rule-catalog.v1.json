@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "catalog_key": "vera.business-rules",
+  "catalog_version": "1.0.1",
+  "published_at": "2026-07-02T00:00:00Z",
+  "security_labels": [],
+  "required_inputs": [
+    {
+      "required_input_key": "loan.current_balance",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Current loan balance",
+      "description": "The resolved current outstanding principal balance for the loan.",
+      "semantic_kind": "field",
+      "semantic_ref": { "key": "loan.current_balance", "version": "1.0.0" },
+      "value_type": "decimal",
+      "missing_behavior": "unavailable"
+    },
+    {
+      "required_input_key": "loan.maturity_date",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Loan maturity date",
+      "description": "The resolved contractual maturity date for the loan.",
+      "semantic_kind": "field",
+      "semantic_ref": { "key": "loan.maturity_date", "version": "1.0.0" },
+      "value_type": "date",
+      "missing_behavior": "unavailable"
+    },
+    {
+      "required_input_key": "query.as_of_date",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Evaluation date",
+      "description": "The local date on which the maturity exposure is evaluated.",
+      "semantic_kind": "fact",
+      "semantic_ref": { "key": "query.as_of_date", "version": "1.0.0" },
+      "value_type": "date",
+      "missing_behavior": "error"
+    },
+    {
+      "required_input_key": "loan.extension_exercised",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Extension exercised",
+      "description": "Whether an available loan extension has been validly exercised.",
+      "semantic_kind": "field",
+      "semantic_ref": { "key": "loan.extension_exercised", "version": "1.0.0" },
+      "value_type": "boolean",
+      "missing_behavior": "unavailable"
+    }
+  ],
+  "thresholds": [
+    {
+      "threshold_key": "loan.material_balance",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Material loan balance",
+      "description": "A current loan balance at or above one million US dollars.",
+      "input_ref": { "key": "loan.current_balance", "version": "1.0.0" },
+      "test": {
+        "kind": "single",
+        "operator": "greater_than_or_equal",
+        "value": { "kind": "decimal", "value": "1000000", "unit": null, "currency": "USD" }
+      }
+    }
+  ],
+  "date_operations": [
+    {
+      "date_operation_key": "loan.days_until_maturity",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Days until maturity",
+      "description": "Whole calendar days from the evaluation date through contractual maturity.",
+      "operation": {
+        "kind": "difference",
+        "from_input_ref": { "key": "query.as_of_date", "version": "1.0.0" },
+        "to_input_ref": { "key": "loan.maturity_date", "version": "1.0.0" },
+        "unit": "day",
+        "rounding": "floor"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "condition_key": "loan.material_maturity_within_180_days",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Material maturity within 180 days",
+      "description": "The balance is material and the loan matures within the next 180 days.",
+      "root": {
+        "kind": "all",
+        "conditions": [
+          {
+            "kind": "threshold",
+            "threshold_ref": { "key": "loan.material_balance", "version": "1.0.0" }
+          },
+          {
+            "kind": "date_operation",
+            "date_operation_ref": { "key": "loan.days_until_maturity", "version": "1.0.0" },
+            "operator": "less_than_or_equal",
+            "value": { "kind": "integer", "value": "180", "unit": "day" }
+          }
+        ]
+      }
+    },
+    {
+      "condition_key": "loan.extension_already_exercised",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Extension already exercised",
+      "description": "The borrower has validly exercised the applicable extension option.",
+      "root": {
+        "kind": "comparison",
+        "input_ref": { "key": "loan.extension_exercised", "version": "1.0.0" },
+        "operator": "equal",
+        "value": { "kind": "boolean", "value": true }
+      }
+    }
+  ],
+  "citations": [
+    {
+      "citation_key": "policy.debt_maturity_monitoring",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Debt maturity monitoring policy",
+      "description": "Internal policy authority for monitoring material near-term debt maturities.",
+      "source_kind": "policy",
+      "source_uri": "sharepoint://Company Management/Debt Management/Policies/Debt Maturity Monitoring.pdf",
+      "locator": { "kind": "section", "value": "Material maturities" },
+      "excerpt": null
+    },
+    {
+      "citation_key": "policy.debt_extension_treatment",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Debt extension treatment",
+      "description": "Internal policy authority for excluding validly extended maturities.",
+      "source_kind": "policy",
+      "source_uri": "sharepoint://Company Management/Debt Management/Policies/Debt Maturity Monitoring.pdf",
+      "locator": { "kind": "clause", "value": "Exercised extensions" },
+      "excerpt": null
+    }
+  ],
+  "ownerships": [
+    {
+      "ownership_key": "company.debt_management",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Debt management rule ownership",
+      "description": "Accountability for debt monitoring rules and their governed inputs.",
+      "business_owner_keys": ["team.debt_management"],
+      "data_steward_keys": ["role.debt_data_steward"],
+      "technical_owner_keys": ["team.data_platform"],
+      "approver_keys": ["role.chief_financial_officer"],
+      "security_labels": []
+    }
+  ],
+  "exceptions": [
+    {
+      "exception_key": "loan.exclude_exercised_extension",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Exclude exercised extension",
+      "description": "Suppress the near-term maturity alert when the extension was validly exercised.",
+      "priority": 100,
+      "condition_ref": { "key": "loan.extension_already_exercised", "version": "1.0.0" },
+      "resolution": { "kind": "exclude" },
+      "citation_refs": [{ "key": "policy.debt_extension_treatment", "version": "1.0.0" }]
+    }
+  ],
+  "rules": [
+    {
+      "rule_key": "loan.flag_material_near_term_maturity",
+      "metadata": {
+        "version": "1.0.0",
+        "effective_from": "2026-08-03",
+        "effective_to": null,
+        "supersedes_version": null
+      },
+      "label": "Flag material near-term maturity",
+      "description": "Flag a material loan balance that reaches contractual maturity within 180 days.",
+      "condition_ref": { "key": "loan.material_maturity_within_180_days", "version": "1.0.0" },
+      "required_input_refs": [
+        { "key": "loan.current_balance", "version": "1.0.0" },
+        { "key": "loan.maturity_date", "version": "1.0.0" },
+        { "key": "query.as_of_date", "version": "1.0.0" },
+        { "key": "loan.extension_exercised", "version": "1.0.0" }
+      ],
+      "exception_refs": [{ "key": "loan.exclude_exercised_extension", "version": "1.0.0" }],
+      "citation_refs": [{ "key": "policy.debt_maturity_monitoring", "version": "1.0.0" }],
+      "ownership_ref": { "key": "company.debt_management", "version": "1.0.0" },
+      "approval": {
+        "state": "approved",
+        "submitted_by": "role.debt_data_steward",
+        "submitted_at": "2026-08-03T14:00:00Z",
+        "decision_by": "role.chief_financial_officer",
+        "decision_at": "2026-08-03T15:00:00Z",
+        "decision_note": "Approved for the initial governed debt monitoring catalog."
+      },
+      "outcome": {
+        "outcome_key": "loan.near_term_maturity",
+        "label": "Material maturity within 180 days",
+        "severity": "critical"
+      },
+      "security_labels": []
+    }
+  ]
+}

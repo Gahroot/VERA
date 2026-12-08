@@ -1,0 +1,28 @@
+/* Host for the stage's visuals and evidence drawer inside workspace pages (their tokens, not their full-screen frame). */
+.vera-stage.vd-host {
+  position: relative;
+  inset: auto;
+  overflow: visible;
+  background: transparent;
+  font-size: 15px;
+  line-height: 1.5;
+  min-width: 0;
+}
+.vera-stage.vd-host::after { display: none; }
+.vera-stage.vd-host--drawer { position: static; }
+.vd-host .vs-panel { margin: 0; padding: 18px 18px 16px; min-width: 0; overflow-x: auto; border-radius: var(--radius-region, 20px); }
+.vd-host .vs-panel__title { font-size: 17px; }
+.vd-host .vs-panel__head { margin-bottom: 14px; padding-bottom: 10px; border-bottom: 0; }
+.vd-host .vs-eyebrow { text-transform: none; letter-spacing: 0; font-size: 12.5px; font-weight: 560; }
+.vd-host .vs-eyebrow::before { content: none; }
+.vd-fig .vs-fig { font: inherit; color: inherit; }
+/* Dense visuals keep a readable width and scroll inside their panel rather than squeezing. */
+.vd-host .vs-heat { min-width: 560px; }
+.vd-host .vs-cmp { min-width: 520px; }
+.vd-host .vs-table { min-width: 640px; }
+.vd-host .vs-tablewrap { overflow-x: auto; }
+.vd-host .vs-eyebrow { font-family: inherit; }
+@media (max-width: 520px) {
+  .vd-host .vs-panel { padding: 14px 12px; }
+  .vd-host .vs-table { font-size: 13.5px; }
+}

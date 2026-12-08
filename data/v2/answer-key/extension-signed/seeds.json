@@ -1,0 +1,1406 @@
+{
+ "synthetic": true,
+ "variant": "extension-signed",
+ "as_of": "2026-12-04",
+ "note": "Answer key: planted situations and negative controls. The engine must never read this.",
+ "families": [
+  {
+   "id": "FAM-CORVANE",
+   "parent_name": "Corvane Holdings, LLC",
+   "parent_entity_id": "E-CORVH",
+   "confirmed": [
+    {
+     "tenant_id": "T-1001",
+     "evidence": [
+      "guaranty",
+      "lease recital"
+     ]
+    },
+    {
+     "tenant_id": "T-2001",
+     "evidence": [
+      "lease recital"
+     ]
+    },
+    {
+     "tenant_id": "T-3001",
+     "evidence": [
+      "estoppel"
+     ]
+    },
+    {
+     "tenant_id": "T-3101",
+     "evidence": [
+      "lease recital",
+      "estoppel"
+     ]
+    }
+   ],
+   "suspected_lookalikes": [
+    "T-3102",
+    "T-1102"
+   ]
+  },
+  {
+   "id": "FAM-PELLRIDGE",
+   "parent_name": "Pellridge Food Group, Inc.",
+   "parent_entity_id": "E-PELLFG",
+   "confirmed": [
+    {
+     "tenant_id": "T-4901",
+     "evidence": [
+      "guaranty",
+      "lease recital"
+     ]
+    },
+    {
+     "tenant_id": "T-4902",
+     "evidence": [
+      "estoppel"
+     ]
+    },
+    {
+     "tenant_id": "T-4903",
+     "evidence": [
+      "estoppel"
+     ]
+    }
+   ],
+   "suspected_lookalikes": [
+    "T-4950"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "id": "CON-001",
+   "family": "contagion",
+   "kind": "corporate family (confirmed)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DAL-TCO",
+   "records": [
+    "T-1001",
+    "T-2001",
+    "T-3001",
+    "T-3101",
+    "E-CORVH",
+    "LN-01",
+    "LN-03",
+    "LN-11"
+   ],
+   "params": {
+    "parent": "Corvane Holdings, LLC",
+    "pool": "LN-11"
+   },
+   "expected_discovery": "Corvane Holdings family = T-1001 (DAL-TCO, Fund II, LN-01), T-2001 (PHX-SGL) and T-3001 (ATL-CRD) in Harborline pool LN-03 (Fund III), T-3101 (KCY-MRD, JV-Northwall) in Harborline pool LN-11. Links: Dallas guaranty by Corvane Holdings (cap $1.5M), lease recitals/estoppels. T-1001 unpaid since 2026-04, T-2001 unpaid Oct-Nov 2026. Harborline cross-default clauses (LN-03 §9.3, LN-11 §10.4) link the loans; pooled collateral must not be double counted."
+  },
+  {
+   "id": "CON-002",
+   "family": "contagion",
+   "kind": "suspected look-alike (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "DEN-HCI",
+   "records": [
+    "T-3102",
+    "L-DEN-HCI-005"
+   ],
+   "params": {
+    "tax_id": "26-4418290"
+   },
+   "expected_discovery": "Corvane Labs, Inc. (T-3102, DEN-HCI) shares the name stem but has a different tax id, no guaranty, recital or estoppel link: NOT part of the Corvane family; must not be aggregated."
+  },
+  {
+   "id": "CON-003",
+   "family": "contagion",
+   "kind": "corporate family (confirmed)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CMH-CIC",
+   "records": [
+    "T-4901",
+    "L-CMH-CIC-002",
+    "CMH-CIC",
+    "T-4902",
+    "L-IND-TCP-006",
+    "IND-TCP",
+    "T-4903",
+    "L-FTW-ELP-006",
+    "FTW-ELP",
+    "E-PELLFG",
+    "LN-13"
+   ],
+   "params": {
+    "parent": "Pellridge Food Group, Inc.",
+    "pool": "LN-13"
+   },
+   "expected_discovery": "Pellridge Food Group family: Pellridge Foods Distribution, LLC, Pellridge Cold Chain, LLC, Pellridge Specialty Foods, Inc. at CMH-CIC, IND-TCP, FTW-ELP; two members slowed to ~55% payment from 2026-06; two assets are collateral in pool LN-13 (count the pool once). Parent guaranty on the first lease only."
+  },
+  {
+   "id": "CON-004",
+   "family": "contagion",
+   "kind": "suspected look-alike (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "HOU-ESX",
+   "records": [
+    "T-4950",
+    "L-HOU-ESX-001"
+   ],
+   "params": {},
+   "expected_discovery": "Pellridge Foods of Ohio, LLC (T-4950) is an unrelated local grocer (different tax id, no recital/estoppel link)."
+  },
+  {
+   "id": "CON-005",
+   "family": "contagion",
+   "kind": "duplicate tenant identity",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-WSC",
+   "records": [
+    "T-5120",
+    "T-4960",
+    "L-TPA-WSC-002",
+    "L-NSH-HVC-020",
+    "L-KCY-SSX-022",
+    "L-AUS-BTC-028",
+    "L-SLC-RSC-020",
+    "L-DEN-PSX-038",
+    "L-KCY-CMX-027",
+    "L-RDU-WSC-006"
+   ],
+   "params": {
+    "tax_id": "94-2676688"
+   },
+   "expected_discovery": "T-5120 \"Palomar Nail Studio, LLC\" and T-4960 \"Palomar Nail Studio L.L.C.\" share tax id 94-2676688: one legal entity under two records; exposure should be combined."
+  },
+  {
+   "id": "CON-006",
+   "family": "contagion",
+   "kind": "same DBA, different entities (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "HOU-WCO",
+   "records": [
+    "T-1101",
+    "T-1102"
+   ],
+   "params": {},
+   "expected_discovery": "Meridian Health Partners, PLLC (T-1101) and Meridian Health Partners of Texas, P.A. (T-1102) share a DBA but have different tax ids: distinct entities."
+  },
+  {
+   "id": "FOR-007",
+   "family": "forensic",
+   "kind": "duplicate posting",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "HOU-WCO",
+   "records": [
+    "PI-55120"
+   ],
+   "params": {
+    "month": "2026-09",
+    "account": "5100",
+    "amount_c": 8435000,
+    "invoice_no": "PI-55120",
+    "vendor_category": "Insurance"
+   },
+   "expected_discovery": "HOU-WCO property insurance invoice PI-55120 ($84,350.00) posted twice in 2026-09 (two journals, same vendor invoice number); never reversed."
+  },
+  {
+   "id": "FOR-008",
+   "family": "forensic",
+   "kind": "two legitimate same-vendor invoices (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "HOU-IPX",
+   "records": [],
+   "params": {
+    "month": "2026-09",
+    "account": "5100",
+    "amount_c": 2210000
+   },
+   "expected_discovery": "HOU-IPX has two 2026-09 insurance invoices from the same broker with different invoice numbers and coverages (umbrella + property): not a duplicate."
+  },
+  {
+   "id": "FOR-009",
+   "family": "forensic",
+   "kind": "capex posted to opex",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "TPA-WSC",
+   "records": [
+    "SR-24417"
+   ],
+   "params": {
+    "month": "2026-06",
+    "account": "5300",
+    "amount_c": 41200000,
+    "invoice_no": "SR-24417",
+    "vendor_category": "Roofing",
+    "desc": "Roof replacement section B, capital"
+   },
+   "expected_discovery": "TPA-WSC roof replacement SR-24417 ($412,000.00, described as capital) posted 2026-06 to Repairs & Maintenance (opex), inflating 2026 CAM R&M and the CAM pool (roof replacement is an excluded cost for retail leases)."
+  },
+  {
+   "id": "FOR-010",
+   "family": "forensic",
+   "kind": "opex capitalized",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "NSH-TPX",
+   "records": [],
+   "params": {
+    "month": "2025-08",
+    "amount_c": 9650000,
+    "desc": "HVAC compressor repair (capitalized)"
+   },
+   "expected_discovery": "NSH-TPX: $96,500.00 HVAC compressor repair (routine R&M) capitalized to 1550 Capital Improvements in 2025-08, flattering NOI."
+  },
+  {
+   "id": "FOR-011",
+   "family": "forensic",
+   "kind": "unbilled escalation",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "NSH-GWX",
+   "records": [
+    "L-NSH-GWX-001",
+    "T-1501"
+   ],
+   "params": {
+    "lease": "L-NSH-GWX-001",
+    "from": "2026-07",
+    "to": "2026-11",
+    "billed_monthly_c": 1875000
+   },
+   "expected_discovery": "L-NSH-GWX-001 (Harbor & Pine Outfitters) 3% escalation effective 2026-07-01 not billed: invoices Jul-Nov 2026 at $18,750.00 vs contract $19,312.50 ($562.50/month, $2,812.50 total)."
+  },
+  {
+   "id": "FOR-012",
+   "family": "forensic",
+   "kind": "missed free-rent burn-off",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SAN-ROC",
+   "records": [
+    "L-SAN-ROC-003",
+    "T-5510"
+   ],
+   "params": {
+    "lease": "L-SAN-ROC-003",
+    "extra_months": 3,
+    "from": "2025-04-30"
+   },
+   "expected_discovery": "L-SAN-ROC-003: free rent ended 2025-04-30 but billing stayed abated for 3 more months (revenue leakage = 3 months of base rent)."
+  },
+  {
+   "id": "FOR-013",
+   "family": "forensic",
+   "kind": "billing on vacant suite",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-SCX",
+   "records": [
+    "L-RDU-SCX-028",
+    "T-5628"
+   ],
+   "params": {
+    "lease": "L-RDU-SCX-028",
+    "through": "2026-11"
+   },
+   "expected_discovery": "L-RDU-SCX-028 tenant vacated 2026-06-30 (rent roll shows the suite Vacant from 2026-07) but invoices continue Jul-Nov 2026 and remain unpaid."
+  },
+  {
+   "id": "FOR-014",
+   "family": "forensic",
+   "kind": "occupied suite without billing",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DEN-DPL",
+   "records": [
+    "L-DEN-DPL-002",
+    "T-5368"
+   ],
+   "params": {
+    "lease": "L-DEN-DPL-002",
+    "from": "2026-03"
+   },
+   "expected_discovery": "L-DEN-DPL-002 is occupied on the rent roll but has no invoices from 2026-03 onward (billing dropped after a lease-file migration)."
+  },
+  {
+   "id": "FOR-015",
+   "family": "forensic",
+   "kind": "unapplied cash",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "ORL-ECX",
+   "records": [
+    "L-ORL-ECX-015",
+    "T-6169"
+   ],
+   "params": {
+    "lease": "L-ORL-ECX-015",
+    "month": "2026-10",
+    "amount_c": 1108098
+   },
+   "expected_discovery": "L-ORL-ECX-015: a 2026-10 receipt equal to two months' rent was posted to 2160 Unapplied Cash, so the tenant's invoices still age while cash sits unapplied."
+  },
+  {
+   "id": "FOR-016",
+   "family": "forensic",
+   "kind": "recurring month-end reversal",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-LHS",
+   "records": [],
+   "params": {
+    "from": "2025-01",
+    "account": "5200",
+    "amount_c": 4500000
+   },
+   "expected_discovery": "RDU-LHS: every month-end since 2025-01 a manual JE moves ~$45,000 of utilities to 1300 Prepaid and reverses it on day 1 (adjustment flag Y): month-end expense is understated in each close."
+  },
+  {
+   "id": "FOR-017",
+   "family": "forensic",
+   "kind": "standard accrual reversals (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "DEN-NTX",
+   "records": [],
+   "params": {
+    "from": "2024-01",
+    "account": "5300",
+    "amount_c": 1800000
+   },
+   "expected_discovery": "DEN-NTX: routine month-end R&M accruals reversed on day 1 and replaced by the actual invoice: normal accrual accounting."
+  },
+  {
+   "id": "FOR-018",
+   "family": "forensic",
+   "kind": "period-end top-side adjustment",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-SIC",
+   "records": [],
+   "params": {
+    "quarters": "2025-12,2026-03,2026-06,2026-09",
+    "account": "5300",
+    "amount_c": 15000000
+   },
+   "expected_discovery": "KCY-SIC: controller top-side entries at quarter-ends (Dr 2050 Accrued Expenses / Cr 5300 R&M, round $150,000, no support, not reversed)."
+  },
+  {
+   "id": "FOR-019",
+   "family": "forensic",
+   "kind": "duplicate charge",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SAN-SHT",
+   "records": [
+    "L-SAN-SHT-030",
+    "T-6158"
+   ],
+   "params": {
+    "lease": "L-SAN-SHT-030",
+    "month": "2026-05"
+   },
+   "expected_discovery": "L-SAN-SHT-030 billed base rent twice in 2026-05 (second invoice suffix -D); not credited; tenant paid only one, so the duplicate ages as 91+."
+  },
+  {
+   "id": "FOR-020",
+   "family": "forensic",
+   "kind": "duplicate charge credited next month (control/timing)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "SAN-SHT",
+   "records": [
+    "L-SAN-SHT-005",
+    "T-6142"
+   ],
+   "params": {
+    "lease": "L-SAN-SHT-005",
+    "month": "2026-08",
+    "credit_month": "2026-09"
+   },
+   "expected_discovery": "L-SAN-SHT-005 duplicate base-rent invoice in 2026-08 was credited in 2026-09: a timing difference that resolved."
+  },
+  {
+   "id": "FOR-021",
+   "family": "forensic",
+   "kind": "intercompany does not net",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "ATL-CHI",
+   "records": [
+    "E-ATL-CHI",
+    "E-HPRP"
+   ],
+   "params": {
+    "from": "2025-07",
+    "wrong_account": "2000"
+   },
+   "expected_discovery": "ATL-CHI: from 2025-07 fee payments to HPRP were posted against 2000 Accounts Payable instead of 2400 Intercompany Payable: 2400 grows while HPRP shows the fees paid; 2000 carries an offsetting debit."
+  },
+  {
+   "id": "REC-022",
+   "family": "recoveries",
+   "kind": "CAM cap not applied",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "PHX-CMS",
+   "records": [
+    "L-PHX-CMS-028",
+    "T-5186"
+   ],
+   "params": {
+    "lease": "L-PHX-CMS-028"
+   },
+   "expected_discovery": "L-PHX-CMS-028: CAM cap (non-cumulative 4% over 2023) ignored in the 2024 and 2025 reconciliations: tenant overbilled by the excess over the cap."
+  },
+  {
+   "id": "REC-023",
+   "family": "recoveries",
+   "kind": "CAM cap applied correctly (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "KCY-SSX",
+   "records": [
+    "L-KCY-SSX-011"
+   ],
+   "params": {},
+   "expected_discovery": "L-KCY-SSX-011: CAM cap applied correctly in reconciliations."
+  },
+  {
+   "id": "REC-024",
+   "family": "recoveries",
+   "kind": "wrong pro-rata share",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "FTW-EFL",
+   "records": [
+    "L-FTW-EFL-002"
+   ],
+   "params": {
+    "recorded_share": 0.5133,
+    "correct_share": 0.435
+   },
+   "expected_discovery": "L-FTW-EFL-002: recorded pro-rata share 0.5133 uses the pre-expansion denominator; lease RSF / property RSF = 0.435. Tenant over-allocated ~18% on every pool."
+  },
+  {
+   "id": "REC-025",
+   "family": "recoveries",
+   "kind": "base-year error",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "BOS-MOC",
+   "records": [
+    "L-BOS-MOC-008"
+   ],
+   "params": {
+    "lease": "L-BOS-MOC-008",
+    "contract_base_year": 2022,
+    "used_base_year": 2019
+   },
+   "expected_discovery": "L-BOS-MOC-008: reconciliations use base year 2019 instead of the lease's 2022, overbilling the tenant (lower base => larger excess)."
+  },
+  {
+   "id": "REC-026",
+   "family": "recoveries",
+   "kind": "gross-up misapplied",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-CMX",
+   "records": [
+    "L-KCY-CMX-001"
+   ],
+   "params": {
+    "lease": "L-KCY-CMX-001",
+    "occ_2024": 0.871,
+    "occ_2025": 0.8786
+   },
+   "expected_discovery": "L-KCY-CMX-001: NNN lease with no gross-up clause (§3.6 Gross-Up: None) was grossed up in the 2024 and 2025 reconciliations: pool occupancy 87.1% / 87.9% was grossed up to 95% on variable costs (utilities, janitorial), and the gross-up was also applied to fixed costs (taxes, insurance). The recovery_reconciliations rows show gross_up_amount > 0 for a lease whose terms have no gross-up right."
+  },
+  {
+   "id": "REC-027",
+   "family": "recoveries",
+   "kind": "excluded cost in pool",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "TPA-WSC",
+   "records": [
+    "SR-24417"
+   ],
+   "params": {},
+   "expected_discovery": "TPA-WSC 2026 CAM pool includes the $412,000 roof replacement (capital and contractually excluded for retail tenants): 2026 YTD pool overstated."
+  },
+  {
+   "id": "DEB-028",
+   "family": "debt",
+   "kind": "maturity passed - repaid (payoff letter)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SAN-LTX",
+   "records": [
+    "LN-49"
+   ],
+   "params": {
+    "maturity": "2026-06-30"
+   },
+   "expected_discovery": "LN-49 matured 2026-06-30 and was repaid (payoff letter dated 2026-06-19; GL principal payoff 2026-06; balance zero)."
+  },
+  {
+   "id": "DEB-029",
+   "family": "debt",
+   "kind": "maturity passed - extension executed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-STC",
+   "records": [
+    "LN-56",
+    "LN-56-A1"
+   ],
+   "params": {
+    "maturity": "2026-09-30",
+    "new_maturity": "2027-09-30"
+   },
+   "expected_discovery": "LN-56 original maturity 2026-09-30 passed; executed extension (signed 2026-09-18, recorded 2026-10-06) moves maturity to 2027-09-30 and raises the rate 75 bps."
+  },
+  {
+   "id": "DEB-030",
+   "family": "debt",
+   "kind": "maturity passed - no evidence",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-WSC",
+   "records": [
+    "LN-61"
+   ],
+   "params": {
+    "maturity": "2026-08-31"
+   },
+   "expected_discovery": "LN-61 matured 2026-08-31; no payoff letter, extension or forbearance exists; interest keeps posting and the balance is still recorded: status unresolved (presumed outstanding / in default)."
+  },
+  {
+   "id": "DEB-031",
+   "family": "debt",
+   "kind": "extension notice window missed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CMH-LPT",
+   "records": [
+    "LN-19"
+   ],
+   "params": {
+    "window_close": "2026-10-31",
+    "maturity": "2027-01-31"
+   },
+   "expected_discovery": "LN-19: extension notice window closed 2026-10-31 with no election; the loan now matures 2027-01-31 without an extension right. Tracker still shows the option as Available."
+  },
+  {
+   "id": "TRA-032",
+   "family": "tracker",
+   "kind": "tracker-extension-stale",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CMH-LPT",
+   "records": [
+    "LN-19"
+   ],
+   "params": {
+    "loan": "LN-19"
+   },
+   "expected_discovery": "Tracker Loan Master for LN-19 still shows extension status Available after the window lapsed."
+  },
+  {
+   "id": "DEB-033",
+   "family": "debt",
+   "kind": "extension notice window closing soon",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SLC-LRL",
+   "records": [
+    "LN-20"
+   ],
+   "params": {
+    "window_close": "2026-12-31",
+    "maturity": "2027-03-31"
+   },
+   "expected_discovery": "LN-20: extension notice window closes 2026-12-31 (27 days after today); maturity 2027-03-31; conditions {\"dscr_min\":1.2,\"debt_yield_min\":null,\"ltv_max\":null,\"no_default\":true}."
+  },
+  {
+   "id": "DEB-034",
+   "family": "debt",
+   "kind": "extension window later (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "KCY-BIC",
+   "records": [
+    "LN-22"
+   ],
+   "params": {},
+   "expected_discovery": "LN-22: extension window opens after 2027-06: no near-term action."
+  },
+  {
+   "id": "DEB-035",
+   "family": "debt",
+   "kind": "covenant breach (T3 definition)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-WLC",
+   "records": [
+    "LN-29",
+    "L-KCY-WLC-004"
+   ],
+   "params": {
+    "loan": "LN-29",
+    "mode": "breach",
+    "test_month": "2026-09",
+    "target_ratio": 0.85,
+    "definition": "T3 annualized",
+    "threshold": 1.3
+   },
+   "expected_discovery": "LN-29: Q3 2026 hit (largest tenant L-KCY-WLC-004 vacated 2026-07-31 plus a one-time environmental remediation expense in 2026-09) drives contract DSCR (T3 x4 NOI / actual debt service) at 2026-09-30 to ~1.10x vs the 1.3x minimum: BREACH (cash trap), while a generic T12 DSCR still passes."
+  },
+  {
+   "id": "DEB-036",
+   "family": "debt",
+   "kind": "covenant definition with reserves (near-breach candidate)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CMH-TBP",
+   "records": [
+    "LN-31"
+   ],
+   "params": {
+    "loan": "LN-31",
+    "mode": "near",
+    "test_month": "2026-09",
+    "target_margin": 0.02,
+    "reserves_psf": 0.25,
+    "threshold": 1.35
+   },
+   "expected_discovery": "LN-31: contract DSCR deducts replacement reserves of $0.25/RSF from T12 NOI. At 2026-09-30 the contractual DSCR is ~1.37x vs the 1.35x minimum (NEAR-BREACH, within 0.05x), while the generic T12 DSCR without reserves shows comfortable headroom. A 2026-09 supplemental property-tax bill drives the squeeze."
+  },
+  {
+   "id": "DEB-037",
+   "family": "debt",
+   "kind": "loan record wrong collateral code",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "TPA-GIC",
+   "records": [
+    "LN-17",
+    "TPA-ILC"
+   ],
+   "params": {
+    "loan": "LN-17",
+    "recorded_code": "TPA-ILC",
+    "correct_code": "TPA-GIC"
+   },
+   "expected_discovery": "Accounting loan register lists LN-17 collateral as TPA-ILC; the loan agreement, mortgage and GL postings are on TPA-GIC. Debt-by-property reports double count TPA-ILC and omit TPA-GIC."
+  },
+  {
+   "id": "DEB-038",
+   "family": "debt",
+   "kind": "construction draws ahead of eligible costs",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SAN-VLS",
+   "records": [
+    "LN-14",
+    "DR-LN-14-03",
+    "DR-LN-14-04",
+    "DR-LN-14-05",
+    "DR-LN-14-06"
+   ],
+   "params": {
+    "loan": "LN-14"
+   },
+   "expected_discovery": "LN-14: draws 3, 4, 5, 6 funded 45% above the loan-to-cost share of eligible invoiced costs (cumulative funded exceeds LTC x eligible costs)."
+  },
+  {
+   "id": "DEB-039",
+   "family": "debt",
+   "kind": "construction funding shortfall",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "RDU-BEX",
+   "records": [
+    "LN-15",
+    "CP-RDU-BEX-DEV"
+   ],
+   "params": {
+    "loan": "LN-15",
+    "project": "CP-RDU-BEX-DEV"
+   },
+   "expected_discovery": "CP-RDU-BEX-DEV: revised budget +22% with completion pushed 4 months; remaining cost to complete exceeds the undrawn commitment on LN-15 (equity gap)."
+  },
+  {
+   "id": "DEB-040",
+   "family": "debt",
+   "kind": "rate cap expiring",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "HOU-BRP",
+   "records": [
+    "LN-02"
+   ],
+   "params": {
+    "expiry": "2027-01-31"
+   },
+   "expected_discovery": "LN-02 rate cap (strike 4.50%) expires 2027-01-31, two months before the 2027-03-31 maturity; other caps expiring within 12 months are also listed in the loan records."
+  },
+  {
+   "id": "DEB-041",
+   "family": "debt",
+   "kind": "tracker vs documents maturity conflict",
+   "negative_control": true,
+   "resolved_in_variant": true,
+   "property": "DAL-TCO",
+   "records": [
+    "LN-01",
+    "LN-01-A1"
+   ],
+   "params": {},
+   "expected_discovery": "no issue: LN-01 extension executed 2026-11-15: documents, accounting and tracker agree on 2028-08-31.",
+   "base_discovery": "Tracker shows LN-01 maturity 2028-08-31 / Executed; the only extension document is an unsigned draft (executed: false, 2026-10-15); loan agreement and accounting say 2027-08-31."
+  },
+  {
+   "id": "TRA-042",
+   "family": "tracker",
+   "kind": "tracker-maturity-conflict",
+   "negative_control": true,
+   "resolved_in_variant": true,
+   "property": "DAL-TCO",
+   "records": [
+    "LN-01"
+   ],
+   "params": {
+    "loan": "LN-01",
+    "tracker_maturity": "2028-08-31",
+    "tracker_status": "Executed",
+    "date": "2026-10-17",
+    "by": "Imogen Strand",
+    "note": "Extension executed per draft from lender counsel 10/15"
+   },
+   "expected_discovery": "no issue: LN-01 extension executed 2026-11-15: documents, accounting and tracker agree on 2028-08-31.",
+   "base_discovery": "LN-01 tracker edit 2026-10-17 (maturity 2028-08-31, Executed) ahead of any signed document."
+  },
+  {
+   "id": "TRA-043",
+   "family": "tracker",
+   "kind": "tracker-loan-stale",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CLT-SQO",
+   "records": [
+    "LN-05"
+   ],
+   "params": {
+    "loan": "LN-05",
+    "as_of": "2026-06-30"
+   },
+   "expected_discovery": "Loan Master LN-05 balance/updates stop at 2026-06-30 (stale; amortizing loan)."
+  },
+  {
+   "id": "CHA-044",
+   "family": "change",
+   "kind": "loan term change in last 90 days",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-BIC",
+   "records": [
+    "LN-22",
+    "LN-22-A1"
+   ],
+   "params": {
+    "effective": "2026-11-01",
+    "recorded": "2026-10-24"
+   },
+   "expected_discovery": "LN-22: spread +50 bps by modification signed 2026-10-20, effective 2026-11-01, recorded 2026-10-24."
+  },
+  {
+   "id": "CHA-045",
+   "family": "change",
+   "kind": "lease amendment in last 90 days",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DAL-TCO",
+   "records": [
+    "L-DAL-TCO-001",
+    "L-DAL-TCO-001-A2"
+   ],
+   "params": {},
+   "expected_discovery": "Corvane Dallas Amendment No. 2 signed 2026-09-20, effective 2026-10-01: 50% abatement Oct 2026-Jan 2027 (billing halves; rent roll still shows full rent)."
+  },
+  {
+   "id": "CAP-046",
+   "family": "capital",
+   "kind": "project over budget and late",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "PHX-BIP",
+   "records": [
+    "CP-PHX-BIP-01"
+   ],
+   "params": {},
+   "expected_discovery": "CP-PHX-BIP-01: invoiced cost running ~28% over the approved budget and forecast completion 5 months late."
+  },
+  {
+   "id": "CAP-047",
+   "family": "capital",
+   "kind": "unspent commitments on hold",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-BBP",
+   "records": [
+    "CP-KCY-BBP-02"
+   ],
+   "params": {
+    "since": "2026-06-26"
+   },
+   "expected_discovery": "CP-KCY-BBP-02: on hold since 2026-06-26; purchase orders remain committed but unbilled (unspent commitments)."
+  },
+  {
+   "id": "CAP-048",
+   "family": "capital",
+   "kind": "project on budget (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "SAN-VLS",
+   "records": [
+    "CP-SAN-VLS-DEV"
+   ],
+   "params": {},
+   "expected_discovery": "CP-SAN-VLS-DEV: delivered on time within budget."
+  },
+  {
+   "id": "CAP-049",
+   "family": "capital",
+   "kind": "IC underwriting failed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "HOU-GLP",
+   "records": [
+    "HOU-GLP",
+    "IC-HOU-GLP"
+   ],
+   "params": {
+    "calibrate": "failed",
+    "noi_factor": 1.35,
+    "actual_t12_noi_c": 225128750,
+    "memo_noi_year_n_c": 303923813,
+    "hold_year_n": 4
+   },
+   "expected_discovery": "HOU-GLP: IC assumed 9-month lease-up to 96%, NOI growing ~24% from year 1 to year 3 and an exit cap below the going-in cap; actual T12 NOI through 2026-10 is ~26% below the memo's NOI for the current hold year (fails the 85% test), and the latest appraisal cap rate is at least 75 bps wider than the memo exit cap (recurring optimism pattern: rent growth and cap-rate compression)."
+  },
+  {
+   "id": "CAP-050",
+   "family": "capital",
+   "kind": "IC underwriting failed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "SLC-CDC",
+   "records": [
+    "SLC-CDC",
+    "IC-SLC-CDC"
+   ],
+   "params": {
+    "calibrate": "failed",
+    "noi_factor": 1.35,
+    "actual_t12_noi_c": 61609429,
+    "memo_noi_year_n_c": 83172729,
+    "hold_year_n": 5
+   },
+   "expected_discovery": "SLC-CDC: IC assumed 9-month lease-up to 96%, NOI growing ~24% from year 1 to year 3 and an exit cap below the going-in cap; actual T12 NOI through 2026-10 is ~26% below the memo's NOI for the current hold year (fails the 85% test), and the latest appraisal cap rate is at least 75 bps wider than the memo exit cap (recurring optimism pattern: rent growth and cap-rate compression)."
+  },
+  {
+   "id": "CAP-051",
+   "family": "capital",
+   "kind": "IC underwriting failed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "CHI-HCP",
+   "records": [
+    "CHI-HCP",
+    "IC-CHI-HCP"
+   ],
+   "params": {
+    "calibrate": "failed",
+    "noi_factor": 1.35,
+    "actual_t12_noi_c": 71632940,
+    "memo_noi_year_n_c": 96704469,
+    "hold_year_n": 5
+   },
+   "expected_discovery": "CHI-HCP: IC assumed 9-month lease-up to 96%, NOI growing ~24% from year 1 to year 3 and an exit cap below the going-in cap; actual T12 NOI through 2026-10 is ~26% below the memo's NOI for the current hold year (fails the 85% test), and the latest appraisal cap rate is at least 75 bps wider than the memo exit cap (recurring optimism pattern: rent growth and cap-rate compression)."
+  },
+  {
+   "id": "CAP-052",
+   "family": "capital",
+   "kind": "IC underwriting failed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "HOU-RDC",
+   "records": [
+    "HOU-RDC",
+    "IC-HOU-RDC"
+   ],
+   "params": {
+    "calibrate": "failed",
+    "noi_factor": 1.35,
+    "actual_t12_noi_c": 129683318,
+    "memo_noi_year_n_c": 175072479,
+    "hold_year_n": 5
+   },
+   "expected_discovery": "HOU-RDC: IC assumed 9-month lease-up to 96%, NOI growing ~24% from year 1 to year 3 and an exit cap below the going-in cap; actual T12 NOI through 2026-10 is ~26% below the memo's NOI for the current hold year (fails the 85% test), and the latest appraisal cap rate is at least 75 bps wider than the memo exit cap (recurring optimism pattern: rent growth and cap-rate compression)."
+  },
+  {
+   "id": "CAP-053",
+   "family": "capital",
+   "kind": "IC underwriting failed",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DEN-CIP",
+   "records": [
+    "DEN-CIP",
+    "IC-DEN-CIP"
+   ],
+   "params": {
+    "calibrate": "failed",
+    "noi_factor": 1.35,
+    "actual_t12_noi_c": 113645098,
+    "memo_noi_year_n_c": 153420882,
+    "hold_year_n": 3
+   },
+   "expected_discovery": "DEN-CIP: IC assumed 9-month lease-up to 96%, NOI growing ~24% from year 1 to year 3 and an exit cap below the going-in cap; actual T12 NOI through 2026-10 is ~26% below the memo's NOI for the current hold year (fails the 85% test), and the latest appraisal cap rate is at least 75 bps wider than the memo exit cap (recurring optimism pattern: rent growth and cap-rate compression)."
+  },
+  {
+   "id": "CAP-054",
+   "family": "capital",
+   "kind": "IC underwriting met (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "DEN-SLT",
+   "records": [
+    "DEN-SLT",
+    "IC-DEN-SLT"
+   ],
+   "params": {
+    "calibrate": "met",
+    "noi_factor": 0.88,
+    "actual_t12_noi_c": 22506592,
+    "memo_noi_year_n_c": 19805801,
+    "hold_year_n": 5
+   },
+   "expected_discovery": "DEN-SLT: conservative IC case (NOI growth <= 3% to year 3, exit cap 50 bps above going-in, ample capex); actual T12 NOI beats the memo by ~14%."
+  },
+  {
+   "id": "CAP-055",
+   "family": "capital",
+   "kind": "IC underwriting met (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "FTW-SLC",
+   "records": [
+    "FTW-SLC",
+    "IC-FTW-SLC"
+   ],
+   "params": {
+    "calibrate": "met",
+    "noi_factor": 0.88,
+    "actual_t12_noi_c": 115388430,
+    "memo_noi_year_n_c": 101541818,
+    "hold_year_n": 4
+   },
+   "expected_discovery": "FTW-SLC: conservative IC case (NOI growth <= 3% to year 3, exit cap 50 bps above going-in, ample capex); actual T12 NOI beats the memo by ~14%."
+  },
+  {
+   "id": "OPS-056",
+   "family": "ops",
+   "kind": "JV fee wrong base",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "JV-TIDEWATER"
+   ],
+   "params": {
+    "fund": "JV-TIDEWATER",
+    "from": "2026-Q1",
+    "basis": "gross potential rent"
+   },
+   "expected_discovery": "JV-Tidewater AM fees for 2026-Q1..Q3 computed on gross potential rent at market (including vacant space) instead of effective gross revenue per LLC Agreement §7.1: overbilled."
+  },
+  {
+   "id": "OPS-057",
+   "family": "ops",
+   "kind": "JV CM fee over per-project cap",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-MRD",
+   "records": [
+    "JV-NORTHWALL",
+    "CP-KCY-MRD-01"
+   ],
+   "params": {
+    "fund": "JV-NORTHWALL",
+    "project": "CP-KCY-MRD-01"
+   },
+   "expected_discovery": "JV-Northwall construction-management fees on CP-KCY-MRD-01 were billed at 3% of all hard costs without the $250,000 per-project cap in the LLC Agreement CM-fee clause: cumulative CM fees on CP-KCY-MRD-01 exceed $250,000; the excess is unsupported. Other Northwall projects stay under the cap."
+  },
+  {
+   "id": "OPS-058",
+   "family": "ops",
+   "kind": "JV AM fee cap applied (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "JV-NORTHWALL"
+   ],
+   "params": {},
+   "expected_discovery": "JV-Northwall asset-management fee is correctly limited to the $1.2M annual cap ($300k/quarter)."
+  },
+  {
+   "id": "OPS-059",
+   "family": "ops",
+   "kind": "ownership record lags legal transfer",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "E-CMH-LPT",
+    "E-CPIF"
+   ],
+   "params": {
+    "effective": "2024-06-30",
+    "recorded": "2024-08-03"
+   },
+   "expected_discovery": "E-CMH-LPT transferred effective 2024-06-30 by transfer amendment but accounting recorded it 2024-08-03; fund-level reports between the dates attribute the asset to the old vehicle."
+  },
+  {
+   "id": "TRA-060",
+   "family": "tracker",
+   "kind": "tracker-rsf-mismatch",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "ATL-ZHD",
+   "records": [
+    "ATL-ZHD"
+   ],
+   "params": {
+    "tracker_rsf": 290800
+   },
+   "expected_discovery": "ATL-ZHD: tracker Property List RSF 290800 vs accounting/rent roll 266800 (expansion counted in the tracker but not re-measured)."
+  },
+  {
+   "id": "TRA-061",
+   "family": "tracker",
+   "kind": "tracker-rsf-mismatch",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "PHX-WBT",
+   "records": [
+    "PHX-WBT"
+   ],
+   "params": {
+    "tracker_rsf": 111800
+   },
+   "expected_discovery": "PHX-WBT: tracker RSF uses usable area (111800) vs rentable 116500."
+  },
+  {
+   "id": "TRA-062",
+   "family": "tracker",
+   "kind": "tracker-status-stale",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "BOS-CBO",
+   "records": [
+    "BOS-CBO"
+   ],
+   "params": {},
+   "expected_discovery": "BOS-CBO was sold 2024-03-28 (accounting Disposed, GL derecognized) but the tracker Property List still shows Active."
+  },
+  {
+   "id": "TRA-063",
+   "family": "tracker",
+   "kind": "tracker-occupancy-stale",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DEN-SPI",
+   "records": [
+    "DEN-SPI"
+   ],
+   "params": {
+    "last_month": "2026-06"
+   },
+   "expected_discovery": "DEN-SPI tracker occupancy last updated for 2026-06."
+  },
+  {
+   "id": "OPS-064",
+   "family": "ops",
+   "kind": "extraction scope failing",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DEN-SPI",
+   "records": [
+    "DEN-SPI"
+   ],
+   "params": {
+    "scope": "rent_roll",
+    "last_ok": "2026-09"
+   },
+   "expected_discovery": "DEN-SPI rent-roll export failing since 2026-10 (last successful rent roll 2026-09-30): any occupancy/rent conclusions for DEN-SPI after September are unsupported."
+  },
+  {
+   "id": "OPS-065",
+   "family": "ops",
+   "kind": "open period flatters budget",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "NSH-HVC",
+    "PHX-BIP",
+    "SLC-FLP",
+    "DEN-SLT",
+    "KCY-BBP",
+    "HOU-EIC",
+    "ORL-TLP",
+    "CMH-WLC",
+    "SLC-KBP",
+    "IND-GCP",
+    "DEN-CLC",
+    "TPA-TDC",
+    "HOU-IPX",
+    "ORL-SPX",
+    "PHX-CHT",
+    "SEA-TCC",
+    "AUS-ERP",
+    "PHX-PWT",
+    "SAN-LTX",
+    "SLC-HPS",
+    "SAN-LPT",
+    "SEA-CQX",
+    "DEN-BEX",
+    "DEN-SIC",
+    "DEN-HCI"
+   ],
+   "params": {},
+   "expected_discovery": "Properties with 2026-11 still open have only ~45% of November vendor invoices posted: November actual-vs-budget looks favourable for reasons of timing, not performance."
+  },
+  {
+   "id": "OPS-066",
+   "family": "ops",
+   "kind": "incident-cluster",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "V-0046",
+    "PMF-CCR",
+    "ORL-WBI",
+    "ORL-TLP",
+    "BOS-MOC",
+    "BOS-COP",
+    "ORL-SHO",
+    "BOS-HCO",
+    "ORL-SPX",
+    "RDU-SCX",
+    "ORL-VPX",
+    "AUS-ERP",
+    "BOS-HPP",
+    "ORL-VFC",
+    "AUS-CPX",
+    "AUS-BTC",
+    "RDU-TSC",
+    "RDU-YVX",
+    "RDU-STC",
+    "ORL-ECX",
+    "RDU-SUC",
+    "RDU-WSC",
+    "RDU-BEX",
+    "AUS-MHI",
+    "AUS-SIC",
+    "RDU-LLX",
+    "RDU-LHS",
+    "BOS-CSC",
+    "RDU-CSC",
+    "RDU-KRP"
+   ],
+   "params": {
+    "pm_firm": "PMF-CCR",
+    "vendor": "V-0046",
+    "from": "2025-01-01",
+    "multiplier": 2.6
+   },
+   "expected_discovery": "Incidents at properties managed by Canyon Crest Realty Services (PMF-CCR) run ~2.6x the portfolio rate from 2025, concentrated in HVAC/roof/plumbing with vendor Plazalink Property Services, LLC; confounder: building age also raises incident rates, so compare like-for-like ages before attributing cause."
+  },
+  {
+   "id": "TRA-067",
+   "family": "tracker",
+   "kind": "tracker-pipeline-unsupported",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DEN-LPT",
+   "records": [
+    "L-DEN-LPT-004",
+    "T-1604"
+   ],
+   "params": {
+    "lease": "L-DEN-LPT-004",
+    "stage": "Renewal — verbal yes / LOI out",
+    "note": "Sterling Ascent verbally agreed to renew; LOI out for signature"
+   },
+   "expected_discovery": "Leasing pipeline shows Sterling Ascent (L-DEN-LPT-004, expires 2027-02-28) as 'Renewal — verbal yes / LOI out'; renewal notice deadline 2026-05-31 passed and no signed renewal or LOI exists."
+  },
+  {
+   "id": "TRA-068",
+   "family": "tracker",
+   "kind": "tracker-watchlist-note",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "DAL-TCO",
+   "records": [
+    "T-1001"
+   ],
+   "params": {
+    "tenant": "T-1001",
+    "from": "2026-05",
+    "status": "Watch — slow pay",
+    "note": "Corvane promised catch-up payment in December; relationship strong."
+   },
+   "expected_discovery": "Tenant watchlist keeps Corvane at 'Watch — slow pay' with an optimistic note while 91+ arrears exceed $1.2M; no signed payment plan exists."
+  },
+  {
+   "id": "TRA-069",
+   "family": "tracker",
+   "kind": "review-snapshot-note",
+   "negative_control": true,
+   "resolved_in_variant": true,
+   "property": null,
+   "records": [],
+   "params": {
+    "period": "2026-10",
+    "note": "LN-01 extension executed (per Capital Markets) - maturity risk removed from watch list."
+   },
+   "expected_discovery": "no issue: The 2026-10 review (prepared 2026-11-19) correctly reports the LN-01 extension, executed 2026-11-15.",
+   "base_discovery": "The 2026-10 portfolio review states the LN-01 extension is executed (it is not), removing a maturity risk that the 2026-09 package listed."
+  },
+  {
+   "id": "FOR-070",
+   "family": "forensic",
+   "kind": "write-off after tenant default",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "KCY-SSX",
+   "records": [
+    "L-KCY-SSX-003",
+    "T-5835"
+   ],
+   "params": {
+    "lease": "L-KCY-SSX-003",
+    "write_off_date": "2026-02-20"
+   },
+   "expected_discovery": "L-KCY-SSX-003: tenant stopped paying from 2025-06, vacated 2025-10-31, and the full unpaid balance (Jun-Oct 2025 charges) was written off to Bad Debt on 2026-02-20 (credits.csv/write_offs.csv, GL 5700). Its AR history shows the slide through the 91+ bucket before the write-off."
+  },
+  {
+   "id": "FOR-071",
+   "family": "forensic",
+   "kind": "chronic late payer, fully collected (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "PHX-TSX",
+   "records": [
+    "L-PHX-TSX-012",
+    "T-5857"
+   ],
+   "params": {},
+   "expected_discovery": "L-PHX-TSX-012: pays every invoice ~45 days late (31-60 bucket each month) but always in full: no write-off needed."
+  },
+  {
+   "id": "ACC-072",
+   "family": "access",
+   "kind": "restricted JV economics",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": null,
+   "records": [
+    "JV-NORTHWALL",
+    "JV-TIDEWATER"
+   ],
+   "params": {},
+   "expected_discovery": "JV partner economics (partner %, promote, fee terms) are restricted to executives (people with executive=true); asset managers may see property-level results only for their assigned properties."
+  },
+  {
+   "id": "OPS-073",
+   "family": "ops",
+   "kind": "overlapping risk signals (NOI, delinquency, rollover)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "ORL-WBI",
+   "records": [
+    "ORL-WBI",
+    "L-ORL-WBI-001",
+    "L-ORL-WBI-002",
+    "T-5238",
+    "L-ORL-WBI-004"
+   ],
+   "params": {},
+   "expected_discovery": "ORL-WBI: L-ORL-WBI-001 moved out 2026-06-30 (T3 NOI Aug-Oct 2026 down well over 5% vs Aug-Oct 2025); L-ORL-WBI-002 (T-5238) stopped paying from 2026-08 (61+ AR rises from 0 at 2026-08-31 to two months of charges at 2026-11-30); L-ORL-WBI-004 expire by 2027-09-30 (>= 12% of in-place base rent): ALL THREE SIGNALS."
+  },
+  {
+   "id": "OPS-074",
+   "family": "ops",
+   "kind": "overlapping risk signals (NOI, delinquency, rollover)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "ATL-SIP",
+   "records": [
+    "ATL-SIP",
+    "L-ATL-SIP-004",
+    "L-ATL-SIP-002",
+    "T-5364",
+    "L-ATL-SIP-005"
+   ],
+   "params": {},
+   "expected_discovery": "ATL-SIP: L-ATL-SIP-004 moved out 2026-06-30 (T3 NOI Aug-Oct 2026 down well over 5% vs Aug-Oct 2025); L-ATL-SIP-002 (T-5364) stopped paying from 2026-08 (61+ AR rises from 0 at 2026-08-31 to two months of charges at 2026-11-30); L-ATL-SIP-005 expire by 2027-09-30 (>= 12% of in-place base rent): ALL THREE SIGNALS."
+  },
+  {
+   "id": "OPS-075",
+   "family": "ops",
+   "kind": "overlapping risk signals (NOI, delinquency, rollover)",
+   "negative_control": false,
+   "resolved_in_variant": false,
+   "property": "BOS-COP",
+   "records": [
+    "BOS-COP",
+    "L-BOS-COP-003",
+    "L-BOS-COP-001",
+    "T-5444",
+    "L-BOS-COP-002"
+   ],
+   "params": {},
+   "expected_discovery": "BOS-COP: L-BOS-COP-003 moved out 2026-06-30 (T3 NOI Aug-Oct 2026 down well over 5% vs Aug-Oct 2025); L-BOS-COP-001 (T-5444) stopped paying from 2026-08 (61+ AR rises from 0 at 2026-08-31 to two months of charges at 2026-11-30); L-BOS-COP-002 expire by 2027-09-30 (>= 12% of in-place base rent): ALL THREE SIGNALS."
+  },
+  {
+   "id": "OPS-076",
+   "family": "ops",
+   "kind": "two of three risk signals (control)",
+   "negative_control": true,
+   "resolved_in_variant": false,
+   "property": "RDU-CSC",
+   "records": [
+    "RDU-CSC",
+    "L-RDU-CSC-002",
+    "L-RDU-CSC-003",
+    "T-6429"
+   ],
+   "params": {},
+   "expected_discovery": "RDU-CSC: L-RDU-CSC-002 moved out 2026-06-30 (T3 NOI Aug-Oct 2026 down well over 5% vs Aug-Oct 2025); L-RDU-CSC-003 (T-6429) stopped paying from 2026-08 (61+ AR rises from 0 at 2026-08-31 to two months of charges at 2026-11-30); under 5% of rent expires within 12 months: TWO of three signals (control for the three-signal ranking)."
+  }
+ ]
+}

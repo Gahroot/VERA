@@ -1,0 +1,458 @@
+[
+ [
+  "CON-001",
+  "corporate family (confirmed)",
+  "detected",
+  "Corvane Holdings, LLC: {'T-1001': ['guaranty', 'lease'], 'T-2001': ['lease'], 'T-3101': ['"
+ ],
+ [
+  "CON-002",
+  "suspected look-alike (control)",
+  "control ok (recognised)",
+  "name resembles Corvane Holdings, LLC but no documentary link; tax id 26-4418290"
+ ],
+ [
+  "CON-003",
+  "corporate family (confirmed)",
+  "detected",
+  "Pellridge Food Group, Inc.: {'T-4901': ['guaranty', 'lease'], 'T-4903': ['estoppel'], 'T-4"
+ ],
+ [
+  "CON-004",
+  "suspected look-alike (control)",
+  "control ok (recognised)",
+  "name resembles Pellridge Food Group, Inc. but no documentary link; tax id 31-7702291"
+ ],
+ [
+  "CON-005",
+  "duplicate tenant identity",
+  "detected",
+  "tenant ids ['T-4960', 'T-5120'] share tax id 94-2676688"
+ ],
+ [
+  "CON-006",
+  "same DBA, different entities (control)",
+  "control ok (recognised)",
+  "same DBA, distinct legal names and tax ids: ['T-1101', 'T-1102']"
+ ],
+ [
+  "FOR-007",
+  "duplicate posting",
+  "detected",
+  "V-0141 invoice PI-55120 posted 2 times (JE-HOU-WCO-202609-0010, JE-HOU-WCO-202609-0011)"
+ ],
+ [
+  "FOR-008",
+  "two legitimate same-vendor invoices (control)",
+  "control ok",
+  ""
+ ],
+ [
+  "FOR-009",
+  "capex posted to opex",
+  "detected",
+  "SR-24417 Roof replacement section B, capital posted to opex 5300 in 2026-06"
+ ],
+ [
+  "FOR-010",
+  "opex capitalized",
+  "detected",
+  "JE-NSH-TPX-202508-0005 HVAC compressor repair (capitalized) debited to 1550 (2025-08)"
+ ],
+ [
+  "FOR-011",
+  "unbilled escalation",
+  "detected",
+  "base rent billed below executed schedule 2026-07..2026-11 (5 months)"
+ ],
+ [
+  "FOR-012",
+  "missed free-rent burn-off",
+  "detected",
+  "abatement billed beyond the lease concession window 2025-05..2025-07 (3 months)"
+ ],
+ [
+  "FOR-013",
+  "billing on vacant suite",
+  "detected",
+  "invoiced 2026-07..2026-11 after move-out 2026-06-30 (lease Terminated)"
+ ],
+ [
+  "FOR-014",
+  "occupied suite without billing",
+  "detected",
+  "2026-03..2026-11 (9 months): occupied in rent roll 2026-03, no invoice"
+ ],
+ [
+  "FOR-015",
+  "unapplied cash",
+  "detected",
+  "2 receipts held in unapplied cash (RC-ORL-ECX-202610-0524, RC-ORL-ECX-202611-0538) while i"
+ ],
+ [
+  "FOR-016",
+  "recurring month-end reversal",
+  "detected",
+  "22 month-end manual credits to 5200 reversed next month (avg 44732.64), first 2025-01"
+ ],
+ [
+  "FOR-017",
+  "standard accrual reversals (control)",
+  "control ok",
+  ""
+ ],
+ [
+  "FOR-018",
+  "period-end top-side adjustment",
+  "detected",
+  "4 unreversed quarter-end manual credits to 5300 (2025-12, 2026-03, 2026-06, 2026-09): Top-"
+ ],
+ [
+  "FOR-019",
+  "duplicate charge",
+  "detected",
+  "base rent billed 2 times in 2026-05"
+ ],
+ [
+  "FOR-020",
+  "duplicate charge credited next month (control/timing)",
+  "control ok (recognised)",
+  "base rent billed 2 times in 2026-08; credited by CM-SAN-SHT-202609-002"
+ ],
+ [
+  "FOR-021",
+  "intercompany does not net",
+  "detected",
+  "E-ATL-CHI vs E-HPRP: 16 month-ends with differences since 2025-08; latest 2026-11-30 -6263"
+ ],
+ [
+  "REC-022",
+  "CAM cap not applied",
+  "detected",
+  "2025 cap 0.04 over 2023 not applied"
+ ],
+ [
+  "REC-023",
+  "CAM cap applied correctly (control)",
+  "control ok",
+  ""
+ ],
+ [
+  "REC-024",
+  "wrong pro-rata share",
+  "detected",
+  "recorded 0.513300 vs 130500/300000=0.4350"
+ ],
+ [
+  "REC-025",
+  "base-year error",
+  "detected",
+  "2024 CAM base amount 988991.42 vs base-year 2022 amount 1107780.81; 2024 INS base amount 9"
+ ],
+ [
+  "REC-026",
+  "gross-up misapplied",
+  "detected",
+  "2024 CAM gross-up 13933.01 with no gross-up clause; 2024 INS gross-up 8236.93 with no gros"
+ ],
+ [
+  "REC-027",
+  "excluded cost in pool",
+  "detected",
+  "SR-24417 capital cost left in 2026 5300 recovery pool (exclusions not applied)"
+ ],
+ [
+  "DEB-028",
+  "maturity passed - repaid (payoff letter)",
+  "detected",
+  "matured 2026-06-30; payoff letter DOC-PAY-LN-49 2026-06-30 (repaid at maturity from fund e"
+ ],
+ [
+  "DEB-029",
+  "maturity passed - extension executed",
+  "detected",
+  "original maturity 2026-09-30 passed; executed DOC-LNM-LN-56-A1 extends to 2027-09-30"
+ ],
+ [
+  "DEB-030",
+  "maturity passed - no evidence",
+  "detected",
+  "matured 2026-08-31; no payoff letter or executed extension; GL balance 5200000.00 still ou"
+ ],
+ [
+  "DEB-031",
+  "extension notice window missed",
+  "detected",
+  "notice window 2026-08-01..2026-10-31 closed; no executed extension; maturity 2027-01-31"
+ ],
+ [
+  "TRA-032",
+  "tracker-extension-stale",
+  "detected",
+  "tracker shows extension 'Available' but notice window closed 2026-10-31"
+ ],
+ [
+  "DEB-033",
+  "extension notice window closing soon",
+  "detected",
+  "notice window 2026-10-01..2026-12-31 closes in 27 days; maturity 2027-03-31"
+ ],
+ [
+  "DEB-034",
+  "extension window later (control)",
+  "control ok (recognised)",
+  "notice window opens 2027-02-28"
+ ],
+ [
+  "DEB-035",
+  "covenant breach (T3 definition)",
+  "detected",
+  "LN-29 dscr 1.1050 vs min 1.30 at 2026-09-30; generic T12 2.2764"
+ ],
+ [
+  "DEB-036",
+  "covenant definition with reserves (near-breach candidate)",
+  "detected",
+  "LN-31 dscr 1.3700 vs min 1.35 at 2026-09-30; generic T12 1.5782"
+ ],
+ [
+  "DEB-037",
+  "loan record wrong collateral code",
+  "detected",
+  "loan register collateral ['TPA-ILC'] vs loan agreement ['TPA-GIC']"
+ ],
+ [
+  "DEB-038",
+  "construction draws ahead of eligible costs",
+  "detected",
+  "draws DR-LN-14-03, DR-LN-14-04, DR-LN-14-05, DR-LN-14-06 funded above loan-to-cost 0.6200 "
+ ],
+ [
+  "DEB-039",
+  "construction funding shortfall",
+  "detected",
+  "remaining cost 4484516.20 vs undrawn loan 1565444.00 and remaining planned equity 0.00"
+ ],
+ [
+  "DEB-040",
+  "rate cap expiring",
+  "detected",
+  "rate cap DOC-RCP-LN-02 (strike 0.045) terminates 2027-01-31; loan matures 2027-03-31"
+ ],
+ [
+  "DEB-041",
+  "tracker vs documents maturity conflict",
+  "detected",
+  "tracker maturity 2028-08-31 (Executed, note 'Extension executed per draft from lender coun"
+ ],
+ [
+  "TRA-042",
+  "tracker-maturity-conflict",
+  "detected",
+  "tracker maturity 2028-08-31 (Executed, note 'Extension executed per draft from lender coun"
+ ],
+ [
+  "TRA-043",
+  "tracker-loan-stale",
+  "detected",
+  "tracker balance as of 2026-06-30 (last updated 2026-07-12) vs GL 19330151.97"
+ ],
+ [
+  "CHA-044",
+  "loan term change in last 90 days",
+  "detected",
+  "DOC-LNM-LN-22-A1 effective 2026-11-01 recorded 2026-10-24: {}"
+ ],
+ [
+  "CHA-045",
+  "lease amendment in last 90 days",
+  "detected",
+  "DOC-LSA-L-DAL-TCO-001-A2 effective 2026-10-01 (signed/uploaded 2026-09-29): base rent oct2"
+ ],
+ [
+  "CAP-046",
+  "project over budget and late",
+  "detected",
+  "approved 903000.00, revised 903000.00, invoiced 796823.91 at 88.00% (EAC 905481.72); cost "
+ ],
+ [
+  "CAP-047",
+  "unspent commitments on hold",
+  "detected",
+  "on hold; committed 1449919.00 vs invoiced 296000.22"
+ ],
+ [
+  "CAP-048",
+  "project on budget (control)",
+  "control ok",
+  ""
+ ],
+ [
+  "CAP-049",
+  "IC underwriting failed",
+  "detected",
+  "noi actual 2251287.50 vs IC 3039238.00 FAIL; capex actual 2704894.00 vs IC 1591100.00 FAIL"
+ ],
+ [
+  "CAP-050",
+  "IC underwriting failed",
+  "detected",
+  "noi actual 616094.29 vs IC 831727.03 FAIL; capex actual 1029176.00 vs IC 605400.00 FAIL; o"
+ ],
+ [
+  "CAP-051",
+  "IC underwriting failed",
+  "detected",
+  "noi actual 716329.40 vs IC 967045.16 FAIL; capex actual 80960.00 vs IC 47600.00 FAIL; occu"
+ ],
+ [
+  "CAP-052",
+  "IC underwriting failed",
+  "detected",
+  "noi actual 1296833.18 vs IC 1750725.17 FAIL; capex actual 583360.00 vs IC 343200.00 FAIL; "
+ ],
+ [
+  "CAP-053",
+  "IC underwriting failed",
+  "detected",
+  "noi actual 1136450.98 vs IC 1534209.00 FAIL; capex actual 1860497.39 vs IC 1094400.00 FAIL"
+ ],
+ [
+  "CAP-054",
+  "IC underwriting met (control)",
+  "control ok (recognised)",
+  "noi actual 225065.92 vs IC 198057.54; capex actual 840950.00 vs IC 1091300.00; occupancy a"
+ ],
+ [
+  "CAP-055",
+  "IC underwriting met (control)",
+  "control ok (recognised)",
+  "noi actual 1153884.30 vs IC 1015418.00; capex actual 2342863.00 vs IC 3047900.00; occupanc"
+ ],
+ [
+  "OPS-056",
+  "JV fee wrong base",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-057",
+  "JV CM fee over per-project cap",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-058",
+  "JV AM fee cap applied (control)",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-059",
+  "ownership record lags legal transfer",
+  "no detector",
+  ""
+ ],
+ [
+  "TRA-060",
+  "tracker-rsf-mismatch",
+  "detected",
+  "tracker RSF 290800 vs property master 266800"
+ ],
+ [
+  "TRA-061",
+  "tracker-rsf-mismatch",
+  "detected",
+  "tracker RSF 111800 vs property master 116500"
+ ],
+ [
+  "TRA-062",
+  "tracker-status-stale",
+  "detected",
+  "tracker Active; property master Disposed 2024-03-28"
+ ],
+ [
+  "TRA-063",
+  "tracker-occupancy-stale",
+  "detected",
+  "tracker occupancy 100.0 as of 2026-06-30; rent roll last delivered 2026-09"
+ ],
+ [
+  "OPS-064",
+  "extraction scope failing",
+  "detected",
+  "rent roll extract missing since 2026-10 (last delivered 2026-09)"
+ ],
+ [
+  "OPS-065",
+  "open period flatters budget",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-066",
+  "incident-cluster",
+  "no detector",
+  ""
+ ],
+ [
+  "TRA-067",
+  "tracker-pipeline-unsupported",
+  "detected",
+  "pipeline stage 'Renewal \u2014 verbal yes / LOI out' (Sterling Ascent verbally agreed to renew;"
+ ],
+ [
+  "TRA-068",
+  "tracker-watchlist-note",
+  "detected",
+  "tracker note 'Corvane promised catch-up payment in December; relationship strong.' (status"
+ ],
+ [
+  "TRA-069",
+  "review-snapshot-note",
+  "detected",
+  "portfolio review 2026-10 note 'LN-01 extension executed (per Capital Markets) - maturity r"
+ ],
+ [
+  "FOR-070",
+  "write-off after tenant default",
+  "detected",
+  "WO-KCY-SSX-202602-001 2026-02-20 Uncollectible after collection efforts"
+ ],
+ [
+  "FOR-071",
+  "chronic late payer, fully collected (control)",
+  "control ok (recognised)",
+  "L-PHX-TSX-012 paid 14 of 15 invoices 31-60 days late (median 44 days); nothing 61+ open; n"
+ ],
+ [
+  "ACC-072",
+  "restricted JV economics",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-073",
+  "overlapping risk signals (NOI, delinquency, rollover)",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-074",
+  "overlapping risk signals (NOI, delinquency, rollover)",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-075",
+  "overlapping risk signals (NOI, delinquency, rollover)",
+  "no detector",
+  ""
+ ],
+ [
+  "OPS-076",
+  "two of three risk signals (control)",
+  "no detector",
+  ""
+ ]
+]

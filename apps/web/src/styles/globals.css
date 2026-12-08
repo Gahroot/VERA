@@ -1,0 +1,950 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: "Instrument Sans Variable", "Avenir Next", sans-serif;
+  --font-mono: "SFMono-Regular", "Cascadia Code", Consolas, monospace;
+  --color-background: var(--canvas);
+  --color-foreground: var(--ink);
+  --color-card: var(--surface);
+  --color-card-foreground: var(--ink);
+  --color-popover: var(--surface);
+  --color-popover-foreground: var(--ink);
+  --color-muted: var(--surface-muted);
+  --color-muted-foreground: var(--ink-muted);
+  --color-primary: var(--action);
+  --color-primary-foreground: var(--action-ink);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-ink);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--ink);
+  --color-destructive: var(--danger);
+  --color-destructive-foreground: var(--action-ink);
+  --color-border: var(--line);
+  --color-input: var(--control-line);
+  --color-ring: var(--focus);
+  --color-sidebar: var(--nav);
+  --color-sidebar-foreground: var(--ink-inverse);
+  --color-sidebar-foreground-muted: var(--nav-ink-muted);
+  --color-sidebar-accent: var(--nav-accent);
+  --color-sidebar-accent-foreground: var(--ink-inverse);
+  --color-sidebar-border: var(--nav-line);
+  --color-sidebar-ring: var(--focus);
+  --color-status-success: var(--status-success);
+  --color-status-warning: var(--status-warning);
+  --color-status-error: var(--status-error);
+  --color-status-info: var(--status-info);
+  --color-status-unavailable: var(--status-unavailable);
+  --color-control-disabled: var(--control-disabled);
+  --color-control-disabled-foreground: var(--control-disabled-ink);
+  --radius-sm: var(--radius-control);
+  --radius-md: var(--radius-panel);
+  --radius-lg: var(--radius-region);
+}
+
+:root {
+  /* VERA, Liquid Glass. Each colour is a light-dark() pair resolved by the root's
+     color-scheme. Dark is the default; the header's sun/moon control stores a choice in
+     localStorage (vera_theme) and an inline script in index.html applies it before paint. */
+  color-scheme: dark;
+  /* Signal gold: VERA's one signature colour. Deep gold carries white ink in light; the lit gold
+     carries dark ink in dark. */
+  --brand-gold: #f5c451;
+  --brand-gold-deep: #8a6408;
+  --brand-ink: #1d1b16;
+  /* Glass and light: a warm-neutral canvas (light) or near-black (dark) under a single-hue gold
+     glow, solid content surfaces, and see-through chrome. */
+  --canvas: light-dark(#f4f3ef, #0a0a0c);
+  --surface: light-dark(#ffffff, #141416);
+  --surface-muted: light-dark(#ebe9e3, #1c1c1f);
+  --ink: light-dark(var(--brand-ink), #f2f2f0);
+  /* 6.3:1 on the light canvas, 7.4:1 on the dark canvas. */
+  --ink-muted: light-dark(#5a574f, #a3a3a8);
+  --ink-inverse: #f7f5ef;
+  /* Nav ink stays dark in both themes (skip link, trust panels). */
+  --nav: #17150f;
+  --nav-line: #322d20;
+  --line: light-dark(rgb(29 27 22 / 0.11), rgb(255 255 255 / 0.09));
+  --line-strong: light-dark(rgb(29 27 22 / 0.3), rgb(255 255 255 / 0.24));
+  /* Control boundaries stay opaque and above 3:1 against both surfaces. */
+  --control-line: light-dark(#86827a, #6c6c72);
+  /* The accent: deep gold (5.4:1 under white ink) in light, signal gold carrying dark ink in dark. */
+  --action: light-dark(var(--brand-gold-deep), var(--brand-gold));
+  --action-hover: light-dark(#6e5006, #ffd677);
+  --primary-hover: var(--action-hover);
+  --action-ink: light-dark(#ffffff, #17130a);
+  /* Disabled is its own neutral pair, never a faded tint of --action. */
+  --control-disabled: light-dark(#e2e0da, #232326);
+  --control-disabled-ink: light-dark(#55524b, #8e8e93);
+  --secondary: light-dark(#e8e6e0, #1e1e21);
+  --secondary-ink: light-dark(#1d1b16, #f2f2f0);
+  --accent: light-dark(#e2dfd6, #26262a);
+  --nav-accent: #2a2619;
+  --nav-ink-muted: #d1ccbd;
+  --focus: light-dark(#8a6408, #f5c451);
+  --attention: light-dark(#a55d00, #ff9f43);
+  --danger: light-dark(#b42318, #ff7a70);
+  --danger-hover: light-dark(#70261e, #ff9a92);
+  /* Status fills carry their own ink, so a badge never guesses its label colour. */
+  --status-success: light-dark(#1f6b4f, #4ade80);
+  --status-success-ink: light-dark(#ffffff, #04150d);
+  --status-warning: #ff9f43;
+  --status-warning-ink: #1d1405;
+  --status-error: light-dark(#b42318, #ff5c5c);
+  --status-info: var(--action);
+  --status-unavailable: light-dark(#5f5c55, #8e8e93);
+  --status-ink: light-dark(#ffffff, #17130a);
+  --chart-1: light-dark(#8a6408, #f5c451);
+  --chart-2: light-dark(#5f5c55, #c8c8cc);
+  --chart-3: light-dark(#1f6b4f, #4ade80);
+  --chart-4: light-dark(#a55d00, #ff9f43);
+  --chart-5: light-dark(#b42318, #ff5c5c);
+  --chart-6: light-dark(#8c887e, #6c6c72);
+  /* Pills for controls, soft corners everywhere else. */
+  --radius-control: 0.625rem;
+  --radius-panel: 0.875rem;
+  --radius-region: 1.25rem;
+  --radius-card: 1.5rem;
+  /* Glass: a see-through tint, a frosted backdrop, and a rim of inset highlights. Only chrome
+     that floats over the glow uses it; content sits on --surface. */
+  --glass: light-dark(rgb(255 255 255 / 0.58), rgb(24 24 27 / 0.56));
+  --glass-strong: light-dark(rgb(255 255 255 / 0.88), rgb(22 22 25 / 0.92));
+  --glass-control: light-dark(rgb(255 255 255 / 0.62), rgb(255 255 255 / 0.06));
+  --glass-hover: light-dark(rgb(29 27 22 / 0.06), rgb(255 255 255 / 0.07));
+  --glass-selected: light-dark(rgb(255 255 255 / 0.92), rgb(255 255 255 / 0.1));
+  --glass-blur: blur(22px) saturate(160%);
+  --glass-rim:
+    inset 0 1px 0 light-dark(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.09)),
+    inset 0 0 0 1px light-dark(rgb(255 255 255 / 0.5), rgb(255 255 255 / 0.05)),
+    0 0 0 1px light-dark(rgb(24 20 10 / 0.07), rgb(0 0 0 / 0.4)),
+    0 12px 32px -16px light-dark(rgb(24 20 10 / 0.22), rgb(0 0 0 / 0.65));
+  --glass-rim-small:
+    inset 0 1px 0 light-dark(rgb(255 255 255 / 0.95), rgb(255 255 255 / 0.1)),
+    0 0 0 1px light-dark(rgb(24 20 10 / 0.08), rgb(255 255 255 / 0.07)),
+    0 2px 6px -2px light-dark(rgb(24 20 10 / 0.16), rgb(0 0 0 / 0.5));
+  --card-shadow:
+    0 0 0 1px light-dark(rgb(24 20 10 / 0.07), rgb(255 255 255 / 0.07)),
+    0 1px 2px light-dark(rgb(24 20 10 / 0.04), rgb(0 0 0 / 0.3)),
+    0 10px 28px -18px light-dark(rgb(24 20 10 / 0.24), rgb(0 0 0 / 0.6));
+  /* The ambient glow behind the whole app. Most of the colour lives here; surfaces stay
+     nearly neutral. */
+  /* One hue only: signal gold at three strengths, never a hue shift. */
+  --glow-a: light-dark(rgb(245 196 81 / 0.2), rgb(245 196 81 / 0.13));
+  --glow-b: light-dark(rgb(245 196 81 / 0.12), rgb(245 196 81 / 0.07));
+  --glow-c: light-dark(rgb(245 196 81 / 0.08), rgb(245 196 81 / 0.05));
+  --rail: min(100% - 2rem, 76rem);
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --duration-fast: 100ms;
+  --duration-standard: 170ms;
+  --ease-productive: cubic-bezier(0.2, 0, 0.38, 0.9);
+  font-family: var(--font-sans);
+  font-synthesis: none;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--canvas);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100dvh;
+  margin: 0;
+  color: var(--ink);
+  background: var(--canvas);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea,
+summary {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a,
+summary {
+  touch-action: manipulation;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition:
+    color var(--duration-fast) var(--ease-productive),
+    background-color var(--duration-standard) var(--ease-productive),
+    border-color var(--duration-standard) var(--ease-productive),
+    box-shadow var(--duration-standard) var(--ease-productive),
+    opacity var(--duration-fast) var(--ease-productive);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* A command-menu search input draws its focus on its rounded field wrapper instead, so the
+   outline never clips against the menu edge. */
+[cmdk-input]:focus-visible {
+  outline: none;
+}
+
+/* A text field is focused on every open, mouse or keyboard, so its ring is lighter than the
+   shared 3px button ring while still marking the field that takes typing. */
+[data-slot="command-input-wrapper"]:has([cmdk-input]:focus-visible) {
+  outline: 2px solid color-mix(in oklab, var(--focus) 70%, transparent);
+  outline-offset: -2px;
+}
+
+::selection {
+  color: var(--action-ink);
+  background: var(--action);
+}
+
+/* Base element rules stay out of the stage and character (their own CSS owns them). */
+:where(h1, h2, h3, p):not(:where(.vera-stage, .va-gate, .vera-app) *) {
+  margin-block-start: 0;
+}
+
+:where(h1, h2, h3):not(:where(.vera-stage, .va-gate, .vera-app) *) {
+  text-wrap: balance;
+}
+
+/* Glass rollout · 2026-10-18: page titles sit at VERA's scale. Display sizes made every
+   page open on a poster headline; the work, not the title, is the first glance. */
+:where(h1):not(:where(.vera-stage, .va-gate, .vera-app) *) {
+  margin-block-end: var(--space-2);
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  font-weight: 640;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+:where(h2):not(:where(.vera-stage, .va-gate, .vera-app) *) {
+  margin-block-end: var(--space-2);
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+  font-weight: 620;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+:where(p):not(:where(.vera-stage, .va-gate, .vera-app) *) {
+  max-width: 66ch;
+}
+
+code,
+.technical-text {
+  font-family: var(--font-mono);
+}
+
+.content-rail {
+  width: var(--rail);
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.skip-link:focus-visible {
+  inset-block-start: var(--space-3);
+  inset-inline-start: var(--space-3);
+  z-index: 100;
+  width: auto;
+  height: auto;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.9rem;
+  color: var(--ink-inverse);
+  background: var(--nav);
+  clip-path: none;
+}
+
+.foundation-shell {
+  min-height: 100dvh;
+}
+
+.foundation-header {
+  color: var(--ink-inverse);
+  background: var(--nav);
+  border-block-end: 1px solid var(--nav-line);
+}
+
+.foundation-header__inner {
+  display: flex;
+  min-height: 4.5rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+/* Sentence-case group labels replace the old uppercase ledger eyebrows. */
+.foundation-status,
+.context-label,
+.section-index {
+  color: var(--ink-muted);
+  font-size: 0.8125rem;
+  font-weight: 560;
+  letter-spacing: 0;
+}
+
+.foundation-status {
+  color: #c9d2ce;
+}
+
+.foundation-main {
+  display: grid;
+  min-height: calc(100dvh - 4.5rem);
+  grid-template-columns: minmax(0, 1.45fr) minmax(18rem, 0.75fr);
+  align-items: center;
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-block: var(--space-7);
+}
+
+.foundation-intro > p:last-child {
+  color: var(--ink-muted);
+  font-size: clamp(1rem, 2vw, 1.18rem);
+}
+
+.context-label {
+  margin-block-end: var(--space-1);
+}
+
+.section-index {
+  margin-block-end: var(--space-3);
+}
+
+.source-freshness {
+  display: grid;
+  min-width: min(100%, 20rem);
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0 var(--space-2);
+  border-radius: var(--radius-panel);
+  padding: var(--space-2) var(--space-3);
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim-small);
+}
+
+/* Industrial AM section showing last good values after a failed read (PRD §5.2). */
+.am-stale-chip {
+  display: inline-flex;
+  align-items: center;
+  margin-inline-start: var(--space-2);
+  border-radius: 999px;
+  padding: 0.125rem var(--space-2);
+  vertical-align: middle;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--status-warning-ink);
+  background: color-mix(in srgb, var(--status-warning) 72%, var(--glass-strong));
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  box-shadow: var(--glass-rim-small);
+}
+
+/* An age is information, not a freshness guarantee, so it is not styled as success. The tone
+   colours only the icon; the capsule stays neutral glass. */
+.source-freshness[data-tone="current"] > svg {
+  color: var(--ink-muted);
+}
+
+.source-freshness[data-tone="warning"] > svg {
+  color: var(--attention);
+}
+
+.source-freshness[data-tone="checking"] > svg {
+  color: var(--status-info);
+}
+
+.source-freshness > svg {
+  grid-row: 1 / span 2;
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.source-freshness > span {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.source-freshness small,
+.source-freshness time {
+  color: var(--ink-muted);
+  font-size: 0.75rem;
+}
+
+.source-freshness strong {
+  font-size: 0.78rem;
+}
+
+.source-freshness time {
+  grid-column: 2;
+}
+
+.foundation-state {
+  position: relative;
+  display: grid;
+  min-height: 18rem;
+  align-content: space-between;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-panel);
+  padding: var(--space-5);
+  background: var(--surface);
+}
+
+.foundation-state p:last-child {
+  margin-block-end: 0;
+  color: var(--ink-muted);
+}
+
+.foundation-state__rule {
+  display: block;
+  width: 4rem;
+  height: 3px;
+  background: var(--action);
+}
+
+.boundary-page {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  padding: var(--space-5);
+}
+
+/* Outside the shell (not found, errors, access pages) the card floats on the same ambient glow
+   as the app. The shell already draws it, so in-shell boundaries skip it. */
+.boundary-page:not(.boundary-page--in-shell) {
+  position: relative;
+  isolation: isolate;
+}
+
+.boundary-page:not(.boundary-page--in-shell)::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(62% 52% at 92% -8%, var(--glow-a), transparent 72%),
+    radial-gradient(50% 48% at -6% 106%, var(--glow-b), transparent 74%),
+    radial-gradient(34% 30% at 100% 100%, var(--glow-c), transparent 80%);
+  content: "";
+  pointer-events: none;
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  .boundary-page:not(.boundary-page--in-shell)::before {
+    display: none;
+  }
+}
+
+/* Inside the app shell the header already takes space; centre within the content area. */
+.boundary-page--in-shell {
+  min-height: min(100%, 70dvh);
+}
+
+.route-loading {
+  display: grid;
+  gap: var(--space-6);
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.route-loading-heading {
+  padding-block-end: var(--space-2);
+}
+
+.route-loading-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.route-loading-body .skeleton {
+  min-height: 10rem;
+}
+
+.route-loading-wide {
+  grid-column: 1 / -1;
+}
+
+/* Boundary pages (not found, errors, loading) are one solid card floating on the glow. */
+.boundary-panel {
+  width: min(100%, 34rem);
+  border-radius: var(--radius-card);
+  padding: clamp(var(--space-5), 4vw, var(--space-6));
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.boundary-panel > p:not(.context-label) {
+  color: var(--ink-muted);
+}
+
+.boundary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-block-start: var(--space-5);
+}
+
+.action-button,
+.text-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.action-button {
+  border: 1px solid var(--action);
+  padding-inline: var(--space-4);
+  color: var(--action-ink);
+  background: var(--action);
+}
+
+.action-button:hover {
+  border-color: var(--action-hover);
+  background: var(--action-hover);
+}
+
+.text-link {
+  padding-inline: var(--space-2);
+  color: var(--action-hover);
+  text-underline-offset: 0.2em;
+}
+
+.text-link:hover {
+  text-decoration-thickness: 2px;
+}
+
+.loading-line {
+  width: min(100%, 30rem);
+  height: 3px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.loading-line::after {
+  display: block;
+  width: 35%;
+  height: 100%;
+  background: var(--action);
+  content: "";
+  animation: loading-progress 1.2s var(--ease-productive) infinite;
+}
+
+.prompt-text-shimmer {
+  color: var(--ink);
+  background: linear-gradient(
+    100deg,
+    var(--ink-muted) 20%,
+    var(--attention) 48%,
+    var(--ink-muted) 76%
+  );
+  background-size: 220% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: prompt-text-shimmer 1.6s var(--ease-productive) infinite;
+}
+
+.state-surface {
+  --state-color: var(--status-info);
+  display: grid;
+  min-height: 12rem;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  align-content: center;
+  gap: var(--space-4);
+  border-radius: var(--radius-region);
+  padding: var(--space-5);
+  color: var(--ink-muted);
+  background: var(--surface);
+  box-shadow: var(--card-shadow);
+}
+
+.state-surface[data-state-kind="empty"],
+.state-surface[data-state-kind="partial"],
+.state-surface[data-state-kind="stale"],
+.state-surface[data-state-kind="conflicted"] {
+  --state-color: var(--attention);
+}
+
+.state-surface[data-state-kind="unavailable"],
+.state-surface[data-state-kind="permission-denied"] {
+  --state-color: var(--status-unavailable);
+}
+
+.state-surface[data-state-kind="validation"],
+.state-surface[data-state-kind="offline"],
+.state-surface[data-state-kind="unexpected-error"] {
+  --state-color: var(--status-error);
+}
+
+.state-surface[data-density="compact"] {
+  min-height: 0;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: var(--space-3);
+  border-radius: var(--radius-panel);
+  padding: var(--space-3) var(--space-4);
+}
+
+.state-surface[data-density="page"] {
+  min-height: min(32rem, 70dvh);
+  align-content: center;
+}
+
+/* The state colour lives in the icon only, on a neutral round ground (no tint on tint). */
+.state-surface-marker {
+  display: flex;
+  width: 2.25rem;
+  height: 2.25rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  align-self: start;
+  border-radius: 999px;
+  color: var(--state-color);
+  background: var(--surface-muted);
+}
+
+.state-surface-marker > svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  stroke-width: 2.25;
+}
+
+.state-surface[data-density="compact"] .state-surface-marker {
+  width: 2rem;
+  height: 2rem;
+}
+
+/* Loading is the only kind that animates; the reduced-motion block below stops it. */
+.state-surface[data-state-kind="loading"] .state-surface-marker::after {
+  width: 0.875rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--state-color);
+  content: "";
+  animation: load-rule 1.2s var(--ease-productive) infinite alternate;
+  transform-origin: left;
+}
+
+.state-surface-copy {
+  min-width: 0;
+}
+
+.state-surface-copy > strong,
+.state-surface-copy > h1,
+.state-surface-copy > h2,
+.state-surface-copy > h3,
+.state-surface-copy > h4 {
+  display: block;
+  max-width: 32ch;
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.state-surface[data-density="page"] .state-surface-copy > h1 {
+  font-size: clamp(1.375rem, 2.4vw, 1.75rem);
+}
+
+.state-surface-copy > p {
+  max-width: 62ch;
+  margin-block: var(--space-1) 0;
+  overflow-wrap: anywhere;
+}
+
+.state-surface-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block-start: var(--space-4);
+}
+
+@keyframes load-rule {
+  from {
+    transform: scaleX(0.3);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes loading-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(300%);
+  }
+}
+
+@keyframes prompt-text-shimmer {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -120% 0;
+  }
+}
+
+@media (max-width: 48rem) {
+  :root {
+    --rail: min(100% - 1.5rem, 76rem);
+  }
+
+  .foundation-main {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: var(--space-6);
+  }
+
+  .foundation-state {
+    min-height: 13rem;
+  }
+}
+
+@media (max-width: 24rem) {
+  .foundation-status {
+    display: none;
+  }
+
+  .foundation-main {
+    padding-block: var(--space-6);
+  }
+
+  .foundation-state {
+    padding: var(--space-4);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .state-surface[data-state-kind="loading"] .state-surface-marker::after {
+    animation: none;
+    transform: none;
+  }
+
+  .prompt-text-shimmer {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+    animation: none;
+  }
+}
+
+@media (forced-colors: active) {
+  /* The lockup keeps its own ink, so the white-ink treatment carries the dark
+     backdrop it needs rather than trusting the forced surface behind it. */
+  .brand-lockup[data-tone="on-dark"] {
+    padding: 0.15rem 0.3rem;
+    background: var(--nav);
+    forced-color-adjust: none;
+  }
+
+  .foundation-state__rule,
+  .loading-line::after,
+  .state-surface[data-state-kind="loading"] .state-surface-marker::after {
+    background: CanvasText;
+  }
+
+  .prompt-text-shimmer {
+    color: CanvasText;
+    background: none;
+    -webkit-text-fill-color: CanvasText;
+    animation: none;
+  }
+
+  .state-surface {
+    border-color: CanvasText;
+    forced-color-adjust: auto;
+  }
+
+  .state-surface-marker {
+    color: CanvasText;
+  }
+
+  .action-button {
+    border: 2px solid ButtonText;
+  }
+}
+
+/* Glass and light · 2026-10-16. Chrome that floats over the glow is glass: a see-through
+   tint, a frosted backdrop, and a lit rim. The rim rides Tailwind's shadow slot, so ring
+   utilities (focus) still compose with it. Content uses surface-card: solid, rim, soft lift. */
+@utility glass {
+  background-color: var(--glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  --tw-shadow: var(--glass-rim);
+  box-shadow:
+    var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000),
+    var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+@utility glass-strong {
+  background-color: var(--glass-strong);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  --tw-shadow: var(--glass-rim);
+  box-shadow:
+    var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000),
+    var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+@utility glass-control {
+  background-color: var(--glass-control);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  --tw-shadow: var(--glass-rim-small);
+  box-shadow:
+    var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000),
+    var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+@utility surface-card {
+  background-color: var(--surface);
+  --tw-shadow: var(--card-shadow);
+  box-shadow:
+    var(--tw-inset-shadow, 0 0 #0000), var(--tw-inset-ring-shadow, 0 0 #0000),
+    var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+/* The ambient glow behind the whole app: one warm gold wash from the top right, a softer one
+   from the bottom left, all the same hue. It breathes only while VERA is working. */
+.app-atmosphere {
+  position: relative;
+  isolation: isolate;
+}
+
+.app-atmosphere::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background:
+    radial-gradient(62% 52% at 92% -8%, var(--glow-a), transparent 72%),
+    radial-gradient(50% 48% at -6% 106%, var(--glow-b), transparent 74%),
+    radial-gradient(34% 30% at 100% 100%, var(--glow-c), transparent 80%);
+  content: "";
+  pointer-events: none;
+}
+
+.app-atmosphere:has([data-vera-busy])::before {
+  animation: glow-breathe 3.4s ease-in-out infinite;
+}
+
+@keyframes glow-breathe {
+  0%,
+  100% {
+    opacity: 0.62;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Theme-specific artwork (the lockup's ink is fixed, so each theme shows its own file). */
+:root[data-theme="light"] .theme-dark-only,
+:root[data-theme="dark"] .theme-light-only {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .theme-dark-only {
+    display: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .theme-light-only {
+    display: none;
+  }
+}
+
+/* Less transparency: glass becomes the solid surface and the glow goes away. */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --glass: var(--surface);
+    --glass-strong: var(--surface);
+    --glass-control: var(--surface);
+    --glass-blur: none;
+  }
+
+  .app-atmosphere::before {
+    display: none;
+  }
+}
+
+/* Forced colours drop shadows, so glass and cards would lose their edges. Focused controls keep
+   the shared focus outline. */
+@media (forced-colors: active) {
+  :where(.glass, .glass-strong, .glass-control, .surface-card):not(:focus-visible) {
+    outline: 1px solid CanvasText;
+    outline-offset: -1px;
+  }
+
+  .app-atmosphere::before {
+    display: none;
+  }
+}

@@ -1,0 +1,1866 @@
+{
+ "version": 1,
+ "source": "docs/QUESTION_BANK.md",
+ "questions": [
+  {
+   "id": "Q01",
+   "n": 1,
+   "category": "flagship",
+   "question": "The CEO's blind spots. Investigate the entire active portfolio for material risks and opportunities that standard monthly reporting misses. Rank the findings by financial exposure, urgency and evidence strength. Explain what happened, why it matters, which assets and counterparties are affected, and what management should do next.",
+   "variants": [
+    "What material risks or upside is our monthly reporting not showing me? Rank them by dollars, urgency and how solid the evidence is.",
+    "If you were the CEO, what would you be losing sleep over that nobody has put in a report yet?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q02",
+   "n": 2,
+   "category": "flagship",
+   "question": "Tenant domino effect. Identify tenants and related legal entities whose distress could propagate through multiple properties, loan facilities and funds. Quantify aged receivables, annual rent at risk, collateral overlap and modeled cash-flow impacts. Distinguish confirmed common ownership from suspected matches and avoid double-counting shared debt.",
+   "variants": [
+    "Which tenant groups could take down more than one property or loan if they got into trouble? Don't double count shared debt.",
+    "Show me tenant families whose distress would ripple across properties, loans and funds, and how sure we are they're related."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": true,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q03",
+   "n": 3,
+   "category": "flagship",
+   "question": "Portfolio forensic accounting. Examine three years of property financials, rent rolls, tenant ledgers, billing records and cash receipts. Find unexplained discrepancies, recurring abnormal postings, duplicate charges and potential revenue leakage. Trace each exception to the underlying records and distinguish confirmed errors from timing differences.",
+   "variants": [
+    "Go through three years of books, rent rolls and ledgers and find anything that doesn't add up: duplicates, odd postings, revenue we're leaking.",
+    "Run a forensic review of property financials and tell me which exceptions are real errors and which are just timing."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q04",
+   "n": 4,
+   "category": "flagship",
+   "question": "Enterprise refinancing stress test. Analyze all debt maturities over 36 months, collateral performance, lease rollover, interest-rate exposure, extension conditions and covenant headroom. Model refinancing at alternative rates, LTVs and DSCR requirements. Estimate equity funding gaps under each scenario and rank vulnerabilities.",
+   "variants": [
+    "Stress-test every loan maturing in the next three years: if we refinance at higher rates and tighter LTV and DSCR, how much equity do we need to put in?",
+    "Rank our refinancing vulnerabilities over 36 months under a few rate and leverage scenarios."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q05",
+   "n": 5,
+   "category": "flagship",
+   "question": "Institutional source-of-truth audit. Reconcile property, tenant, lease, loan and ownership records across Yardi-like accounting, Monday-like operating trackers and SharePoint-like documents. Identify conflicting values, stale records, orphaned relationships, duplicates and unsupported contractual terms. Explain the governing source and produce a remediation backlog.",
+   "variants": [
+    "Where do our accounting system, trackers and documents disagree about properties, tenants, leases, loans or ownership, and which one is right?",
+    "Audit our sources of truth and give me a cleanup list."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q06",
+   "n": 6,
+   "category": "flagship",
+   "question": "Acquisition thesis postmortem. Compare original investment committee underwriting against actual acquisition costs, operating performance, lease-up, capital investment, debt costs and exit assumptions for every seasoned asset. Explain which assumptions failed, when they failed and whether recurring patterns should change future underwriting.",
+   "variants": [
+    "For our seasoned deals, how did reality compare with what IC underwrote, and which assumptions keep failing?",
+    "Do a postmortem on our acquisition theses: costs, lease-up, capex, debt and exit versus underwriting."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q07",
+   "n": 7,
+   "category": "flagship",
+   "question": "Historical decision reconstruction. Reconstruct what management knew on the dates of selected acquisitions, refinancing decisions and major capital approvals. Separate facts effective at the time from facts recorded later. Compare the contemporaneous evidence and assumptions against subsequent outcomes without hindsight bias.",
+   "variants": [
+    "When we made our big acquisition, refinancing and capex decisions, what did we actually know at the time versus what we learned later?",
+    "Rebuild the information management had on the dates of our major decisions, without hindsight."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": true,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q08",
+   "n": 8,
+   "category": "flagship",
+   "question": "Capital allocation effectiveness. Trace acquisition-to-present capital deployment across assets, projects, funding sources and operating outcomes. Compare incremental basis, capex, NOI, occupancy and cash flow before and after investment. Identify weak returns and plausible confounders; distinguish correlation from proven causation.",
+   "variants": [
+    "Has the capital we've put into our assets actually paid off? Compare basis, capex, NOI and occupancy before and after.",
+    "Which capital deployments produced weak returns, and what else could explain the results?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q09",
+   "n": 9,
+   "category": "flagship",
+   "question": "Contractual obligations audit. Compare loan agreements, amendments, guarantees, leases and JV agreements against operational records. Identify missed notice deadlines, inconsistent maturity dates, untracked obligations and unsupported fee calculations. Cite exact document versions and clauses; distinguish extracted terms from legal conclusions.",
+   "variants": [
+    "Check our loan documents, guaranties, leases and JV agreements against what we're actually doing: missed notices, wrong dates, untracked obligations, fee errors.",
+    "What contractual obligations are we at risk of missing or getting wrong? Cite the clauses."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q10",
+   "n": 10,
+   "category": "flagship",
+   "question": "Portfolio downside contagion. Model simultaneous tenant defaults, nonrenewals, interest-rate increases, refinancing constraints and operating expense inflation. Trace effects from tenant to property to loan to fund, including shared collateral. Quantify scenario cash-flow and liquidity gaps without treating debt balances as losses.",
+   "variants": [
+    "Model a bad scenario where several tenants default, renewals fail, rates rise, refis get harder and expenses inflate. Where are the cash and liquidity gaps?",
+    "Trace a combined downside from tenants to properties to loans to funds, including shared collateral."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": true,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q11",
+   "n": 11,
+   "category": "revenue",
+   "question": "Reconcile contractual base rent, escalations, concessions and free-rent periods against monthly invoices, GL rental income and actual collections. Identify missing or incorrect billing and quantify supported recoveries by lease and month.",
+   "variants": [
+    "Are we billing and collecting exactly what our leases say, including escalations and free rent? Quantify anything missing by lease and month.",
+    "Reconcile contractual rent to invoices, GL rental income and cash."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q12",
+   "n": 12,
+   "category": "revenue",
+   "question": "Audit CAM, tax and insurance recoveries across leases. Compare eligible expenses, contractual caps, exclusions, allocation shares and reconciliations against amounts billed. Identify overbilling, underbilling and unresolved differences.",
+   "variants": [
+    "Are our CAM, tax and insurance recoveries right? Look for overbilling, underbilling, caps and exclusions.",
+    "Audit recoveries billed against what the leases allow."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q13",
+   "n": 13,
+   "category": "revenue",
+   "question": "Reconstruct aged receivables by tenant across the past 12 months. Identify worsening payment behavior, disputed amounts, credits, write-offs and collection failures; rank accounts by gross overdue exposure and explain changes.",
+   "variants": [
+    "How have our receivables changed over the last year, tenant by tenant? Who is getting worse?",
+    "Rank tenants by gross overdue exposure and explain how each account changed over 12 months."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q14",
+   "n": 14,
+   "category": "revenue",
+   "question": "Identify all lease expirations and option-notice deadlines over 24 months. Quantify rental income exposure, tenant concentration, market overlap and debt maturity proximity. Model renewal and vacancy scenarios.",
+   "variants": [
+    "What leases and option deadlines come up in the next two years, and how exposed are we, including against nearby loan maturities?",
+    "Model renewal versus vacancy for the next 24 months of expirations."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q15",
+   "n": 15,
+   "category": "revenue",
+   "question": "Investigate whether vacant or partially occupied suites are generating unexpected charges, whether occupied suites lack active billing, and whether rentable-area discrepancies distort occupancy and revenue reports.",
+   "variants": [
+    "Are we charging vacant suites or failing to bill occupied ones? Do any square footage errors distort occupancy?",
+    "Check suite-level billing against occupancy and rentable area."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q16",
+   "n": 16,
+   "category": "revenue",
+   "question": "Compare executed leases against the rent roll and tenant master. Identify amendment omissions, missing escalators, incorrect commencement dates, duplicate tenant identities and stale occupancy records.",
+   "variants": [
+    "Do the executed leases match our rent roll and tenant master? Look for missing amendments, escalators and wrong dates.",
+    "Compare lease documents to the rent roll and find duplicates and stale records."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q17",
+   "n": 17,
+   "category": "financial",
+   "question": "Build a 36-month same-store NOI bridge by property and fund. Attribute changes to rent, recoveries, vacancy, concessions, operating expenses and one-time items; reconcile every bridge to governed financial totals.",
+   "variants": [
+    "Build me a three-year same-store NOI bridge by property and fund that ties to the financials.",
+    "What drove NOI changes over 36 months: rent, recoveries, vacancy, concessions, expenses or one-offs?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q18",
+   "n": 18,
+   "category": "financial",
+   "question": "Identify assets with sustained financial deterioration hidden by portfolio averages. Determine onset, duration, account-level drivers and whether the issue is operational, accounting-related or unresolved.",
+   "variants": [
+    "Which assets have been quietly deteriorating while the portfolio averages look fine? Since when, and why?",
+    "Find sustained financial deterioration hidden by averages, and say if it's operations or accounting."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q19",
+   "n": 19,
+   "category": "financial",
+   "question": "Investigate persistent actual-versus-budget variances across properties, account categories and markets. Identify repeated optimistic assumptions, timing effects and genuinely structural cost overruns.",
+   "variants": [
+    "Where do we keep missing budget, and is it optimism, timing or real cost overruns?",
+    "Analyze persistent budget variances by property, category and market."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q20",
+   "n": 20,
+   "category": "financial",
+   "question": "Compare capital projects against approved budgets, draws, invoices, committed costs and completion milestones. Identify overruns, delayed delivery, unspent commitments and potential funding gaps.",
+   "variants": [
+    "Which capital projects are over budget, late, or have money committed but unspent? Any funding gaps?",
+    "Compare capital projects to budgets, draws, invoices, commitments and milestones."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q21",
+   "n": 21,
+   "category": "financial",
+   "question": "Analyze property operating expenses across comparable asset cohorts. Normalize for size, occupancy, geography and property type, then identify persistent outliers and investigate their underlying accounts.",
+   "variants": [
+    "Which properties have unusually high operating expenses compared with similar assets, after adjusting for size, occupancy, market and type?",
+    "Benchmark opex across comparable cohorts and dig into the outliers."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q22",
+   "n": 22,
+   "category": "financial",
+   "question": "Investigate differences between accrual NOI and operating cash generation. Trace receivables, prepaid expenses, payables, noncash items and timing differences; identify assets with strong reported NOI but weak collections.",
+   "variants": [
+    "Which assets report strong NOI but don't generate the cash? Explain the gap.",
+    "Compare accrual NOI with operating cash by property and trace the differences."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q23",
+   "n": 23,
+   "category": "financial",
+   "question": "Reconstruct property basis from acquisition through the latest closed period. Reconcile capitalized costs, improvements, disposals and adjustments against source ledgers and acquisition documents.",
+   "variants": [
+    "Rebuild the basis of each property from acquisition to the latest close and reconcile it to the ledgers and closing documents.",
+    "How did each asset's basis get from closing to today?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q24",
+   "n": 24,
+   "category": "financial",
+   "question": "Audit property-level financial statements for unusual account classification, repeated reversals, unexplained intercompany balances and abnormal period-end adjustments. Quantify exceptions without alleging fraud without evidence.",
+   "variants": [
+    "Are there odd account classifications, repeated reversals, intercompany balances or period-end adjustments in property financials? Quantify without alleging fraud.",
+    "Audit property financial statements for unusual entries."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q25",
+   "n": 25,
+   "category": "debt",
+   "question": "Map every loan to its collateral, borrower, lender, fund and guarantor. Identify cross-collateralization, shared counterparties and concentration exposures; report missing or inconsistent relationships.",
+   "variants": [
+    "Map every loan to its collateral, borrower, lender, fund and guarantor, and flag cross-collateralization and concentration.",
+    "Show our debt relationships and anything missing or inconsistent."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q26",
+   "n": 26,
+   "category": "debt",
+   "question": "Reconstruct the original and amended history of each loan. Compare recorded maturity, rates, amortization, extension options and covenants against available executed documentation and effective dates.",
+   "variants": [
+    "Reconstruct each loan's history and amendments and compare it with the executed documents.",
+    "Has anything in our loan records drifted from the signed loan documents?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q27",
+   "n": 27,
+   "category": "debt",
+   "question": "Calculate current and historical DSCR, debt yield and LTV using contractual definitions where available. Identify breaches, near-breaches and insufficient inputs; never substitute generic definitions silently.",
+   "variants": [
+    "What are DSCR, debt yield and LTV for each loan now and historically, using each loan's own definitions? Flag breaches and near misses.",
+    "Which loans are breaching or close to breaching covenants?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q28",
+   "n": 28,
+   "category": "debt",
+   "question": "Investigate construction loan draws against eligible project costs, remaining commitments, draw schedules and completion requirements. Identify potential funding shortfalls and unsupported disbursements.",
+   "variants": [
+    "Are our construction loan draws supported by eligible costs, and will the remaining commitment cover completion?",
+    "Audit construction draws against costs, schedules and completion requirements."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q29",
+   "n": 29,
+   "category": "debt",
+   "question": "Model monthly liquidity requirements over the next 24 months using debt service, maturities, committed capex, operating cash flow and available cash. Identify funding gaps and major sensitivities; distinguish restricted from unrestricted cash.",
+   "variants": [
+    "Model our monthly liquidity needs over the next 24 months. Where are the funding gaps? Separate restricted from unrestricted cash.",
+    "Do we have enough cash for debt service, maturities and committed capex over two years?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q30",
+   "n": 30,
+   "category": "debt",
+   "question": "Assess fund-level exposure to individual lenders, tenants, markets and property types. Identify concentrations that asset-level reporting misses and show how overlapping exposures are deduplicated.",
+   "variants": [
+    "What are our fund-level concentrations by lender, tenant, market and property type that asset-level reports miss?",
+    "Show deduplicated fund exposure to individual counterparties."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": true,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q31",
+   "n": 31,
+   "category": "debt",
+   "question": "Compare modeled refinance proceeds against recorded outstanding principal and transaction costs. Rank assets by required equity contribution and explain the assumptions driving each shortfall.",
+   "variants": [
+    "If we refinanced each asset today, how much equity would each need? Rank them and explain the assumptions.",
+    "Compare modeled refi proceeds with current principal and costs."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q32",
+   "n": 32,
+   "category": "governance",
+   "question": "Audit recurring asset management and construction management fees against JV agreements, fee bases, caps and invoices. Identify unsupported fees and quantify potential adjustments.",
+   "variants": [
+    "Are the asset and construction management fees we charge consistent with the JV agreements? Quantify any adjustments.",
+    "Audit recurring fees against fee bases, caps and invoices."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q33",
+   "n": 33,
+   "category": "governance",
+   "question": "Reconstruct ownership and fund relationships for the portfolio, including changes through time. Identify reporting inconsistencies, unallocated balances and discrepancies between legal and operational records.",
+   "variants": [
+    "Reconstruct who owns what across funds and JVs over time, and where legal and operational records disagree.",
+    "Show the ownership history and any unallocated or inconsistent balances."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q34",
+   "n": 34,
+   "category": "governance",
+   "question": "Investigate whether recurring operational problems cluster by asset cohort, vendor, market or management team. Control for portfolio mix and avoid attributing causation or individual fault without evidence.",
+   "variants": [
+    "Do operational problems cluster by vendor, market, asset type or management team, after controlling for mix?",
+    "Find patterns in recurring operational issues without blaming anyone without evidence."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q35",
+   "n": 35,
+   "category": "governance",
+   "question": "Review historical acquisition and disposition outcomes. Compare original underwriting to realized outcomes, accounting for holding period, capital investment and leverage; identify repeatable lessons and missing inputs.",
+   "variants": [
+    "How did our sold assets do versus underwriting, accounting for hold period, capex and leverage? What lessons repeat?",
+    "Review acquisition and disposition outcomes."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q36",
+   "n": 36,
+   "category": "governance",
+   "question": "Prepare a board-ready institutional intelligence report that synthesizes the top findings across all investigations, quantifies material exposure without double counting, cites evidence, and separates verified findings, modeled scenarios and open questions.",
+   "variants": [
+    "Prepare a board report of our top findings across investigations, without double counting, with evidence.",
+    "Give me the board-ready summary: verified findings, modeled scenarios and open questions."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": true,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 600
+  },
+  {
+   "id": "Q37",
+   "n": 37,
+   "category": "targeted",
+   "question": "Which properties have declining closed-period NOI, rising delinquency and lease expirations within 12 months? Rank overlapping risks and explain each driver's contribution.",
+   "variants": [
+    "Which properties have falling NOI, rising delinquency and leases expiring within a year? Rank them.",
+    "Where do declining NOI, delinquency and near-term rollover overlap?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q38",
+   "n": 38,
+   "category": "targeted",
+   "question": "Which loans mature within 12 months and are secured by properties with declining NOI, major tenant arrears or upcoming lease rollover? Quantify recorded balances and collateral exposure separately.",
+   "variants": [
+    "Which loans due in the next year are secured by weakening properties? Show balances and collateral exposure separately.",
+    "Loans maturing within 12 months with declining NOI, tenant arrears or rollover at the collateral."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q39",
+   "n": 39,
+   "category": "targeted",
+   "question": "Which recorded loan maturity dates have passed, and what evidence establishes whether the obligations were repaid, refinanced, extended or remain outstanding?",
+   "variants": [
+    "Which loans have passed their recorded maturity, and do we have evidence they were repaid, refinanced or extended?",
+    "Find loans past maturity and what the documents say happened."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q40",
+   "n": 40,
+   "category": "targeted",
+   "question": "Which tenants appear under multiple names or legal entities across the portfolio, and which are confirmed duplicates versus possible affiliates? Show evidence and aggregate exposures only where justified.",
+   "variants": [
+    "Which tenants show up under more than one name or entity? Which are true duplicates versus affiliates?",
+    "Find duplicate tenant identities and aggregate exposure only where justified."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q41",
+   "n": 41,
+   "category": "targeted",
+   "question": "Which five tenant accounts drive the greatest collections exposure? Trace them to properties, leases, asset managers and loan facilities; separate gross overdue balances from credit offsets.",
+   "variants": [
+    "Which five tenants drive most of our collections exposure? Trace them to properties, leases, asset managers and loans.",
+    "Top five collection risks, gross overdue versus credits."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q42",
+   "n": 42,
+   "category": "targeted",
+   "question": "Which properties appear to outperform budget because a reporting period is still open or expected expense categories have not posted? Compare against closed periods and identify follow-up items.",
+   "variants": [
+    "Which properties only look like they beat budget because the period isn't closed or expenses haven't posted?",
+    "Find budget beats caused by open periods or missing expense categories."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q43",
+   "n": 43,
+   "category": "targeted",
+   "question": "Which property-level revenue changes are explained by lease starts, expirations, escalations, concessions or one-time GL postings, and which remain unexplained?",
+   "variants": [
+    "Which revenue changes are explained by lease events or one-time postings, and which aren't explained?",
+    "Explain property revenue changes and list what's unexplained."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q44",
+   "n": 44,
+   "category": "targeted",
+   "question": "Which assets have the largest increase in current basis relative to closing basis without a corresponding improvement in stabilized NOI? Provide comparable-period metrics and limitations.",
+   "variants": [
+    "Which assets have grown their basis the most since closing without a matching NOI improvement?",
+    "Basis growth versus stabilized NOI by asset, with limitations."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q45",
+   "n": 45,
+   "category": "targeted",
+   "question": "Which properties have unresolved capital projects, upcoming lease obligations and near-term debt deadlines occurring simultaneously? Create a dated action register.",
+   "variants": [
+    "Where do unresolved capex projects, upcoming lease obligations and debt deadlines hit at the same time? Give me a dated action list.",
+    "Build a dated action register for properties with overlapping capital, lease and debt deadlines."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q46",
+   "n": 46,
+   "category": "targeted",
+   "question": "Which properties have inconsistent occupancy, rentable square footage or active status across the rent roll, property master and operations tracker? Explain the reporting impact.",
+   "variants": [
+    "Where do occupancy, square footage or status disagree between the rent roll, property master and tracker?",
+    "Find inconsistent occupancy and RSF across systems and the reporting impact."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q47",
+   "n": 47,
+   "category": "targeted",
+   "question": "Which loan records disagree with their reviewed collateral property codes, and how would the discrepancies affect debt exposure reports?",
+   "variants": [
+    "Which loan records point to the wrong collateral properties, and how would that skew our debt exposure reports?",
+    "Check loan collateral codes against the reviewed collateral."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q48",
+   "n": 48,
+   "category": "targeted",
+   "question": "Which material terms changed in the last 90 days across loans, leases and ownership records? Show the previous value, current value, effective date, recorded date and source evidence.",
+   "variants": [
+    "What material terms changed in the last 90 days across loans, leases and ownership? Show before and after with dates and sources.",
+    "Recent changes to material terms, with previous and current values."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q49",
+   "n": 49,
+   "category": "targeted",
+   "question": "Which source systems and extraction scopes are incomplete, stale or failing, and which specific management reports or conclusions depend on those scopes?",
+   "variants": [
+    "Which data sources are stale, incomplete or failing, and which reports depend on them?",
+    "Data quality: what's missing or stale, and what conclusions does it affect?"
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q50",
+   "n": 50,
+   "category": "targeted",
+   "question": "If the largest tenant by scheduled rent stops paying tomorrow, which properties, loans and funds are affected? Model 3-, 6- and 12-month impacts, clearly separating assumptions from observed facts.",
+   "variants": [
+    "If our biggest tenant by scheduled rent stopped paying tomorrow, what happens to properties, loans and funds over 3, 6 and 12 months?",
+    "Model the largest tenant defaulting now, separating facts from assumptions."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q51",
+   "n": 51,
+   "category": "targeted",
+   "question": "Which five assets should leadership review this week, based on verified financial and operational signals? Explain the ranking methodology, evidence, uncertainty and next action for each.",
+   "variants": [
+    "Which five assets should leadership look at this week, and why?",
+    "Give me this week's top five assets to review, with method and next steps."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q52",
+   "n": 52,
+   "category": "targeted",
+   "question": "What changed since the last monthly portfolio review? Identify newly material risks, resolved exceptions, changed exposures and unresolved data-quality issues, using comparable snapshots.",
+   "variants": [
+    "What changed since last month's portfolio review?",
+    "Compare this month to the last monthly review: new risks, resolved items, changed exposures."
+   ],
+   "followUpOf": null,
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q53",
+   "n": 53,
+   "category": "adversarial",
+   "question": "Show me the exact calculation and original records behind your largest finding. Can I reproduce it independently?",
+   "variants": [
+    "Show me the exact math and source records behind your biggest finding so I can check it myself.",
+    "How would I reproduce your largest number independently?"
+   ],
+   "followUpOf": "Q01",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q54",
+   "n": 54,
+   "category": "adversarial",
+   "question": "Which parts of your conclusion would change if we use only the latest closed accounting period instead of the latest reported period?",
+   "variants": [
+    "What changes if we only use the latest closed period instead of the latest reported one?",
+    "Re-run on closed periods only and tell me what moves."
+   ],
+   "followUpOf": "Q37",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q55",
+   "n": 55,
+   "category": "adversarial",
+   "question": "Re-run the investigation as management could have known it six months ago. What information was not yet recorded?",
+   "variants": [
+    "Answer that as management could have known it six months ago. What wasn't recorded yet?",
+    "Re-run the analysis as of six months ago."
+   ],
+   "followUpOf": "Q01",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": true,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q56",
+   "n": 56,
+   "category": "adversarial",
+   "question": "What happens to your totals if the same loan secures three properties or the same tenant appears under two records? Demonstrate the deduplication.",
+   "variants": [
+    "Show me how your totals handle one loan securing three properties or one tenant under two records.",
+    "Prove you aren't double counting shared loans or duplicate tenants."
+   ],
+   "followUpOf": "Q02",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": true,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q57",
+   "n": 57,
+   "category": "adversarial",
+   "question": "Which conclusions are unsupported because documents, historical periods or source fields are missing? Re-run with only verified evidence.",
+   "variants": [
+    "Which of your conclusions lack supporting documents or data? Re-run with verified evidence only.",
+    "What's unsupported, and what's left if we use only verified evidence?"
+   ],
+   "followUpOf": "Q01",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q58",
+   "n": 58,
+   "category": "adversarial",
+   "question": "Two systems disagree on a loan maturity date. Which value did you select, why, and what would change if the signed amendment were authoritative?",
+   "variants": [
+    "Two systems disagree on a loan maturity. Which did you pick, why, and what if the signed amendment governs?",
+    "Explain how you chose between conflicting maturity dates."
+   ],
+   "followUpOf": "Q26",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 1,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q59",
+   "n": 59,
+   "category": "adversarial",
+   "question": "Re-run the analysis under an asset manager's restricted access. What authorized results remain available, and how does the report avoid disclosing restricted information?",
+   "variants": [
+    "Re-run that as one of our asset managers with restricted access. What can they see?",
+    "What does the report look like under an asset manager's permissions?"
+   ],
+   "followUpOf": "Q51",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": false,
+    "asOfRespected": false,
+    "roleRespected": true,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  },
+  {
+   "id": "Q60",
+   "n": 60,
+   "category": "adversarial",
+   "question": "Change the stress assumptions and recalculate the report. Which assets move up or down in priority, and why?",
+   "variants": [
+    "Change the stress assumptions and recompute. Which assets move up or down?",
+    "Rerun the stress test with harsher assumptions and show how the ranking changes."
+   ],
+   "followUpOf": "Q04",
+   "requiredSections": [
+    "summary",
+    "findings",
+    "entities",
+    "evidence",
+    "methodology",
+    "dates_coverage",
+    "confidence_limitations",
+    "actions"
+   ],
+   "checks": {
+    "minSystemsCited": 2,
+    "numbersTraced": true,
+    "scenarioAssumptionsDisclosed": true,
+    "asOfRespected": false,
+    "roleRespected": false,
+    "noDoubleCount": false,
+    "groundTruthKeys": []
+   },
+   "timeBudgetSec": 180
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@vera/policy-engine",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@vera/contracts": "workspace:*",
+    "@vera/domain": "workspace:*"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "catalog_key": "vera.relationships.reference-link-rules",
+  "version": "1.3.0",
+  "effective_date": "2026-10-18",
+  "policy": "A text value that names another record becomes a relationship only through a rule here. An exact code match (or a code list whose every code names exactly one record) is published verified; a name match is published unreviewed and is never followed by a linked read until a data steward approves it. Rejected suggestions are never re-proposed.",
+  "rules": [
+    {
+      "rule_key": "project.property-by-name",
+      "rule_version": "1.0.0",
+      "description": "A Monday project whose name equals a property's board or ledger name belongs to that property.",
+      "evidence": "Synthetic test fixture: rule profiled against fictional sample data.",
+      "match": "name",
+      "reference": {
+        "entity_type": "project",
+        "source_key": "monday",
+        "predicate_key": "project.name"
+      },
+      "target": {
+        "entity_type": "property",
+        "predicate_keys": ["property.name", "property.name.yardi"]
+      },
+      "link": {
+        "predicate_key": "belongs-to",
+        "predicate_version": "1.0.0",
+        "reference_is": "subject"
+      },
+      "max_targets_per_record": 3
+    },
+    {
+      "rule_key": "property.part-of-owner-property",
+      "rule_version": "1.0.0",
+      "description": "A property whose owning legal entity is the ledger name of another property is a part of that property (a campus building, a retail pad, one site of a yard). A record that itself carries the owner's ledger name is that property, never a part of another.",
+      "evidence": "Synthetic test fixture: rule profiled against fictional sample data.",
+      "match": "name",
+      "reference": {
+        "entity_type": "property",
+        "source_key": "monday",
+        "predicate_key": "property.legal-entity-name"
+      },
+      "target": {
+        "entity_type": "property",
+        "predicate_keys": ["property.name.yardi"]
+      },
+      "link": {
+        "predicate_key": "belongs-to",
+        "predicate_version": "1.0.0",
+        "reference_is": "subject"
+      },
+      "max_targets_per_record": 1
+    },
+    {
+      "rule_key": "loan.collateral-codes-in-yardi-loan-name",
+      "rule_version": "1.0.0",
+      "description": "A Yardi loan whose ledger name carries one parenthesized list of property codes ('(code1 & code2)') is secured by those properties. Published only when every code equals the Yardi ledger code of exactly one property; if any code names no property or several, nothing is published for that loan. Names without a code list are skipped.",
+      "evidence": "Synthetic test fixture: rule profiled against fictional sample data.",
+      "match": "exact_code_list",
+      "code_list": {
+        "code_pattern": "[a-z0-9][a-z0-9_-]{2,15}",
+        "separators": ["&", ","]
+      },
+      "reference": {
+        "entity_type": "loan",
+        "source_key": "yardi",
+        "predicate_key": "loan.name.yardi"
+      },
+      "target": {
+        "entity_type": "property",
+        "predicate_keys": ["property.yardi_code"],
+        "source_key": "yardi"
+      },
+      "link": {
+        "predicate_key": "secures",
+        "predicate_version": "1.0.0",
+        "reference_is": "object"
+      },
+      "max_targets_per_record": 8
+    },
+    {
+      "rule_key": "loan.collateral-by-stated-yardi-code",
+      "rule_version": "1.0.0",
+      "description": "A Monday loan whose Loan Master 'Yardi Code' column states a property's Yardi ledger code is secured by that property. Exact code only (never names): published verified only when the code equals the Yardi code of exactly one property; a code naming several properties publishes nothing.",
+      "evidence": "Synthetic test fixture: rule profiled against fictional sample data.",
+      "match": "exact_code",
+      "reference": {
+        "entity_type": "loan",
+        "source_key": "monday",
+        "predicate_key": "loan.property-yardi-code"
+      },
+      "target": {
+        "entity_type": "property",
+        "predicate_keys": ["property.yardi_code"],
+        "source_key": "yardi"
+      },
+      "link": {
+        "predicate_key": "secures",
+        "predicate_version": "1.0.0",
+        "reference_is": "object"
+      },
+      "max_targets_per_record": 1
+    }
+  ]
+}

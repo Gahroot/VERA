@@ -1,0 +1,25 @@
+{
+  "name": "vera",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.0.9",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter @vera/server --filter @vera/web dev",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck",
+    "verify:accuracy": "tsx scripts/verify-accuracy.ts",
+    "data:generate": "tsx data/synthetic/generator/generate.ts --all",
+    "data:truth": "python3 data/ground-truth/compute.py --all",
+    "measure:latency": "tsx scripts/measure-latency.ts",
+    "acceptance": "tsx scripts/acceptance/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "tsx": "4.23.1",
+    "typescript": "7.0.2",
+    "vitest": "4.1.12"
+  }
+}

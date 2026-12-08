@@ -1,0 +1,26 @@
+diff --git a/dist/index.cjs b/dist/index.cjs
+index 2d0677f371acd7438bb5478fa7bad1262fc9ab49..b008f47f196ce83accf908dcddc46b808e65dbf5 100644
+--- a/dist/index.cjs
++++ b/dist/index.cjs
+@@ -2965,7 +2965,7 @@ function extractRequestIdFromMessage(message) {
+ 
+ // src/providers/openai-codex.ts
+ var DEFAULT_BASE_URL = "https://chatgpt.com/backend-api";
+-var CODEX_CLIENT_VERSION = "0.161.0";
++var CODEX_CLIENT_VERSION = "0.166.0";
+ var CODEX_REQUEST_COMPRESSION_MIN_BYTES = 16 * 1024;
+ var zstdInitPromise;
+ async function encodeCodexRequest(body) {
+diff --git a/dist/index.js b/dist/index.js
+index de8d8fc27ab5176b7d09ab3036b61774ac389e03..514f19b89b470f26790557dc0412b5501b3ef29a 100644
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -2886,7 +2886,7 @@ function extractRequestIdFromMessage(message) {
+ 
+ // src/providers/openai-codex.ts
+ var DEFAULT_BASE_URL = "https://chatgpt.com/backend-api";
+-var CODEX_CLIENT_VERSION = "0.161.0";
++var CODEX_CLIENT_VERSION = "0.166.0";
+ var CODEX_REQUEST_COMPRESSION_MIN_BYTES = 16 * 1024;
+ var zstdInitPromise;
+ async function encodeCodexRequest(body) {

@@ -1,0 +1,1247 @@
+{
+ "source": "Recorded from a real portfolio_briefing run (apps/server tools/briefing/portfolioBriefing.ts via StepBus)",
+ "recordedAt": "2026-12-04T15:58:25.209Z",
+ "investigationId": "inv_recorded_briefing",
+ "tool": "portfolio_briefing",
+ "ok": true,
+ "headline": "11 things need your attention today",
+ "totalMs": 433,
+ "events": [
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 1,
+    "label": "Planning today's briefing: five standing checks",
+    "state": "running"
+   }
+  },
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 2,
+    "label": "Debt maturities",
+    "state": "running",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 3,
+    "label": "Receivables",
+    "state": "running",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 4,
+    "label": "Leasing & occupancy",
+    "state": "running",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 5,
+    "label": "Unusual expenses",
+    "state": "running",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 0,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 6,
+    "label": "Rent roll vs ledger",
+    "state": "running",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 170,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 2,
+    "label": "Debt maturities",
+    "state": "done",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 170,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 7,
+    "label": "Reading the Loan Master",
+    "state": "running",
+    "system": "tracker",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 7,
+    "label": "Reading the Loan Master",
+    "state": "done",
+    "system": "tracker",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 8,
+    "label": "Reading 10 executed loan agreements and extension documents",
+    "state": "running",
+    "system": "documents",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 8,
+    "label": "Reading 10 executed loan agreements and extension documents",
+    "state": "done",
+    "system": "documents",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 9,
+    "label": "Reading the balance sheet and notes payable schedule",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 9,
+    "label": "Reading the balance sheet and notes payable schedule",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 184,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 10,
+    "label": "Reading the income statement: T12 NOI and debt service per loan",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 251,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 10,
+    "label": "Reading the income statement: T12 NOI and debt service per loan",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "step",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 251,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 11,
+    "label": "Debt maturities: 3 loans ($99.0M) mature by 2027-11-30; 3 source conflicts",
+    "state": "done",
+    "task": {
+     "id": "debt",
+     "label": "Debt maturities",
+     "tool": "debt_maturities",
+     "phase": "done",
+     "stepsDone": 4
+    }
+   }
+  },
+  {
+   "at": 254,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 3,
+    "label": "Receivables",
+    "state": "done",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 254,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 12,
+    "label": "Reading the receivables aging at 30 Nov 2026: 24 tenant balances",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 261,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 12,
+    "label": "Reading the receivables aging at 30 Nov 2026: 24 tenant balances",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 261,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 13,
+    "label": "Reconciling each tenant to the tenant ledger: 10698 entries",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 334,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 13,
+    "label": "Reconciling each tenant to the tenant ledger: 10698 entries",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 334,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 14,
+    "label": "Checking the tenant watchlist and guaranties for related tenants",
+    "state": "running",
+    "system": "tracker",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 336,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 14,
+    "label": "Checking the tenant watchlist and guaranties for related tenants",
+    "state": "done",
+    "system": "tracker",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 336,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 15,
+    "label": "Receivables: $1,411,016.65 is 91+ days overdue; Corvane Logistics Group, Inc. is 86.1% of it",
+    "state": "done",
+    "task": {
+     "id": "ar",
+     "label": "Receivables",
+     "tool": "receivables_aging",
+     "phase": "done",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 337,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 4,
+    "label": "Leasing & occupancy",
+    "state": "done",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 337,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 16,
+    "label": "Reading 13 monthly rent rolls for 14 properties",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 342,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 16,
+    "label": "Reading 13 monthly rent rolls for 14 properties",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 342,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 17,
+    "label": "Reading the lease register for move-outs and new leases at Larimer Point Tower",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 348,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 17,
+    "label": "Reading the lease register for move-outs and new leases at Larimer Point Tower",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 348,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 18,
+    "label": "Checking the leasing pipeline against signed documents",
+    "state": "running",
+    "system": "tracker",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 349,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 18,
+    "label": "Checking the leasing pipeline against signed documents",
+    "state": "done",
+    "system": "tracker",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 349,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 19,
+    "label": "Measuring lease rollover over the next 365 days",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 352,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 19,
+    "label": "Measuring lease rollover over the next 365 days",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "step",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 352,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 20,
+    "label": "Leasing & occupancy: Larimer Point Tower occupancy 90.9% → 57.0%: 2 move-out(s), 90,000 SF; 1 renewal claim(s) unverified",
+    "state": "done",
+    "task": {
+     "id": "leasing",
+     "label": "Leasing & occupancy",
+     "tool": "leasing_occupancy",
+     "phase": "done",
+     "stepsDone": 4
+    }
+   }
+  },
+  {
+   "at": 356,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 5,
+    "label": "Unusual expenses",
+    "state": "done",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 356,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 21,
+    "label": "Reading operating expenses for 14 properties, 2026 vs 2025 and budget",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 368,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 21,
+    "label": "Reading operating expenses for 14 properties, 2026 vs 2025 and budget",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 368,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 22,
+    "label": "Reading 2026 general-ledger detail for duplicate postings and capital work in opex",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 378,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 22,
+    "label": "Reading 2026 general-ledger detail for duplicate postings and capital work in opex",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 378,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 23,
+    "label": "Checking vendor contracts and invoices for capital work booked to operating expense",
+    "state": "running",
+    "system": "documents",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 425,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 23,
+    "label": "Checking vendor contracts and invoices for capital work booked to operating expense",
+    "state": "done",
+    "system": "documents",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 425,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 24,
+    "label": "Unusual expenses: 2 suspect entries behind 2 material expense deviation(s); tenants over-billed $387,280.00 in CAM",
+    "state": "done",
+    "task": {
+     "id": "costs",
+     "label": "Unusual expenses",
+     "tool": "cost_anomalies",
+     "phase": "done",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 427,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 6,
+    "label": "Rent roll vs ledger",
+    "state": "done",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "started",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 427,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 25,
+    "label": "Reading the Nov 2026 rent roll: 142 leases",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 427,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 25,
+    "label": "Reading the Nov 2026 rent roll: 142 leases",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 0
+    }
+   }
+  },
+  {
+   "at": 427,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 26,
+    "label": "Reading base rent billed in the Nov 2026 general ledger: 148 leases",
+    "state": "running",
+    "system": "accounting",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 429,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 26,
+    "label": "Reading base rent billed in the Nov 2026 general ledger: 148 leases",
+    "state": "done",
+    "system": "accounting",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 1
+    }
+   }
+  },
+  {
+   "at": 429,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 27,
+    "label": "Explaining 2 difference(s) from signed documents and rent-roll history",
+    "state": "running",
+    "system": "documents",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 432,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 27,
+    "label": "Explaining 2 difference(s) from signed documents and rent-roll history",
+    "state": "done",
+    "system": "documents",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "step",
+     "stepsDone": 2
+    }
+   }
+  },
+  {
+   "at": 432,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 28,
+    "label": "Rent roll vs ledger: $112,854.17 rent roll vs GL gap in Nov 2026: 1 explained, 1 unresolved",
+    "state": "done",
+    "task": {
+     "id": "recon",
+     "label": "Rent roll vs ledger",
+     "tool": "reconcile_rent_roll_to_gl",
+     "phase": "done",
+     "stepsDone": 3
+    }
+   }
+  },
+  {
+   "at": 432,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 1,
+    "label": "Planning today's briefing: five standing checks",
+    "state": "done"
+   }
+  },
+  {
+   "at": 432,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 29,
+    "label": "Ranking what needs your attention",
+    "state": "running"
+   }
+  },
+  {
+   "at": 433,
+   "step": {
+    "investigationId": "inv_recorded_briefing",
+    "seq": 29,
+    "label": "Ranking what needs your attention",
+    "state": "done"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 1,
+   "label": "Planning today's briefing: five standing checks",
+   "state": "done"
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 2,
+   "label": "Debt maturities",
+   "state": "done",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "started",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 3,
+   "label": "Receivables",
+   "state": "done",
+   "task": {
+    "id": "ar",
+    "label": "Receivables",
+    "tool": "receivables_aging",
+    "phase": "started",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 4,
+   "label": "Leasing & occupancy",
+   "state": "done",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "started",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 5,
+   "label": "Unusual expenses",
+   "state": "done",
+   "task": {
+    "id": "costs",
+    "label": "Unusual expenses",
+    "tool": "cost_anomalies",
+    "phase": "started",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 6,
+   "label": "Rent roll vs ledger",
+   "state": "done",
+   "task": {
+    "id": "recon",
+    "label": "Rent roll vs ledger",
+    "tool": "reconcile_rent_roll_to_gl",
+    "phase": "started",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 7,
+   "label": "Reading the Loan Master",
+   "state": "done",
+   "system": "tracker",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "step",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 8,
+   "label": "Reading 10 executed loan agreements and extension documents",
+   "state": "done",
+   "system": "documents",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "step",
+    "stepsDone": 1
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 9,
+   "label": "Reading the balance sheet and notes payable schedule",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "step",
+    "stepsDone": 2
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 10,
+   "label": "Reading the income statement: T12 NOI and debt service per loan",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "step",
+    "stepsDone": 3
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 11,
+   "label": "Debt maturities: 3 loans ($99.0M) mature by 2027-11-30; 3 source conflicts",
+   "state": "done",
+   "task": {
+    "id": "debt",
+    "label": "Debt maturities",
+    "tool": "debt_maturities",
+    "phase": "done",
+    "stepsDone": 4
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 12,
+   "label": "Reading the receivables aging at 30 Nov 2026: 24 tenant balances",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "ar",
+    "label": "Receivables",
+    "tool": "receivables_aging",
+    "phase": "step",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 13,
+   "label": "Reconciling each tenant to the tenant ledger: 10698 entries",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "ar",
+    "label": "Receivables",
+    "tool": "receivables_aging",
+    "phase": "step",
+    "stepsDone": 1
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 14,
+   "label": "Checking the tenant watchlist and guaranties for related tenants",
+   "state": "done",
+   "system": "tracker",
+   "task": {
+    "id": "ar",
+    "label": "Receivables",
+    "tool": "receivables_aging",
+    "phase": "step",
+    "stepsDone": 2
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 15,
+   "label": "Receivables: $1,411,016.65 is 91+ days overdue; Corvane Logistics Group, Inc. is 86.1% of it",
+   "state": "done",
+   "task": {
+    "id": "ar",
+    "label": "Receivables",
+    "tool": "receivables_aging",
+    "phase": "done",
+    "stepsDone": 3
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 16,
+   "label": "Reading 13 monthly rent rolls for 14 properties",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "step",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 17,
+   "label": "Reading the lease register for move-outs and new leases at Larimer Point Tower",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "step",
+    "stepsDone": 1
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 18,
+   "label": "Checking the leasing pipeline against signed documents",
+   "state": "done",
+   "system": "tracker",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "step",
+    "stepsDone": 2
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 19,
+   "label": "Measuring lease rollover over the next 365 days",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "step",
+    "stepsDone": 3
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 20,
+   "label": "Leasing & occupancy: Larimer Point Tower occupancy 90.9% → 57.0%: 2 move-out(s), 90,000 SF; 1 renewal claim(s) unverified",
+   "state": "done",
+   "task": {
+    "id": "leasing",
+    "label": "Leasing & occupancy",
+    "tool": "leasing_occupancy",
+    "phase": "done",
+    "stepsDone": 4
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 21,
+   "label": "Reading operating expenses for 14 properties, 2026 vs 2025 and budget",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "costs",
+    "label": "Unusual expenses",
+    "tool": "cost_anomalies",
+    "phase": "step",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 22,
+   "label": "Reading 2026 general-ledger detail for duplicate postings and capital work in opex",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "costs",
+    "label": "Unusual expenses",
+    "tool": "cost_anomalies",
+    "phase": "step",
+    "stepsDone": 1
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 23,
+   "label": "Checking vendor contracts and invoices for capital work booked to operating expense",
+   "state": "done",
+   "system": "documents",
+   "task": {
+    "id": "costs",
+    "label": "Unusual expenses",
+    "tool": "cost_anomalies",
+    "phase": "step",
+    "stepsDone": 2
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 24,
+   "label": "Unusual expenses: 2 suspect entries behind 2 material expense deviation(s); tenants over-billed $387,280.00 in CAM",
+   "state": "done",
+   "task": {
+    "id": "costs",
+    "label": "Unusual expenses",
+    "tool": "cost_anomalies",
+    "phase": "done",
+    "stepsDone": 3
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 25,
+   "label": "Reading the Nov 2026 rent roll: 142 leases",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "recon",
+    "label": "Rent roll vs ledger",
+    "tool": "reconcile_rent_roll_to_gl",
+    "phase": "step",
+    "stepsDone": 0
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 26,
+   "label": "Reading base rent billed in the Nov 2026 general ledger: 148 leases",
+   "state": "done",
+   "system": "accounting",
+   "task": {
+    "id": "recon",
+    "label": "Rent roll vs ledger",
+    "tool": "reconcile_rent_roll_to_gl",
+    "phase": "step",
+    "stepsDone": 1
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 27,
+   "label": "Explaining 2 difference(s) from signed documents and rent-roll history",
+   "state": "done",
+   "system": "documents",
+   "task": {
+    "id": "recon",
+    "label": "Rent roll vs ledger",
+    "tool": "reconcile_rent_roll_to_gl",
+    "phase": "step",
+    "stepsDone": 2
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 28,
+   "label": "Rent roll vs ledger: $112,854.17 rent roll vs GL gap in Nov 2026: 1 explained, 1 unresolved",
+   "state": "done",
+   "task": {
+    "id": "recon",
+    "label": "Rent roll vs ledger",
+    "tool": "reconcile_rent_roll_to_gl",
+    "phase": "done",
+    "stepsDone": 3
+   }
+  },
+  {
+   "investigationId": "inv_recorded_briefing",
+   "seq": 29,
+   "label": "Ranking what needs your attention",
+   "state": "done"
+  }
+ ]
+}

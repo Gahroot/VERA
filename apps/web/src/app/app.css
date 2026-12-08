@@ -1,0 +1,175 @@
+/*
+ * The Ask VERA chrome on the Liquid Glass system (Brand v3). The stage and its visuals keep
+ * their own black-and-gold look (stage.css); this file only places the stage inside the shell
+ * and dresses the chrome around it: hero, caption, composer (a glass pill), the example pill,
+ * honest-state cards and the sign-in. The stage area is always dark (color-scheme: dark), so
+ * in the light theme it reads as one dark screen floating on the light workspace.
+ */
+@font-face {
+  font-family: "VERA LED";
+  src: url("/fonts/BitcountPropSingle-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.vera-app {
+  color-scheme: dark;
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  --va-text: #f2f2f0;
+  --va-muted: #a3a3a8;
+  --va-gold: #f5c451;
+  --va-risk: #ff5c5c;
+  --va-watch: #ff9f43;
+  --va-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  font-family: var(--font-sans);
+}
+
+/* ---------- The stage inside the shell: fills the main area, never the viewport ---------- */
+.vera-app .vera-stage {
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  font-family: var(--font-sans);
+  --col: min(1040px, calc(100% - 48px));
+}
+.vera-app .vera-stage:has(.vs-rail) { --col: max(min(1040px, calc(100% - 560px)), min(780px, calc(100% - 48px))); }
+/* Light theme: the stage is one solid dark card floating on the light canvas. */
+:root[data-theme="light"] .vera-app .vera-stage {
+  inset: 8px 8px 8px 8px;
+  border-radius: var(--radius-card);
+  background: #0a0a0c;
+  box-shadow: var(--card-shadow);
+}
+/* The shell owns the wordmark and tagline; the synthetic badge stays with the stage. */
+.vera-app .vs-brand { display: none; }
+.vera-app .vs-top { justify-content: flex-start; padding-top: 18px; }
+@media (min-width: 1024px) {
+  /* Leave room for the floating header capsule at the top right. */
+  .vera-app .vs-top { padding-right: 280px; }
+}
+
+/* ---------- Character: one instance that only resizes, so hero → stage is smooth ---------- */
+.vera-app .vs-character { transition: width 1100ms var(--va-ease), height 1100ms var(--va-ease); }
+.vera-app[data-opening] .vs-presence[data-phase="idle"] .vs-character { width: min(30vh, 320px); height: min(30vh, 320px); }
+.vera-app[data-opening] .vs-presence[data-phase="idle"] { padding-top: 1vh; gap: 18px; }
+.va-vera { width: 100%; height: 100%; }
+.vs-presence[data-phase="investigating"] .vs-character:has(.va-vera[data-swarm]) { margin: 3vh 0 72px; }
+.vs-presence[data-phase="investigating"] .vs-character { transition: width 1100ms var(--va-ease), height 1100ms var(--va-ease), margin 700ms var(--va-ease); }
+
+/* ---------- Opening ---------- */
+.va-hero { display: grid; justify-items: center; animation: va-rise 900ms var(--va-ease) both; }
+.va-hero__title { margin: 0; color: var(--va-text); font-size: clamp(2rem, 3vw, 3.25rem); font-weight: 640; letter-spacing: -0.03em; line-height: 1.08; text-wrap: balance; }
+.va-hero__sub { margin: 14px auto 0; max-width: 34rem; color: var(--va-muted); font-size: 1.0625rem; line-height: 1.5; text-wrap: balance; }
+.va-hero__actions { display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 26px; min-height: 80px; }
+
+.vera-app .va-btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; font-weight: 600; transition: background-color 150ms, box-shadow 150ms, opacity 150ms; }
+.vera-app .va-btn--primary { min-height: 3rem; padding: 0 1.5rem 0 1.25rem; font-size: 1.0625rem; color: var(--action-ink); background: var(--action); box-shadow: 0 10px 30px -14px rgb(245 196 81 / 0.6); }
+.vera-app .va-btn--primary:not(:disabled):hover { background: var(--action-hover); }
+.vera-app .va-btn--primary:disabled { opacity: 0.65; }
+.va-kbd { margin-left: 4px; padding: 1px 7px; border-radius: 999px; background: rgb(23 19 10 / 0.12); font-size: 0.75rem; font-weight: 600; color: rgb(23 19 10 / 0.7); }
+.vera-app .va-btn--quiet { min-height: 2.75rem; padding: 0 1rem; font-size: 0.875rem; color: var(--va-text); background: var(--glass-control); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim-small); }
+.vera-app .va-btn--quiet:hover { background: var(--glass-hover); }
+.vera-app .va-link { color: var(--va-muted); font-size: 0.9375rem; text-decoration: underline; text-decoration-color: rgb(255 255 255 / 0.25); text-underline-offset: 4px; }
+.vera-app .va-link:hover { color: var(--va-text); }
+.va-live { display: inline-flex; align-items: center; gap: 10px; min-height: 2.75rem; padding: 0 1.1rem; border-radius: 999px; background: var(--glass); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim-small); color: var(--va-text); font-size: 0.9375rem; }
+.va-live__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--va-gold); animation: va-blink 1.6s ease-in-out infinite; }
+
+/* ---------- Caption ---------- */
+.va-caption { display: grid; justify-items: center; gap: 4px; max-width: 900px; margin: 0 auto; }
+.va-caption__user { color: var(--va-muted); font-size: 0.9375rem; max-width: 760px; text-align: center; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.va-caption__who { color: var(--va-muted); font-size: 0.75rem; font-weight: 600; margin-right: 8px; }
+.va-caption__vera { font-size: 1.25rem; line-height: 1.4; color: var(--va-text); text-align: center; text-wrap: balance; min-height: 1.4em; animation: va-fade 300ms ease both; }
+.va-caption__vera.is-hint { color: var(--va-muted); font-size: 0.9375rem; }
+.va-notice { color: var(--va-watch); font-size: 0.875rem; text-align: center; }
+
+/* ---------- Honest-state cards (solid surfaces) ---------- */
+.va-card { width: min(640px, 100%); text-align: left; padding: 16px 20px; border-radius: var(--radius-region); background: var(--surface); box-shadow: var(--card-shadow); display: grid; gap: 6px; animation: va-rise 500ms ease both; }
+.va-card__title { font-size: 0.9375rem; font-weight: 640; }
+.va-card--fail .va-card__title { color: var(--va-risk); }
+.va-card--watch .va-card__title { color: var(--va-watch); }
+.va-card__text { margin: 0; color: var(--va-text); font-size: 0.9375rem; }
+.va-card__note { margin: 0; color: var(--va-muted); font-size: 0.8125rem; }
+.va-card__actions { display: flex; gap: 10px; margin-top: 6px; }
+.va-card .va-link { justify-self: start; font-size: 0.8125rem; }
+
+/* ---------- Composer: a glass pill, the example pill under it ---------- */
+.va-composer { position: relative; display: grid; justify-items: center; gap: 10px; max-width: 760px; margin: 0 auto; }
+.va-bar { display: flex; align-items: center; gap: 8px; width: 100%; height: 60px; padding: 0 8px; border-radius: 999px; background: var(--glass); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim); transition: box-shadow 150ms; }
+.va-bar:focus-within { box-shadow: var(--glass-rim), 0 0 0 2px color-mix(in oklab, var(--focus) 70%, transparent); }
+.vera-app .va-mic { position: relative; flex: none; width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--va-text); background: var(--glass-control); box-shadow: var(--glass-rim-small); }
+.vera-app .va-mic > svg { position: relative; }
+.vera-app .va-mic:hover { background: var(--glass-hover); }
+.vera-app .va-mic.is-on { color: var(--action-ink); background: var(--action); }
+.vera-app .va-mic.is-busy { animation: va-breathe 1.2s ease-in-out infinite; }
+.va-mic__ring { position: absolute; inset: 0; border-radius: 999px; border: 1.5px solid var(--va-gold); opacity: calc(var(--on) * 0.6); transition: transform 80ms linear; }
+.va-text { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: transparent; color: var(--va-text); font: inherit; font-size: 1rem; }
+.vera-app .va-text:focus-visible { outline: none; }
+.va-text::placeholder { color: var(--va-muted); }
+.vera-app .va-pill { display: inline-flex; align-items: center; gap: 6px; min-height: 2.25rem; padding: 0 0.9rem; border-radius: 999px; background: var(--glass-control); box-shadow: var(--glass-rim-small); font-size: 0.8125rem; font-weight: 600; color: var(--va-text); }
+.vera-app .va-pill:hover { background: var(--glass-hover); }
+.vera-app .va-send { flex: none; width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--action-ink); background: var(--action); }
+.vera-app .va-send:hover { background: var(--action-hover); }
+.vera-app .va-end { flex: none; width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--va-muted); }
+.vera-app .va-end:hover { color: var(--va-risk); background: var(--glass-hover); }
+
+.va-examples { position: relative; max-width: 100%; }
+.va-example { display: inline-flex; align-items: center; max-width: 100%; border-radius: 999px; background: var(--glass); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim-small); }
+.vera-app .va-example__main { display: inline-flex; align-items: center; gap: 8px; min-width: 0; min-height: 2.75rem; padding: 0 0.5rem 0 1rem; color: var(--va-text); font-size: 0.875rem; border-radius: 999px 0 0 999px; }
+.va-example__main span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.va-example__icon { width: 16px; height: 16px; flex: none; color: var(--va-gold); }
+.vera-app .va-example__more { display: grid; place-items: center; width: 44px; min-height: 2.75rem; color: var(--va-muted); border-radius: 0 999px 999px 0; }
+.va-example__more svg { width: 16px; height: 16px; transition: transform 150ms; }
+.va-example__more[aria-expanded="true"] svg { transform: rotate(180deg); }
+.vera-app .va-example__main:hover, .vera-app .va-example__more:hover { background: var(--glass-hover); color: var(--va-text); }
+.va-example__menu { position: absolute; z-index: 5; left: 50%; bottom: calc(100% + 8px); transform: translateX(-50%); width: max-content; max-width: min(92vw, 30rem); margin: 0; padding: 6px; list-style: none; border-radius: var(--radius-region); background: var(--glass-strong); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim); }
+.vera-app .va-example__menu button { display: block; width: 100%; min-height: 2.75rem; padding: 0 0.9rem; border-radius: var(--radius-panel); text-align: left; color: var(--va-text); font-size: 0.875rem; }
+.vera-app .va-example__menu button:hover, .vera-app .va-example__menu button:focus-visible { background: var(--glass-hover); }
+
+.vera-app button:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+/* ---------- Mock label: always visible in mock mode ---------- */
+.va-mock { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); z-index: 4; padding: 4px 12px; border-radius: 999px; background: var(--glass-strong); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); box-shadow: var(--glass-rim-small); color: var(--va-watch); font-size: 0.75rem; font-weight: 600; pointer-events: none; white-space: nowrap; }
+
+/* ---------- Sign-in inside the shell ---------- */
+.va-signin { width: min(100%, 28rem); }
+.va-signin > div { max-width: none !important; }
+
+@keyframes va-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes va-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes va-blink { 50% { opacity: 0.35; } }
+@keyframes va-breathe { 50% { transform: scale(0.94); } }
+
+@media (max-aspect-ratio: 1/1) {
+  .vera-app .vera-stage, .vera-app .vera-stage:has(.vs-rail) { --col: calc(100% - 32px); }
+  .vera-app[data-opening] .vs-presence[data-phase="idle"] { padding-top: 2vh; }
+  .vera-app[data-opening] .vs-presence[data-phase="idle"] .vs-character { width: min(40vw, 30vh, 320px); height: min(40vw, 30vh, 320px); }
+  .vera-app .vs-synthetic { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  .vera-app .vs-top { padding-top: 6px; }
+  .va-mock { top: auto; bottom: 4px; }
+}
+@media (max-width: 640px) {
+  .vera-app .vs-synthetic__name { display: none; }
+  .va-hero__title { font-size: 1.75rem; }
+  .va-hero__sub { font-size: 0.9375rem; margin-top: 10px; }
+  .va-hero__actions { margin-top: 16px; min-height: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .va-hero, .va-card, .va-caption__vera { animation: none; }
+  .vera-app .vs-character { transition: none; }
+}
+
+/* Standard chat is text-first; the microphone is a secondary composer control. */
+.vera-app[data-opening] .vc-stage .vs-presence[data-phase="idle"] .vs-character { width: 82px; height: 82px; }
+.vera-app[data-opening] .vc-stage .vs-presence[data-phase="idle"] { padding-top: clamp(16px, 8vh, 74px); gap: 12px; }
+.vc-stage .va-hero__title { font-size: clamp(23px, 4vw, 34px); }
+.vc-stage .va-hero__sub { font-size: 15px; max-width: 52ch; }
+.vc-stage .va-mic { order: 1; }
+.vc-stage .va-send, .vc-stage .va-end { order: 2; }
+.vc-stage .va-text { padding-inline-start: 14px; }
+.vc-stage .va-send:disabled { opacity: .45; cursor: default; }
+.vc-stage .va-caption__vera { font-size: 14px; }
+.vera-app .vera-stage.vc-stage { --col: min(760px, calc(100% - 40px)); }
+@media (max-width: 520px) { .vera-app .vera-stage.vc-stage { --col: calc(100% - 24px); } }

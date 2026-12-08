@@ -1,0 +1,1304 @@
+{
+  "policies": [
+    {
+      "policy_key": "fixture.loan-maturity",
+      "version": "1.0.0",
+      "content_sha256": "f6a684bdb297ca5c7e3fed038c8e3338516679197062117294e52d09ab3d3ac9",
+      "fixture_only": true,
+      "predicate_key": "loan.maturity_date",
+      "source_rules": [
+        {
+          "source_key": "m365",
+          "rank": 1,
+          "role": "authority",
+          "review_required": "verified",
+          "max_age_seconds": 15552000
+        },
+        {
+          "source_key": "yardi",
+          "rank": 10,
+          "role": "authority",
+          "review_required": "none",
+          "max_age_seconds": 15552000
+        },
+        {
+          "source_key": "power-bi",
+          "rank": 20,
+          "role": "carrier",
+          "review_required": "none",
+          "max_age_seconds": 15552000
+        }
+      ],
+      "comparison": {
+        "mode": "exact",
+        "absolute_tolerance": null,
+        "relative_bps": null
+      },
+      "coverage_requirements": [
+        {
+          "source_key": "m365",
+          "scope_key": "m365.executed-documents",
+          "required": true,
+          "max_age_seconds": 7776000
+        },
+        {
+          "source_key": "yardi",
+          "scope_key": "yardi.loans",
+          "required": true,
+          "max_age_seconds": 7776000
+        }
+      ],
+      "fail_closed_on_required_coverage": true,
+      "allow_provisional": true
+    }
+  ],
+  "assertions": [
+    {
+      "assertion_id": "b1111111-1111-5111-8111-111111111111",
+      "semantic_key": "b317cba5a0d6c6bba0372e586bba4e68be25990be8dd41432e8429596d0d2e6a",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-01-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2028-06-30"
+      },
+      "original_lexical_value": "2028-06-30",
+      "source_revision_id": "a1111111-1111-5111-8111-111111111111",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "e1111111-1111-5111-8111-111111111111"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-1001"
+        ]
+      },
+      "observed_at": "2026-05-10T12:00:00Z",
+      "recorded_at": "2026-05-10T12:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "b1111112-1111-5111-8111-111111111112",
+      "semantic_key": "9b16b1225392bcb513922c3c7f5b08e69f78d32a1eaa5b9bff840c2a1d569c35",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.balance",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "as_of",
+          "date": "2026-05-10"
+        },
+        "effective_interval": {
+          "start": "2026-05-10T00:00:00Z",
+          "end": null
+        },
+        "unit": "currency",
+        "currency": "USD",
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "decimal",
+        "value": "12500000.00",
+        "unit": "currency",
+        "currency": "USD"
+      },
+      "original_lexical_value": "12500000.00",
+      "source_revision_id": "a1111111-1111-5111-8111-111111111111",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "e1111112-1111-5111-8111-111111111112"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-1001"
+        ]
+      },
+      "observed_at": "2026-05-10T12:00:00Z",
+      "recorded_at": "2026-05-10T12:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "c55cbab1-5e55-5b92-a528-cb412fc5e726",
+      "semantic_key": "b317cba5a0d6c6bba0372e586bba4e68be25990be8dd41432e8429596d0d2e6a",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-01-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2028-06-30"
+      },
+      "original_lexical_value": "2028-06-30",
+      "source_revision_id": "a1100001-1111-5111-8111-111111111101",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "8f63c7ca-66c1-5cb9-973a-ba2888164e96"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-1001"
+        ]
+      },
+      "observed_at": "2026-01-02T08:00:00Z",
+      "recorded_at": "2026-01-02T08:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "b8227865-17ea-5609-9734-3b1e1550a3d7",
+      "semantic_key": "1f381bcb8c9be87e5eb58b1ffb684bf84f93a29c56e3e31699e0f99681e50641",
+      "context": {
+        "entity_id": "22222223-2222-5222-8222-222222222223",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2024-10-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2031-09-30"
+      },
+      "original_lexical_value": "2031-09-30",
+      "source_revision_id": "a1100002-1111-5111-8111-111111111102",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "210cfff0-0200-5c7b-b1da-6d1a858228bb"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-2001"
+        ]
+      },
+      "observed_at": "2026-01-02T08:01:00Z",
+      "recorded_at": "2026-01-02T08:06:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "a28ea804-111c-5f7e-be95-49d13c899ce8",
+      "semantic_key": "63ecec0a379c6f5dbf30ed42de7da26ad61ab38b79f1f14b33c0c0bb41977102",
+      "context": {
+        "entity_id": "22222224-2222-5222-8222-222222222224",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2023-12-15T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2027-12-15"
+      },
+      "original_lexical_value": "2027-12-15",
+      "source_revision_id": "a1100003-1111-5111-8111-111111111103",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "410281d8-3f96-5ac2-8421-ad433289de1a"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-3001"
+        ]
+      },
+      "observed_at": "2026-01-02T08:02:00Z",
+      "recorded_at": "2026-01-02T08:07:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "06cb6d5a-99cb-5dd2-9d6b-c1a8d6e1c70a",
+      "semantic_key": "f5cdc3e12d5e33a8ed0ee0f3f01469a830b90b0c2359b23bee3db21290047153",
+      "context": {
+        "entity_id": "22222225-2222-5222-8222-222222222225",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-04-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2032-03-31"
+      },
+      "original_lexical_value": "2032-03-31",
+      "source_revision_id": "a1100004-1111-5111-8111-111111111104",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "9d0dd5c0-d466-5125-b3d9-c8663b54b8b8"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-3002"
+        ]
+      },
+      "observed_at": "2026-01-02T08:03:00Z",
+      "recorded_at": "2026-01-02T08:08:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "bf442651-972f-538e-9975-d01df2aa0e83",
+      "semantic_key": "b317cba5a0d6c6bba0372e586bba4e68be25990be8dd41432e8429596d0d2e6a",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-01-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2028-06-30"
+      },
+      "original_lexical_value": "2028-06-30",
+      "source_revision_id": "a1100005-1111-5111-8111-111111111105",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "86932492-9094-523f-a434-cafdf679cc47"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-1001"
+        ]
+      },
+      "observed_at": "2026-04-02T08:00:00Z",
+      "recorded_at": "2026-04-02T08:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "612fcc04-1b7a-5ccb-aac6-161014a5119c",
+      "semantic_key": "1f381bcb8c9be87e5eb58b1ffb684bf84f93a29c56e3e31699e0f99681e50641",
+      "context": {
+        "entity_id": "22222223-2222-5222-8222-222222222223",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2024-10-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2031-09-30"
+      },
+      "original_lexical_value": "2031-09-30",
+      "source_revision_id": "a1100006-1111-5111-8111-111111111106",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "165aafae-03e9-57ab-b221-6c1e9b672367"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-2001"
+        ]
+      },
+      "observed_at": "2026-04-02T08:01:00Z",
+      "recorded_at": "2026-04-02T08:06:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "84421e3e-9bee-54c5-b200-1640fdb9e7b5",
+      "semantic_key": "1f381bcb8c9be87e5eb58b1ffb684bf84f93a29c56e3e31699e0f99681e50641",
+      "context": {
+        "entity_id": "22222223-2222-5222-8222-222222222223",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2024-10-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2031-09-30"
+      },
+      "original_lexical_value": "2031-09-30",
+      "source_revision_id": "a1100007-1111-5111-8111-111111111107",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "e5e567ef-87b0-5cf6-986b-22c3331a4c1e"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-2001"
+        ]
+      },
+      "observed_at": "2026-07-01T08:00:00Z",
+      "recorded_at": "2026-07-01T08:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "23cad74d-01f0-58d8-8b8b-00f6b1289bf6",
+      "semantic_key": "63ecec0a379c6f5dbf30ed42de7da26ad61ab38b79f1f14b33c0c0bb41977102",
+      "context": {
+        "entity_id": "22222224-2222-5222-8222-222222222224",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2023-12-15T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2027-12-15"
+      },
+      "original_lexical_value": "2027-12-15",
+      "source_revision_id": "a1100201-1111-5111-8111-111111111201",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "c5b61e88-0716-551c-876a-aff62019d7f3"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-3001"
+        ]
+      },
+      "observed_at": "2026-07-31T08:01:00Z",
+      "recorded_at": "2026-07-31T08:06:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "c30799a1-ed94-5c9c-b278-0c4acab3a5ce",
+      "semantic_key": "f5cdc3e12d5e33a8ed0ee0f3f01469a830b90b0c2359b23bee3db21290047153",
+      "context": {
+        "entity_id": "22222225-2222-5222-8222-222222222225",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-04-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2032-03-31"
+      },
+      "original_lexical_value": "2032-03-31",
+      "source_revision_id": "a1100202-1111-5111-8111-111111111202",
+      "source_key": "yardi",
+      "evidence_ids": [
+        "2f159af4-6d79-54e4-b351-59b549efba3d"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "yardi",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "yardi:loan:LN-3002"
+        ]
+      },
+      "observed_at": "2026-07-31T08:02:00Z",
+      "recorded_at": "2026-07-31T08:07:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "b2222222-2222-5222-8222-222222222222",
+      "semantic_key": "b317cba5a0d6c6bba0372e586bba4e68be25990be8dd41432e8429596d0d2e6a",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-01-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2028-06-30"
+      },
+      "original_lexical_value": "2028-06-30",
+      "source_revision_id": "a2222222-2222-5222-8222-222222222222",
+      "source_key": "power-bi",
+      "evidence_ids": [
+        "e2222222-2222-5222-8222-222222222222"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "power-bi",
+        "transformer_keys": [
+          "power-bi.dax"
+        ],
+        "lineage_roots": [
+          "yardi:loan:LN-1001"
+        ]
+      },
+      "observed_at": "2026-05-11T09:00:00Z",
+      "recorded_at": "2026-05-11T09:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "0b25893e-c2ee-5478-a100-b0efd2a02ba0",
+      "semantic_key": "1f381bcb8c9be87e5eb58b1ffb684bf84f93a29c56e3e31699e0f99681e50641",
+      "context": {
+        "entity_id": "22222223-2222-5222-8222-222222222223",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2024-10-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2031-09-30"
+      },
+      "original_lexical_value": "2031-09-30",
+      "source_revision_id": "a2200001-2222-5222-8222-222222222201",
+      "source_key": "power-bi",
+      "evidence_ids": [
+        "cff7ebfc-853e-51ad-9202-215ee9fcfaad"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "power-bi",
+        "transformer_keys": [
+          "power-bi.dax"
+        ],
+        "lineage_roots": [
+          "yardi:loan:LN-2001"
+        ]
+      },
+      "observed_at": "2026-07-01T09:00:00Z",
+      "recorded_at": "2026-07-01T09:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "d429b62b-6882-5341-af83-fe82daf78885",
+      "semantic_key": "63ecec0a379c6f5dbf30ed42de7da26ad61ab38b79f1f14b33c0c0bb41977102",
+      "context": {
+        "entity_id": "22222224-2222-5222-8222-222222222224",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2023-12-15T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2027-12-15"
+      },
+      "original_lexical_value": "2027-12-15",
+      "source_revision_id": "a2200002-2222-5222-8222-222222222202",
+      "source_key": "power-bi",
+      "evidence_ids": [
+        "4d2ad86e-2caa-5dca-93d3-2b14fef989a2"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "power-bi",
+        "transformer_keys": [
+          "power-bi.dax"
+        ],
+        "lineage_roots": [
+          "yardi:loan:LN-3001"
+        ]
+      },
+      "observed_at": "2026-07-01T09:01:00Z",
+      "recorded_at": "2026-07-01T09:06:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "a1709bf1-1927-5b87-8ea3-513eadc613f9",
+      "semantic_key": "f5cdc3e12d5e33a8ed0ee0f3f01469a830b90b0c2359b23bee3db21290047153",
+      "context": {
+        "entity_id": "22222225-2222-5222-8222-222222222225",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-04-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2032-03-31"
+      },
+      "original_lexical_value": "2032-03-31",
+      "source_revision_id": "a2200003-2222-5222-8222-222222222203",
+      "source_key": "power-bi",
+      "evidence_ids": [
+        "1b39b9c9-e397-5130-bdeb-aca590d6e35e"
+      ],
+      "lineage": {
+        "producer_source_key": "yardi",
+        "carrier_source_key": "power-bi",
+        "transformer_keys": [
+          "power-bi.dax"
+        ],
+        "lineage_roots": [
+          "yardi:loan:LN-3002"
+        ]
+      },
+      "observed_at": "2026-07-01T09:02:00Z",
+      "recorded_at": "2026-07-01T09:07:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "30bdb0b6-9c86-5884-a22d-80d529b4fef7",
+      "semantic_key": "1f381bcb8c9be87e5eb58b1ffb684bf84f93a29c56e3e31699e0f99681e50641",
+      "context": {
+        "entity_id": "22222223-2222-5222-8222-222222222223",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2024-10-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2031-09-30"
+      },
+      "original_lexical_value": "2031-09-30",
+      "source_revision_id": "a3300001-3333-5333-8333-333333333301",
+      "source_key": "m365",
+      "evidence_ids": [
+        "aedeeda2-66a2-5701-9474-5e62ea872997"
+      ],
+      "lineage": {
+        "producer_source_key": "m365",
+        "carrier_source_key": "m365",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "m365:item:AGREE-2001"
+        ]
+      },
+      "observed_at": "2024-10-01T15:00:00Z",
+      "recorded_at": "2024-10-01T15:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "verified",
+      "security_labels": [
+        "legal.restricted"
+      ],
+      "amendment_priority": 100
+    },
+    {
+      "assertion_id": "4fc0cff3-7b4e-5dda-a4f2-2d5759bfb8fb",
+      "semantic_key": "f5cdc3e12d5e33a8ed0ee0f3f01469a830b90b0c2359b23bee3db21290047153",
+      "context": {
+        "entity_id": "22222225-2222-5222-8222-222222222225",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2025-04-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2032-03-31"
+      },
+      "original_lexical_value": "2032-03-31",
+      "source_revision_id": "a3300002-3333-5333-8333-333333333302",
+      "source_key": "m365",
+      "evidence_ids": [
+        "6ea42242-5586-54b6-afe8-a5c8b4edaf40"
+      ],
+      "lineage": {
+        "producer_source_key": "m365",
+        "carrier_source_key": "m365",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "m365:item:AGREE-3002"
+        ]
+      },
+      "observed_at": "2026-07-31T17:00:00Z",
+      "recorded_at": "2026-07-31T17:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "verified",
+      "security_labels": [
+        "legal.restricted"
+      ],
+      "amendment_priority": 100
+    },
+    {
+      "assertion_id": "19babcff-d42b-5160-bd63-0a0d2e5afc92",
+      "semantic_key": "da6b1474afb54ad5f69e374f1eefa55821f50c06ba0da354f6e979adf68a1d01",
+      "context": {
+        "entity_id": "22222224-2222-5222-8222-222222222224",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2026-02-01T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2028-06-15"
+      },
+      "original_lexical_value": "2028-06-15",
+      "source_revision_id": "a3300013-3333-5333-8333-333333333313",
+      "source_key": "m365",
+      "evidence_ids": [
+        "2f4960db-0ab5-5f2a-a489-b261d396bddc"
+      ],
+      "lineage": {
+        "producer_source_key": "m365",
+        "carrier_source_key": "m365",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "m365:item:EXTEND-3001"
+        ]
+      },
+      "observed_at": "2026-07-02T00:00:00Z",
+      "recorded_at": "2026-07-02T00:00:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "verified",
+      "security_labels": [
+        "legal.restricted"
+      ],
+      "amendment_priority": 100
+    },
+    {
+      "assertion_id": "b3333333-3333-5333-8333-333333333333",
+      "semantic_key": "2f68794a8a22ec10d4387b3c400d84db7b641e8fd1f1b6c46fe53aa003c1c709",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date",
+        "fact_definition_version": "1.0.0",
+        "scenario": "actual",
+        "grain": "loan",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2026-05-15T00:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2029-06-30"
+      },
+      "original_lexical_value": "2029-06-30",
+      "source_revision_id": "a3333333-3333-5333-8333-333333333333",
+      "source_key": "m365",
+      "evidence_ids": [
+        "e3333333-3333-5333-8333-333333333333"
+      ],
+      "lineage": {
+        "producer_source_key": "m365",
+        "carrier_source_key": "m365",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "m365:item:AMEND-1"
+        ]
+      },
+      "observed_at": "2026-06-01T14:00:00Z",
+      "recorded_at": "2026-06-01T14:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "verified",
+      "security_labels": [
+        "legal.restricted"
+      ],
+      "amendment_priority": 100
+    },
+    {
+      "assertion_id": "b4444444-4444-5444-8444-444444444444",
+      "semantic_key": "bb5fbc0c02be3ee4537809d776e290c0b32fda21c25494167277fe203beed7b9",
+      "context": {
+        "entity_id": "44444444-4444-5444-8444-444444444444",
+        "entity_type": "deal",
+        "predicate_key": "deal.status",
+        "fact_definition_version": "1.0.0",
+        "scenario": "workflow",
+        "grain": "deal",
+        "dimensions": {},
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2026-05-12T16:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "text",
+        "value": "Active underwriting"
+      },
+      "original_lexical_value": "Active underwriting",
+      "source_revision_id": "a4444444-4444-5444-8444-444444444444",
+      "source_key": "monday",
+      "evidence_ids": [
+        "e4444444-4444-5444-8444-444444444444"
+      ],
+      "lineage": {
+        "producer_source_key": "monday",
+        "carrier_source_key": "monday",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "monday:item:DEAL-1001"
+        ]
+      },
+      "observed_at": "2026-05-12T16:00:00Z",
+      "recorded_at": "2026-05-12T16:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    },
+    {
+      "assertion_id": "b4444445-4444-5444-8444-444444444445",
+      "semantic_key": "66fdb729a233bdd50c22dd417452b7caddb4e8eb4c688260280afffafd10ebc7",
+      "context": {
+        "entity_id": "22222222-2222-5222-8222-222222222222",
+        "entity_type": "loan",
+        "predicate_key": "loan.maturity_date_underwriting",
+        "fact_definition_version": "1.0.0",
+        "scenario": "underwriting",
+        "grain": "loan",
+        "dimensions": {
+          "deal_id": "DEAL-1001"
+        },
+        "period": {
+          "kind": "none"
+        },
+        "effective_interval": {
+          "start": "2026-05-12T16:00:00Z",
+          "end": null
+        },
+        "unit": null,
+        "currency": null,
+        "metric_definition_version": "1.0.0"
+      },
+      "value": {
+        "kind": "date",
+        "value": "2030-06-30"
+      },
+      "original_lexical_value": "2030-06-30",
+      "source_revision_id": "a4444444-4444-5444-8444-444444444444",
+      "source_key": "monday",
+      "evidence_ids": [
+        "e4444445-4444-5444-8444-444444444445"
+      ],
+      "lineage": {
+        "producer_source_key": "monday",
+        "carrier_source_key": "monday",
+        "transformer_keys": [],
+        "lineage_roots": [
+          "monday:item:DEAL-1001"
+        ]
+      },
+      "observed_at": "2026-05-12T16:00:00Z",
+      "recorded_at": "2026-05-12T16:05:00Z",
+      "extraction_version": "fixture-extractor-1.0.0",
+      "normalization_version": "fixture-normalizer-1.0.0",
+      "review_state": "unreviewed",
+      "security_labels": [],
+      "amendment_priority": 0
+    }
+  ],
+  "coverage_by_known_at": {
+    "2026-07-02T00:00:00Z": [
+      {
+        "coverage_id": "c1100200-1111-5111-8111-111111111200",
+        "source_key": "yardi",
+        "scope_key": "yardi.loans",
+        "state": "complete",
+        "observed_count": 8,
+        "expected_count": 8,
+        "captured_at": "2026-07-01T08:05:00Z",
+        "complete_through": "2026-07-01T08:05:00Z",
+        "reason_code": null,
+        "security_labels": []
+      },
+      {
+        "coverage_id": "c2200040-2222-5222-8222-222222222240",
+        "source_key": "power-bi",
+        "scope_key": "power-bi.risk-model",
+        "state": "complete",
+        "observed_count": 4,
+        "expected_count": 4,
+        "captured_at": "2026-07-01T09:07:00Z",
+        "complete_through": "2026-07-01T09:07:00Z",
+        "reason_code": null,
+        "security_labels": []
+      },
+      {
+        "coverage_id": "c3300300-3333-5333-8333-333333333300",
+        "source_key": "m365",
+        "scope_key": "m365.executed-documents",
+        "state": "complete",
+        "observed_count": 3,
+        "expected_count": 3,
+        "captured_at": "2026-07-02T00:00:00Z",
+        "complete_through": "2026-07-02T00:00:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "legal.restricted"
+        ]
+      },
+      {
+        "coverage_id": "c4400200-4444-5444-8444-444444444200",
+        "source_key": "monday",
+        "scope_key": "monday.deals",
+        "state": "complete",
+        "observed_count": 3,
+        "expected_count": 3,
+        "captured_at": "2026-07-02T00:00:00Z",
+        "complete_through": "2026-07-02T00:00:00Z",
+        "reason_code": null,
+        "security_labels": []
+      }
+    ],
+    "unbounded": [
+      {
+        "coverage_id": "c1100200-1111-5111-8111-111111111200",
+        "source_key": "yardi",
+        "scope_key": "yardi.loans",
+        "state": "complete",
+        "observed_count": 10,
+        "expected_count": 10,
+        "captured_at": "2026-07-31T08:07:00Z",
+        "complete_through": "2026-07-31T08:07:00Z",
+        "reason_code": null,
+        "security_labels": []
+      },
+      {
+        "coverage_id": "c2200040-2222-5222-8222-222222222240",
+        "source_key": "power-bi",
+        "scope_key": "power-bi.risk-model",
+        "state": "complete",
+        "observed_count": 4,
+        "expected_count": 4,
+        "captured_at": "2026-07-01T09:07:00Z",
+        "complete_through": "2026-07-01T09:07:00Z",
+        "reason_code": null,
+        "security_labels": []
+      },
+      {
+        "coverage_id": "c3300300-3333-5333-8333-333333333300",
+        "source_key": "m365",
+        "scope_key": "m365.executed-documents",
+        "state": "complete",
+        "observed_count": 4,
+        "expected_count": 4,
+        "captured_at": "2026-07-31T17:05:00Z",
+        "complete_through": "2026-07-31T17:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "legal.restricted"
+        ]
+      },
+      {
+        "coverage_id": "c4400200-4444-5444-8444-444444444200",
+        "source_key": "monday",
+        "scope_key": "monday.deals",
+        "state": "complete",
+        "observed_count": 4,
+        "expected_count": 4,
+        "captured_at": "2026-07-31T12:06:00Z",
+        "complete_through": "2026-07-31T12:06:00Z",
+        "reason_code": null,
+        "security_labels": []
+      },
+      {
+        "coverage_id": "c1100300-1111-5111-8111-111111111300",
+        "source_key": "yardi",
+        "scope_key": "power-bi.yardi.table.dim-property",
+        "state": "complete",
+        "observed_count": 1,
+        "expected_count": 1,
+        "captured_at": "2026-07-31T09:05:00Z",
+        "complete_through": "2026-07-31T09:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c1100110-1111-5111-8111-111111111110",
+        "source_key": "yardi",
+        "scope_key": "power-bi.yardi.table.dim-comm-customer",
+        "state": "complete",
+        "observed_count": 2,
+        "expected_count": 2,
+        "captured_at": "2026-07-31T09:06:00Z",
+        "complete_through": "2026-07-31T09:06:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c1100150-1111-5111-8111-111111111150",
+        "source_key": "yardi",
+        "scope_key": "power-bi.yardi.table.dim-comm-lease",
+        "state": "complete",
+        "observed_count": 1,
+        "expected_count": 1,
+        "captured_at": "2026-07-31T09:05:00Z",
+        "complete_through": "2026-07-31T09:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c1100120-1111-5111-8111-111111111120",
+        "source_key": "yardi",
+        "scope_key": "power-bi.yardi.table.fact-occupancy-rent-area",
+        "state": "complete",
+        "observed_count": 2,
+        "expected_count": 2,
+        "captured_at": "2026-07-31T09:06:00Z",
+        "complete_through": "2026-07-31T09:06:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c1100130-1111-5111-8111-111111111130",
+        "source_key": "yardi",
+        "scope_key": "power-bi.yardi.table.fact-accounts-receivable",
+        "state": "complete",
+        "observed_count": 1,
+        "expected_count": 1,
+        "captured_at": "2026-07-31T09:05:00Z",
+        "complete_through": "2026-07-31T09:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c4400300-4444-5444-8444-444444444300",
+        "source_key": "monday",
+        "scope_key": "monday.operations.property-list",
+        "state": "complete",
+        "observed_count": 1,
+        "expected_count": 1,
+        "captured_at": "2026-07-31T12:05:00Z",
+        "complete_through": "2026-07-31T12:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c4400110-4444-5444-8444-444444444410",
+        "source_key": "monday",
+        "scope_key": "monday.finance.loan-master",
+        "state": "complete",
+        "observed_count": 2,
+        "expected_count": 2,
+        "captured_at": "2026-07-31T12:06:00Z",
+        "complete_through": "2026-07-31T12:06:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "confidential"
+        ]
+      },
+      {
+        "coverage_id": "c3300100-3333-5333-8333-333333333300",
+        "source_key": "m365",
+        "scope_key": "m365.company-fs.jv-agreements",
+        "state": "complete",
+        "observed_count": 1,
+        "expected_count": 1,
+        "captured_at": "2026-07-31T12:05:00Z",
+        "complete_through": "2026-07-31T12:05:00Z",
+        "reason_code": null,
+        "security_labels": [
+          "legal.restricted"
+        ]
+      }
+    ]
+  }
+}
